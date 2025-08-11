@@ -1,0 +1,1839 @@
+{
+  "title": "Clerk chat overview",
+  "create_time": 1754775595.052831,
+  "update_time": 1754775606.744479,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "d17edfda-84b9-46a0-b1f5-9abed3334d03"
+      ]
+    },
+    "d17edfda-84b9-46a0-b1f5-9abed3334d03": {
+      "id": "d17edfda-84b9-46a0-b1f5-9abed3334d03",
+      "message": {
+        "id": "d17edfda-84b9-46a0-b1f5-9abed3334d03",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "34765fe2-d3c6-48ad-8385-34d35d9a7199"
+      ]
+    },
+    "34765fe2-d3c6-48ad-8385-34d35d9a7199": {
+      "id": "34765fe2-d3c6-48ad-8385-34d35d9a7199",
+      "message": {
+        "id": "34765fe2-d3c6-48ad-8385-34d35d9a7199",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "d17edfda-84b9-46a0-b1f5-9abed3334d03",
+      "children": [
+        "42315d14-4e63-4064-a30d-f84c87494e8e"
+      ]
+    },
+    "42315d14-4e63-4064-a30d-f84c87494e8e": {
+      "id": "42315d14-4e63-4064-a30d-f84c87494e8e",
+      "message": {
+        "id": "42315d14-4e63-4064-a30d-f84c87494e8e",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775593.762,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "clerk chat"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96ca68a898c7fa01-SJC",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "34765fe2-d3c6-48ad-8385-34d35d9a7199",
+      "children": [
+        "09b9329b-607a-4e17-8c34-46eb4196477c"
+      ]
+    },
+    "09b9329b-607a-4e17-8c34-46eb4196477c": {
+      "id": "09b9329b-607a-4e17-8c34-46eb4196477c",
+      "message": {
+        "id": "09b9329b-607a-4e17-8c34-46eb4196477c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775594.826978,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"clerk chat\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96ca68a898c7fa01-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "42315d14-4e63-4064-a30d-f84c87494e8e",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "42315d14-4e63-4064-a30d-f84c87494e8e",
+      "children": [
+        "20f062cf-2bb2-4979-8f4c-47427f7851a4"
+      ]
+    },
+    "20f062cf-2bb2-4979-8f4c-47427f7851a4": {
+      "id": "20f062cf-2bb2-4979-8f4c-47427f7851a4",
+      "message": {
+        "id": "20f062cf-2bb2-4979-8f4c-47427f7851a4",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775594.9749959,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96ca68a898c7fa01-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "09b9329b-607a-4e17-8c34-46eb4196477c",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "09b9329b-607a-4e17-8c34-46eb4196477c",
+      "children": [
+        "3d028a53-997d-4de7-9a9d-3ee7f6ca5553"
+      ]
+    },
+    "3d028a53-997d-4de7-9a9d-3ee7f6ca5553": {
+      "id": "3d028a53-997d-4de7-9a9d-3ee7f6ca5553",
+      "message": {
+        "id": "3d028a53-997d-4de7-9a9d-3ee7f6ca5553",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775594.9756033,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Clerk Chat is an AI-powered messaging platform designed to enhance business communications through SMS, MMS, voice, and RCS. It integrates seamlessly with tools like Microsoft Teams, Slack, Salesforce, and Zoom, allowing businesses to manage customer interactions efficiently without changing existing phone numbers.\n\n**Key Features:**\n\n- **AI-Powered Conversations:** Automates customer interactions, handling tasks like lead qualification and appointment scheduling, while escalating complex issues to human agents when necessary.\n\n- **Multi-Channel Support:** Enables communication across various channels, including SMS, MMS, voice, and RCS, ensuring customers can reach businesses through their preferred medium.\n\n- **CRM Integration:** Connects with popular CRM systems, facilitating personalized messaging and streamlined workflows.\n\n- **Compliance and Security:** Offers features like branded messaging and SOC 2 Type II certification to ensure secure and compliant communications.\n\n**User Feedback:**\n\nUsers have reported significant improvements in customer engagement and operational efficiency. For instance, one user noted a 30% increase in demo bookings after implementing Clerk Chat's AI capabilities. However, some users have expressed concerns about the complexity of setting up advanced workflows and the aggressiveness of sales tactics. citeturn0search4\n\n**Pricing:**\n\n- **Free Version:** Offers basic features at no cost.\n\n- **Starter Plan:** Priced at $14.99 per user/month, includes essential features for small businesses.\n\n- **Unlimited Plan:** At $24.99 per user/month, provides advanced features suitable for growing businesses.\n\n- **Enterprise Plan:** Custom pricing for large organizations with specific needs.\n\n**Conclusion:**\n\nClerk Chat is a robust solution for businesses seeking to modernize their communication channels through AI-driven messaging. Its integration capabilities and multi-channel support make it a versatile tool for enhancing customer engagement. However, potential users should be prepared for a learning curve when setting up complex workflows and should evaluate the platform's fit for their specific needs.\n\nFor a visual overview and setup guidance, you might find this product tour helpful:\n\nvideoGet a Complete Product Tour of Clerk Chat - SMS Texting for Microsoft Teamsturn0search5 "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6897c029437c80049dd3b2f1610baf1e",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "clerk.chat",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "title": "Clerk Chat",
+                  "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1i51nll/does_anyone_use_clerk_chat_or_a_similar_to_add/?utm_source=chatgpt.com",
+                  "title": "Does anyone use Clerk Chat or a similar to add sms ...",
+                  "snippet": "We use Clerk currently and are happy with it. Month to month deal so can cancel easily enough when Microsoft rolls out their own deal.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "greenhouse.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+                  "title": "Jobs at Clerk Chat",
+                  "snippet": "At Clerk Chat we are redefining telecommunication with AI and making every business conversational. Thousands of customers use Clerk Chat to send millions ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Greenhouse"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "apple.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                  "title": "Clerk Chat on the App Store",
+                  "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Apple"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "softwareadvice.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=9BSfp1dZx3Y&utm_source=chatgpt.com",
+                  "title": "Get a Complete Product Tour of Clerk Chat - SMS Texting for ...",
+                  "snippet": "I'm going to take you through the process of adding clerk chat to Microsoft teams. I'm going to show you how to enable your existing Microsoft teams number.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/MicrosoftTeams/comments/1i51nll/does_anyone_use_clerk_chat_or_a_similar_to_add/?utm_source=chatgpt.com",
+            "https://img.youtube.com/vi/9BSfp1dZx3Y/maxresdefault.jpg",
+            "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+            "https://www.youtube.com/watch?v=9BSfp1dZx3Y&utm_source=chatgpt.com",
+            "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+            "https://clerk.chat/?utm_source=chatgpt.com"
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Clerk Chat is an AI-powered messaging platform designed to enhance business communications through SMS, MMS, voice, and RCS.",
+              "start_idx": 1,
+              "end_idx": 125,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Clerk Chat is an AI-powered messaging platform designed to enhance business communications through SMS, MMS, voice, and RCS.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 125,
+              "end_idx": 126,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 127,
+              "end_idx": 128,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It integrates seamlessly with tools like Microsoft Teams, Slack, Salesforce, and Zoom, allowing businesses to manage customer interactions efficiently without changing existing phone numbers.",
+              "start_idx": 128,
+              "end_idx": 319,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It integrates seamlessly with tools like Microsoft Teams, Slack, Salesforce, and Zoom, allowing businesses to manage customer interactions efficiently without changing existing phone numbers.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 319,
+              "end_idx": 320,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 320,
+              "end_idx": 321,
+              "refs": [],
+              "alt": "([Clerk](https://clerk.chat/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                  "attribution_segments": [
+                    "0-0",
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "Clerk Chat on the App Store",
+                      "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                      "pub_date": 1732838400.0,
+                      "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                      "attribution": "Apple"
+                    },
+                    {
+                      "title": "Jobs at Clerk Chat",
+                      "url": "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "At Clerk Chat we are redefining telecommunication with AI and making every business conversational. Thousands of customers use Clerk Chat to send millions ...See more",
+                      "attribution": "Greenhouse"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 374,
+              "end_idx": 375,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Automates customer interactions, handling tasks like lead qualification and appointment scheduling, while escalating complex issues to human agents when necessary.",
+              "start_idx": 375,
+              "end_idx": 538,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Automates customer interactions, handling tasks like lead qualification and appointment scheduling, while escalating complex issues to human agents when necessary.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "321-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 538,
+              "end_idx": 539,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 539,
+              "end_idx": 540,
+              "refs": [],
+              "alt": "([Software Advice](https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                  "attribution_segments": [
+                    "321-2"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 571,
+              "end_idx": 572,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Enables communication across various channels, including SMS, MMS, voice, and RCS, ensuring customers can reach businesses through their preferred medium.",
+              "start_idx": 572,
+              "end_idx": 726,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Enables communication across various channels, including SMS, MMS, voice, and RCS, ensuring customers can reach businesses through their preferred medium.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "540-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 726,
+              "end_idx": 727,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 727,
+              "end_idx": 728,
+              "refs": [],
+              "alt": "([Clerk](https://clerk.chat/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                  "attribution_segments": [
+                    "540-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                      "attribution": "Software Advice"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 753,
+              "end_idx": 754,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Connects with popular CRM systems, facilitating personalized messaging and streamlined workflows.",
+              "start_idx": 754,
+              "end_idx": 851,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Connects with popular CRM systems, facilitating personalized messaging and streamlined workflows.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "728-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 851,
+              "end_idx": 852,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 852,
+              "end_idx": 853,
+              "refs": [],
+              "alt": "([Apple](https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat on the App Store",
+                  "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                  "pub_date": 1732838400.0,
+                  "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                  "attribution_segments": [
+                    "728-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat",
+                      "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                      "attribution": "Software Advice"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Apple"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 886,
+              "end_idx": 887,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Offers features like branded messaging and SOC 2 Type II certification to ensure secure and compliant communications.",
+              "start_idx": 887,
+              "end_idx": 1004,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Offers features like branded messaging and SOC 2 Type II certification to ensure secure and compliant communications.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "853-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1004,
+              "end_idx": 1005,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1005,
+              "end_idx": 1006,
+              "refs": [],
+              "alt": "([Clerk](https://clerk.chat/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                  "attribution_segments": [
+                    "853-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "Clerk Chat on the App Store",
+                      "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                      "pub_date": 1732838400.0,
+                      "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                      "attribution": "Apple"
+                    },
+                    {
+                      "title": "Jobs at Clerk Chat",
+                      "url": "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "At Clerk Chat we are redefining telecommunication with AI and making every business conversational. Thousands of customers use Clerk Chat to send millions ...See more",
+                      "attribution": "Greenhouse"
+                    },
+                    {
+                      "title": "Does anyone use Clerk Chat or a similar to add sms ...",
+                      "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1i51nll/does_anyone_use_clerk_chat_or_a_similar_to_add/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "We use Clerk currently and are happy with it. Month to month deal so can cancel easily enough when Microsoft rolls out their own deal.See more",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1028,
+              "end_idx": 1029,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Users have reported significant improvements in customer engagement and operational efficiency.",
+              "start_idx": 1029,
+              "end_idx": 1124,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Users have reported significant improvements in customer engagement and operational efficiency.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1006-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1124,
+              "end_idx": 1125,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1126,
+              "end_idx": 1127,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "For instance, one user noted a 30% increase in demo bookings after implementing Clerk Chat's AI capabilities.",
+              "start_idx": 1127,
+              "end_idx": 1236,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "For instance, one user noted a 30% increase in demo bookings after implementing Clerk Chat's AI capabilities.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1006-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1236,
+              "end_idx": 1237,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1238,
+              "end_idx": 1239,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "However, some users have expressed concerns about the complexity of setting up advanced workflows and the aggressiveness of sales tactics.",
+              "start_idx": 1239,
+              "end_idx": 1377,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "However, some users have expressed concerns about the complexity of setting up advanced workflows and the aggressiveness of sales tactics.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1006-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1377,
+              "end_idx": 1378,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 1379,
+              "end_idx": 1398,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([softwareadvice.com](https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1398,
+              "end_idx": 1399,
+              "refs": [],
+              "alt": "([Clerk](https://clerk.chat/?utm_source=chatgpt.com), [Software Advice](https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                  "attribution_segments": [
+                    "1006-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "Jobs at Clerk Chat",
+                      "url": "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "At Clerk Chat we are redefining telecommunication with AI and making every business conversational. Thousands of customers use Clerk Chat to send millions ...See more",
+                      "attribution": "Greenhouse"
+                    },
+                    {
+                      "title": "Clerk Chat on the App Store",
+                      "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                      "pub_date": 1732838400.0,
+                      "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                      "attribution": "Apple"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                },
+                {
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                  "attribution_segments": [
+                    "1006-2",
+                    "1006-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk Chat",
+                      "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Transform customer experience with Clerk Chat's AI conversational platform. Deploy intelligent agents that deliver personalized, 24/7 customer service at ...",
+                      "attribution": "Clerk"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1435,
+              "end_idx": 1436,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Offers basic features at no cost.",
+              "start_idx": 1436,
+              "end_idx": 1469,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Offers basic features at no cost.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1399-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1469,
+              "end_idx": 1470,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1470,
+              "end_idx": 1471,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1493,
+              "end_idx": 1494,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Priced at $14.99 per user/month, includes essential features for small businesses.",
+              "start_idx": 1494,
+              "end_idx": 1576,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Priced at $14.99 per user/month, includes essential features for small businesses.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1471-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1576,
+              "end_idx": 1577,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1577,
+              "end_idx": 1578,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1602,
+              "end_idx": 1603,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "At $24.99 per user/month, provides advanced features suitable for growing businesses.",
+              "start_idx": 1603,
+              "end_idx": 1688,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "At $24.99 per user/month, provides advanced features suitable for growing businesses.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1578-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1688,
+              "end_idx": 1689,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1689,
+              "end_idx": 1690,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1715,
+              "end_idx": 1716,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Custom pricing for large organizations with specific needs.",
+              "start_idx": 1716,
+              "end_idx": 1775,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Custom pricing for large organizations with specific needs.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1690-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1775,
+              "end_idx": 1776,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1776,
+              "end_idx": 1777,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1796,
+              "end_idx": 1797,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Clerk Chat is a robust solution for businesses seeking to modernize their communication channels through AI-driven messaging.",
+              "start_idx": 1797,
+              "end_idx": 1922,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Clerk Chat is a robust solution for businesses seeking to modernize their communication channels through AI-driven messaging.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1777-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1922,
+              "end_idx": 1923,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1924,
+              "end_idx": 1925,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Its integration capabilities and multi-channel support make it a versatile tool for enhancing customer engagement.",
+              "start_idx": 1925,
+              "end_idx": 2039,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Its integration capabilities and multi-channel support make it a versatile tool for enhancing customer engagement.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1777-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2039,
+              "end_idx": 2040,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2041,
+              "end_idx": 2042,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "However, potential users should be prepared for a learning curve when setting up complex workflows and should evaluate the platform's fit for their specific needs.",
+              "start_idx": 2042,
+              "end_idx": 2205,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "However, potential users should be prepared for a learning curve when setting up complex workflows and should evaluate the platform's fit for their specific needs.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1777-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2205,
+              "end_idx": 2206,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2206,
+              "end_idx": 2207,
+              "refs": [],
+              "alt": "([Apple](https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com), [Software Advice](https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Chat on the App Store",
+                  "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                  "pub_date": 1732838400.0,
+                  "snippet": "8 days ago — The AI-powered SMS platform designed for seamless customer engagement. Easily manage mass and personalized texting, generate leads, and communicate with your ...See more",
+                  "attribution_segments": [
+                    "1777-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Apple"
+                },
+                {
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clerk Chat is a business messaging platform that allows SMS and MMS messaging on existing phone numbers. It works with major phone carriers.See more",
+                  "attribution_segments": [
+                    "1777-3"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "videoGet a Complete Product Tour of Clerk Chat - SMS Texting for Microsoft Teamsturn0search5",
+              "start_idx": 2294,
+              "end_idx": 2390,
+              "refs": [
+                {
+                  "turn_index": 0,
+                  "ref_type": "search",
+                  "ref_index": 5
+                }
+              ],
+              "alt": "[Get a Complete Product Tour of Clerk Chat - SMS Texting for Microsoft Teams](https://www.youtube.com/watch?v=9BSfp1dZx3Y&utm_source=chatgpt.com)\n",
+              "prompt_text": null,
+              "type": "video",
+              "title": "Get a Complete Product Tour of Clerk Chat - SMS Texting for Microsoft Teams",
+              "thumbnail_url": "https://img.youtube.com/vi/9BSfp1dZx3Y/maxresdefault.jpg",
+              "url": "https://www.youtube.com/watch?v=9BSfp1dZx3Y&utm_source=chatgpt.com",
+              "video_site": "youtube",
+              "video_id": "9BSfp1dZx3Y"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2390,
+              "end_idx": 2390,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Clerk Chat",
+                  "url": "https://clerk.chat/?utm_source=chatgpt.com",
+                  "attribution": "Clerk"
+                },
+                {
+                  "title": "Clerk Chat Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+                  "attribution": "Software Advice"
+                },
+                {
+                  "title": "Clerk Chat on the App Store",
+                  "url": "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com",
+                  "attribution": "Apple"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 0,
+              "end_ix": 1,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 125,
+              "end_ix": 126,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 127,
+              "end_ix": 128,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 319,
+              "end_ix": 320,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 320,
+              "end_ix": 321,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 374,
+              "end_ix": 375,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 538,
+              "end_ix": 539,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 539,
+              "end_ix": 540,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 571,
+              "end_ix": 572,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 726,
+              "end_ix": 727,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 727,
+              "end_ix": 728,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 753,
+              "end_ix": 754,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 851,
+              "end_ix": 852,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 852,
+              "end_ix": 853,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 886,
+              "end_ix": 887,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1004,
+              "end_ix": 1005,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1005,
+              "end_ix": 1006,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1028,
+              "end_ix": 1029,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1124,
+              "end_ix": 1125,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1126,
+              "end_ix": 1127,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1236,
+              "end_ix": 1237,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1238,
+              "end_ix": 1239,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1377,
+              "end_ix": 1378,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1379,
+              "end_ix": 1398,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1398,
+              "end_ix": 1399,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1435,
+              "end_ix": 1436,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1469,
+              "end_ix": 1470,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1470,
+              "end_ix": 1471,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1493,
+              "end_ix": 1494,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1576,
+              "end_ix": 1577,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1577,
+              "end_ix": 1578,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1602,
+              "end_ix": 1603,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1688,
+              "end_ix": 1689,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1689,
+              "end_ix": 1690,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1715,
+              "end_ix": 1716,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1775,
+              "end_ix": 1776,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1776,
+              "end_ix": 1777,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1796,
+              "end_ix": 1797,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1922,
+              "end_ix": 1923,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1924,
+              "end_ix": 1925,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2039,
+              "end_ix": 2040,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2041,
+              "end_ix": 2042,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2205,
+              "end_ix": 2206,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2206,
+              "end_ix": 2207,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2294,
+              "end_ix": 2390,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2390,
+              "end_ix": 2390,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96ca68a898c7fa01-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "20f062cf-2bb2-4979-8f4c-47427f7851a4",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "20f062cf-2bb2-4979-8f4c-47427f7851a4",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "3d028a53-997d-4de7-9a9d-3ee7f6ca5553",
+  "plugin_ids": null,
+  "conversation_id": "6897c02a-75fc-832f-a289-a977cb2392a8",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.youtube.com/watch?v=9BSfp1dZx3Y&utm_source=chatgpt.com",
+    "https://www.softwareadvice.com/customer-communications-mngt/clerk-chat-profile/?utm_source=chatgpt.com",
+    "https://img.youtube.com/vi/9BSfp1dZx3Y/maxresdefault.jpg",
+    "https://www.reddit.com/r/MicrosoftTeams/comments/1i51nll/does_anyone_use_clerk_chat_or_a_similar_to_add/?utm_source=chatgpt.com",
+    "https://clerk.chat/?utm_source=chatgpt.com",
+    "https://job-boards.greenhouse.io/clerkchat/?utm_source=chatgpt.com",
+    "https://apps.apple.com/us/app/clerk-chat/id6680197853?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

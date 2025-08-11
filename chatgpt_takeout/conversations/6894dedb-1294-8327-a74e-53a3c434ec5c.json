@@ -1,0 +1,2715 @@
+{
+  "title": "AddressTwo CRM features",
+  "create_time": 1754586843.63541,
+  "update_time": 1754586858.040965,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "130e6864-e97c-40fc-b3a2-9edf365271c8"
+      ]
+    },
+    "130e6864-e97c-40fc-b3a2-9edf365271c8": {
+      "id": "130e6864-e97c-40fc-b3a2-9edf365271c8",
+      "message": {
+        "id": "130e6864-e97c-40fc-b3a2-9edf365271c8",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "3efb36ed-819f-4423-bc3d-2a96c81fd7fb"
+      ]
+    },
+    "3efb36ed-819f-4423-bc3d-2a96c81fd7fb": {
+      "id": "3efb36ed-819f-4423-bc3d-2a96c81fd7fb",
+      "message": {
+        "id": "3efb36ed-819f-4423-bc3d-2a96c81fd7fb",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "130e6864-e97c-40fc-b3a2-9edf365271c8",
+      "children": [
+        "e4fac443-532f-4cbe-85a6-e0a58fb1375d"
+      ]
+    },
+    "e4fac443-532f-4cbe-85a6-e0a58fb1375d": {
+      "id": "e4fac443-532f-4cbe-85a6-e0a58fb1375d",
+      "message": {
+        "id": "e4fac443-532f-4cbe-85a6-e0a58fb1375d",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586843.348755,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96b868789b99d9df-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3efb36ed-819f-4423-bc3d-2a96c81fd7fb",
+      "children": [
+        "0c8ed401-ccf5-4736-a354-0858d757e18f"
+      ]
+    },
+    "0c8ed401-ccf5-4736-a354-0858d757e18f": {
+      "id": "0c8ed401-ccf5-4736-a354-0858d757e18f",
+      "message": {
+        "id": "0c8ed401-ccf5-4736-a354-0858d757e18f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586842.705,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "address2 crm"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96b868789b99d9df-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e4fac443-532f-4cbe-85a6-e0a58fb1375d",
+      "children": [
+        "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f"
+      ]
+    },
+    "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f": {
+      "id": "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f",
+      "message": {
+        "id": "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586843.4114127,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"address2 crm\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_paid_v1_merge_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96b868789b99d9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "0c8ed401-ccf5-4736-a354-0858d757e18f",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "0c8ed401-ccf5-4736-a354-0858d757e18f",
+      "children": [
+        "aca91638-c7e2-4589-bd67-b1b365f26163"
+      ]
+    },
+    "aca91638-c7e2-4589-bd67-b1b365f26163": {
+      "id": "aca91638-c7e2-4589-bd67-b1b365f26163",
+      "message": {
+        "id": "aca91638-c7e2-4589-bd67-b1b365f26163",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754586843.551636,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96b868789b99d9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "0fe80acd-1218-4d22-b5bc-1a9bf0ee275f",
+      "children": [
+        "b664ae54-47ee-4c5d-b883-9f8b48720eb6"
+      ]
+    },
+    "b664ae54-47ee-4c5d-b883-9f8b48720eb6": {
+      "id": "b664ae54-47ee-4c5d-b883-9f8b48720eb6",
+      "message": {
+        "id": "b664ae54-47ee-4c5d-b883-9f8b48720eb6",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754586843.5525646,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​AddressTwo is a cloud-based CRM tailored for small businesses, emphasizing simplicity and relationship management. It's designed to help teams manage contacts, leads, follow-up tasks, and marketing activities without the complexity of larger CRM systems.\n\n### 🔑 Key Features\n\n- **Contact Management**: Centralized database for storing and organizing customer information. citeturn0search16\n\n- **Task Management**: Create and assign tasks to team members, track progress, and set reminders for important follow-ups. citeturn0search16\n\n- **Email Marketing Integration**: Built-in tools for creating and sending targeted email campaigns, with performance tracking. citeturn0search16\n\n- **Inbound Lead Capture**: Web forms to capture leads directly from your website, with automatic lead assignment and follow-up processes. citeturn0search16\n\n- **Sales Pipeline Management**: Customize your pipeline to meet your company's goals, easily spot opportunities, review proposals, and create quotes. citeturn0search5\n\n- **Reporting**: Generate reports to analyze strengths and weaknesses, and understand your successes and areas for improvement. citeturn0search5\n\n- **Mobile Access**: Access everything from anywhere with cloud-based mobile access. citeturn0search5\n\n### 💰 Pricing\n\n- **CRM & Email Follow-Up for Teams & Small Business**: $14.95/month, includes up to 10 users, unlimited contact storage, and basic email marketing. citeturn0search12\n\n- **CRM & Email Marketing for Growing Enterprise**: $149.95/month, includes unlimited users, unlimited contact storage, and high-volume email marketing. citeturn0search12\n\n### ✅ Ideal For\n\nAddressTwo is best suited for small businesses, freelancers, and startups seeking a straightforward CRM solution that combines essential sales and marketing tools. Its user-friendly interface and affordability make it an attractive option for those transitioning from spreadsheets or looking to streamline their customer relationship management processes. citeturn0search16\n\nFor more information or to start a free trial, visit the [AddressTwo website](https://www.addresstwo.com). "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6894deda8b208004b2aacd0f6959905b",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "addresstwo.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.addresstwo.com/?utm_source=chatgpt.com",
+                  "title": "AddressTwo CRM – Simple CRM for Small Business ...",
+                  "snippet": "AddressTwo is a simple CRM software that help your small business keep track of the key relationships that matter most.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "addresstwo.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.addresstwo.com/?page_id=48&utm_source=chatgpt.com",
+                  "title": "CRM Features",
+                  "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web- enabled. This means that there are no CD's to buy, no software to ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "addresstwo.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://ug2.addresstwo.com/crm-tutorials/?v=guNmaE78kvc&utm_source=chatgpt.com",
+                  "title": "Simple CRM Tutorials",
+                  "snippet": "AddressTwo has built-in email marketing capabilities—simplify your toolset and automate your marketing. Integrate your CRM and email... Simple CRM with Direct ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "ug2.addresstwo.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "softwareadvice.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                  "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                  "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "softwarefinder.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "title": "AddressTwo: Pricing, Free Demo & Features",
+                  "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Software Finder"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "findmycrm.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "title": "AddressTwo Review",
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "FindMyCRM"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "discovercloud.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+                  "title": "AddressTwo",
+                  "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web-enabled. This means that there are no CD's to buy, no software to ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Discover Cloud"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "crozdesk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                  "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                  "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                  "title": "AddressTwo CRM Review",
+                  "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://crozdesk.com/compare/addresstwo-crm-vs-relenta-crm-vs-second-crm?utm_source=chatgpt.com",
+                  "title": "Compare AddressTwo CRM vs Second CRM vs Relenta ...",
+                  "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "x.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://x.com/addresstwo?utm_source=chatgpt.com",
+                  "title": "AddressTwo CRM - X",
+                  "snippet": "The simple Small Business CRM software: we give businesses the tools they need to succeed. #marketing #contact management #simple #CRM.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "X (formerly Twitter)"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "getapp.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                  "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                  "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GetApp"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "freshdesk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://addresstwo.freshdesk.com/support/solutions/folders/6000088848?utm_source=chatgpt.com",
+                  "title": "Small Business CRM Tips - AddressTwo",
+                  "snippet": "This video covers the importance of consistency and entering information to improve your segmentation process using AddressTwo.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "AddressTwo"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "business-software.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.business-software.com/product/carter-and-company-llc-addresstwo-simple-crm/?utm_source=chatgpt.com",
+                  "title": "AddressTwo Small Business CRM Review",
+                  "snippet": "AddressTwo Small Business CRM is small business CRM software that provides users with contact management, email marketing, activity tracking and direct mail ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Business-Software.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "facebook.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.facebook.com/AddressTwo/?utm_source=chatgpt.com",
+                  "title": "AddressTwo",
+                  "snippet": "We created a simple CRM software for your small business. Check out http://www.addresstwo.com/a2/ for more information.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Facebook"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "leadspicker.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 16
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://www.business-software.com/product/carter-and-company-llc-addresstwo-simple-crm/?utm_source=chatgpt.com",
+            "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+            "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+            "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+            "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+            "https://www.addresstwo.com/?utm_source=chatgpt.com",
+            "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+            "https://ug2.addresstwo.com/crm-tutorials/?v=guNmaE78kvc&utm_source=chatgpt.com",
+            "https://www.addresstwo.com/?page_id=48&utm_source=chatgpt.com",
+            "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+            "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+            "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://www.addresstwo.com?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "AddressTwo CRM",
+                  "subtitle": "addresstwo.com",
+                  "domain": "addresstwo.com",
+                  "url": "https://www.addresstwo.com?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "addresstwo.com"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "AddressTwo is a cloud-based CRM tailored for small businesses, emphasizing simplicity and relationship management.",
+              "start_idx": 2,
+              "end_idx": 116,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "AddressTwo is a cloud-based CRM tailored for small businesses, emphasizing simplicity and relationship management.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 116,
+              "end_idx": 117,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 118,
+              "end_idx": 119,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It's designed to help teams manage contacts, leads, follow-up tasks, and marketing activities without the complexity of larger CRM systems.",
+              "start_idx": 119,
+              "end_idx": 258,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It's designed to help teams manage contacts, leads, follow-up tasks, and marketing activities without the complexity of larger CRM systems.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 258,
+              "end_idx": 259,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 259,
+              "end_idx": 260,
+              "refs": [],
+              "alt": "([Software Finder](https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com), [Software Advice](https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo: Pricing, Free Demo & Features",
+                  "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo CRM – Simple CRM for Small Business ...",
+                      "url": "https://www.addresstwo.com/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM software that help your small business keep track of the key relationships that matter most.",
+                      "attribution": "addresstwo.com"
+                    },
+                    {
+                      "title": "Simple CRM Tutorials",
+                      "url": "https://ug2.addresstwo.com/crm-tutorials/?v=guNmaE78kvc&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo has built-in email marketing capabilities—simplify your toolset and automate your marketing. Integrate your CRM and email... Simple CRM with Direct ...",
+                      "attribution": "ug2.addresstwo.com"
+                    },
+                    {
+                      "title": "AddressTwo Review",
+                      "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                      "attribution": "FindMyCRM"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Finder"
+                },
+                {
+                  "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                      "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                      "attribution": "leadspicker.com"
+                    },
+                    {
+                      "title": "AddressTwo",
+                      "url": "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web-enabled. This means that there are no CD's to buy, no software to ...",
+                      "attribution": "Discover Cloud"
+                    },
+                    {
+                      "title": "AddressTwo Review",
+                      "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                      "attribution": "FindMyCRM"
+                    },
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Advice"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 308,
+              "end_idx": 309,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Centralized database for storing and organizing customer information.",
+              "start_idx": 309,
+              "end_idx": 378,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Centralized database for storing and organizing customer information.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "260-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 378,
+              "end_idx": 379,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search16",
+              "start_idx": 380,
+              "end_idx": 400,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 400,
+              "end_idx": 401,
+              "refs": [],
+              "alt": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": [
+                    "260-2"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 426,
+              "end_idx": 427,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Create and assign tasks to team members, track progress, and set reminders for important follow-ups.",
+              "start_idx": 427,
+              "end_idx": 527,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Create and assign tasks to team members, track progress, and set reminders for important follow-ups.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "401-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 527,
+              "end_idx": 528,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search16",
+              "start_idx": 529,
+              "end_idx": 549,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 549,
+              "end_idx": 550,
+              "refs": [],
+              "alt": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": [
+                    "401-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM Review",
+                      "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "AddressTwo: Pricing, Free Demo & Features",
+                      "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                      "attribution": "Software Finder"
+                    },
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    },
+                    {
+                      "title": "AddressTwo Review",
+                      "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                      "attribution": "FindMyCRM"
+                    },
+                    {
+                      "title": "AddressTwo",
+                      "url": "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web-enabled. This means that there are no CD's to buy, no software to ...",
+                      "attribution": "Discover Cloud"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 587,
+              "end_idx": 588,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Built-in tools for creating and sending targeted email campaigns, with performance tracking.",
+              "start_idx": 588,
+              "end_idx": 680,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Built-in tools for creating and sending targeted email campaigns, with performance tracking.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "550-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 680,
+              "end_idx": 681,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search16",
+              "start_idx": 682,
+              "end_idx": 702,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 702,
+              "end_idx": 703,
+              "refs": [],
+              "alt": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": [
+                    "550-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 733,
+              "end_idx": 734,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Web forms to capture leads directly from your website, with automatic lead assignment and follow-up processes.",
+              "start_idx": 734,
+              "end_idx": 844,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Web forms to capture leads directly from your website, with automatic lead assignment and follow-up processes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "703-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 844,
+              "end_idx": 845,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search16",
+              "start_idx": 846,
+              "end_idx": 866,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 866,
+              "end_idx": 867,
+              "refs": [],
+              "alt": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": [
+                    "703-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    },
+                    {
+                      "title": "AddressTwo: Pricing, Free Demo & Features",
+                      "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                      "attribution": "Software Finder"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 902,
+              "end_idx": 903,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Customize your pipeline to meet your company's goals, easily spot opportunities, review proposals, and create quotes.",
+              "start_idx": 903,
+              "end_idx": 1020,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Customize your pipeline to meet your company's goals, easily spot opportunities, review proposals, and create quotes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "867-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1020,
+              "end_idx": 1021,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 1022,
+              "end_idx": 1041,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([findmycrm.com](https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1041,
+              "end_idx": 1042,
+              "refs": [],
+              "alt": "([FindMyCRM](https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "attribution_segments": [
+                    "867-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo CRM Review",
+                      "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "FindMyCRM"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1061,
+              "end_idx": 1062,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Generate reports to analyze strengths and weaknesses, and understand your successes and areas for improvement.",
+              "start_idx": 1062,
+              "end_idx": 1172,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Generate reports to analyze strengths and weaknesses, and understand your successes and areas for improvement.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1042-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1172,
+              "end_idx": 1173,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 1174,
+              "end_idx": 1193,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([findmycrm.com](https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1193,
+              "end_idx": 1194,
+              "refs": [],
+              "alt": "([FindMyCRM](https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "attribution_segments": [
+                    "1042-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM Review",
+                      "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo: Pricing, Free Demo & Features",
+                      "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                      "attribution": "Software Finder"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "FindMyCRM"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1217,
+              "end_idx": 1218,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Access everything from anywhere with cloud-based mobile access.",
+              "start_idx": 1218,
+              "end_idx": 1281,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Access everything from anywhere with cloud-based mobile access.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1194-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1281,
+              "end_idx": 1282,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 1283,
+              "end_idx": 1302,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([findmycrm.com](https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1302,
+              "end_idx": 1303,
+              "refs": [],
+              "alt": "([crozdesk.com](https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo CRM Review",
+                  "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                  "attribution_segments": [
+                    "1194-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "CRM Features",
+                      "url": "https://www.addresstwo.com/?page_id=48&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web- enabled. This means that there are no CD's to buy, no software to ...",
+                      "attribution": "addresstwo.com"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1376,
+              "end_idx": 1377,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "$14.95/month, includes up to 10 users, unlimited contact storage, and basic email marketing.",
+              "start_idx": 1377,
+              "end_idx": 1469,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "$14.95/month, includes up to 10 users, unlimited contact storage, and basic email marketing.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1303-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1469,
+              "end_idx": 1470,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search12",
+              "start_idx": 1471,
+              "end_idx": 1491,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([getapp.com](https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                  "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1491,
+              "end_idx": 1492,
+              "refs": [],
+              "alt": "([crozdesk.com](https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo CRM Review",
+                  "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                  "attribution_segments": [
+                    "1303-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    },
+                    {
+                      "title": "AddressTwo",
+                      "url": "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web-enabled. This means that there are no CD's to buy, no software to ...",
+                      "attribution": "Discover Cloud"
+                    },
+                    {
+                      "title": "AddressTwo: Pricing, Free Demo & Features",
+                      "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                      "attribution": "Software Finder"
+                    },
+                    {
+                      "title": "AddressTwo Small Business CRM Review",
+                      "url": "https://www.business-software.com/product/carter-and-company-llc-addresstwo-simple-crm/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo Small Business CRM is small business CRM software that provides users with contact management, email marketing, activity tracking and direct mail ...",
+                      "attribution": "Business-Software.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                      "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                      "attribution": "leadspicker.com"
+                    },
+                    {
+                      "title": "Simple CRM Tutorials",
+                      "url": "https://ug2.addresstwo.com/crm-tutorials/?v=guNmaE78kvc&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo has built-in email marketing capabilities—simplify your toolset and automate your marketing. Integrate your CRM and email... Simple CRM with Direct ...",
+                      "attribution": "ug2.addresstwo.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM – Simple CRM for Small Business ...",
+                      "url": "https://www.addresstwo.com/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM software that help your small business keep track of the key relationships that matter most.",
+                      "attribution": "addresstwo.com"
+                    },
+                    {
+                      "title": "AddressTwo Review",
+                      "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                      "attribution": "FindMyCRM"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1546,
+              "end_idx": 1547,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "$149.95/month, includes unlimited users, unlimited contact storage, and high-volume email marketing.",
+              "start_idx": 1547,
+              "end_idx": 1647,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "$149.95/month, includes unlimited users, unlimited contact storage, and high-volume email marketing.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1492-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1647,
+              "end_idx": 1648,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search12",
+              "start_idx": 1649,
+              "end_idx": 1669,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([getapp.com](https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                  "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1669,
+              "end_idx": 1670,
+              "refs": [],
+              "alt": "([crozdesk.com](https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo CRM Review",
+                  "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo's Contact Manager feature lets you access your data from anywhere, tracks your customers, records communication history, sorts out information and ...",
+                  "attribution_segments": [
+                    "1492-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "AddressTwo Small Business CRM Review",
+                      "url": "https://www.business-software.com/product/carter-and-company-llc-addresstwo-simple-crm/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo Small Business CRM is small business CRM software that provides users with contact management, email marketing, activity tracking and direct mail ...",
+                      "attribution": "Business-Software.com"
+                    },
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "crozdesk.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1689,
+              "end_idx": 1690,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "AddressTwo is best suited for small businesses, freelancers, and startups seeking a straightforward CRM solution that combines essential sales and marketing tools.",
+              "start_idx": 1690,
+              "end_idx": 1853,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "AddressTwo is best suited for small businesses, freelancers, and startups seeking a straightforward CRM solution that combines essential sales and marketing tools.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1670-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1853,
+              "end_idx": 1854,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1855,
+              "end_idx": 1856,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Its user-friendly interface and affordability make it an attractive option for those transitioning from spreadsheets or looking to streamline their customer relationship management processes.",
+              "start_idx": 1856,
+              "end_idx": 2047,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Its user-friendly interface and affordability make it an attractive option for those transitioning from spreadsheets or looking to streamline their customer relationship management processes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1670-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2047,
+              "end_idx": 2048,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search16",
+              "start_idx": 2049,
+              "end_idx": 2069,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2069,
+              "end_idx": 2070,
+              "refs": [],
+              "alt": "([Software Finder](https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com), [leadspicker.com](https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "AddressTwo: Pricing, Free Demo & Features",
+                  "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "AddressTwo software offers simple CRM tools for managing contacts, follow-ups, and basic marketing campaigns. While it lacks advanced customization options, ...",
+                  "attribution_segments": [
+                    "1670-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                      "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                      "attribution": "leadspicker.com"
+                    },
+                    {
+                      "title": "AddressTwo",
+                      "url": "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is an online CRM software, which makes your entire CRM system web-based and web-enabled. This means that there are no CD's to buy, no software to ...",
+                      "attribution": "Discover Cloud"
+                    },
+                    {
+                      "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                      "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Features included: Automate Email Follow-up and Grow Your Sales; Basic Email Marketing; Manage Relationships; Unlimited Contact Storage; Up to 10 Users. CRM & ...",
+                      "attribution": "GetApp"
+                    },
+                    {
+                      "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                      "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a cloud-based customer relationship management (CRM) solution developed by small business owners. It helps teams manage their contacts, leads, ...",
+                      "attribution": "Software Advice"
+                    },
+                    {
+                      "title": "AddressTwo Review",
+                      "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM solution created specifically for small companies.AddressTwo integrates relational, out-bound selling capabilities like contact ...",
+                      "attribution": "FindMyCRM"
+                    },
+                    {
+                      "title": "AddressTwo CRM | Software Reviews & Alternatives",
+                      "url": "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM that helps your business to generate new relationships, build existing relationships, and track your key relationships that matter ...",
+                      "attribution": "crozdesk.com"
+                    },
+                    {
+                      "title": "AddressTwo CRM – Simple CRM for Small Business ...",
+                      "url": "https://www.addresstwo.com/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "AddressTwo is a simple CRM software that help your small business keep track of the key relationships that matter most.",
+                      "attribution": "addresstwo.com"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Software Finder"
+                },
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Key Features of AddressTwo · Contact Management · Centralized database for storing and organizing customer information · Easy-to-use interface for quick access to ...",
+                  "attribution_segments": [
+                    "1670-2"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "leadspicker.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2178,
+              "end_idx": 2178,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "AddressTwo: Pricing, Free Demo & Features",
+                  "url": "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "attribution": "Software Finder"
+                },
+                {
+                  "title": "AddressTwo Software Reviews, Demo & Pricing - 2025",
+                  "url": "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+                  "attribution": "Software Advice"
+                },
+                {
+                  "title": "Discover AddressTwo - Rated 4.7 | Compare Top CRMs",
+                  "url": "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+                  "attribution": "leadspicker.com"
+                },
+                {
+                  "title": "AddressTwo Review",
+                  "url": "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+                  "attribution": "FindMyCRM"
+                },
+                {
+                  "title": "AddressTwo CRM Review",
+                  "url": "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+                  "attribution": "crozdesk.com"
+                },
+                {
+                  "title": "AddressTwo 2025 Pricing, Features, Reviews & Alternatives | GetApp",
+                  "url": "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+                  "attribution": "GetApp"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 116,
+              "end_ix": 117,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 118,
+              "end_ix": 119,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 258,
+              "end_ix": 259,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 259,
+              "end_ix": 260,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 308,
+              "end_ix": 309,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 378,
+              "end_ix": 379,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 380,
+              "end_ix": 400,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 400,
+              "end_ix": 401,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 426,
+              "end_ix": 427,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 527,
+              "end_ix": 528,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 529,
+              "end_ix": 549,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 549,
+              "end_ix": 550,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 587,
+              "end_ix": 588,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 680,
+              "end_ix": 681,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 682,
+              "end_ix": 702,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 702,
+              "end_ix": 703,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 733,
+              "end_ix": 734,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 844,
+              "end_ix": 845,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 846,
+              "end_ix": 866,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 866,
+              "end_ix": 867,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 902,
+              "end_ix": 903,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1020,
+              "end_ix": 1021,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1022,
+              "end_ix": 1041,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1041,
+              "end_ix": 1042,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1061,
+              "end_ix": 1062,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1172,
+              "end_ix": 1173,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1174,
+              "end_ix": 1193,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1193,
+              "end_ix": 1194,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1217,
+              "end_ix": 1218,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1281,
+              "end_ix": 1282,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1283,
+              "end_ix": 1302,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1302,
+              "end_ix": 1303,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1376,
+              "end_ix": 1377,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1469,
+              "end_ix": 1470,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1471,
+              "end_ix": 1491,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1491,
+              "end_ix": 1492,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1546,
+              "end_ix": 1547,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1647,
+              "end_ix": 1648,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1649,
+              "end_ix": 1669,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1669,
+              "end_ix": 1670,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1689,
+              "end_ix": 1690,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1853,
+              "end_ix": 1854,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1855,
+              "end_ix": 1856,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2047,
+              "end_ix": 2048,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2049,
+              "end_ix": 2069,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2069,
+              "end_ix": 2070,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2178,
+              "end_ix": 2178,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96b868789b99d9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "aca91638-c7e2-4589-bd67-b1b365f26163",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "aca91638-c7e2-4589-bd67-b1b365f26163",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "b664ae54-47ee-4c5d-b883-9f8b48720eb6",
+  "plugin_ids": null,
+  "conversation_id": "6894dedb-1294-8327-a74e-53a3c434ec5c",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.leadspicker.com/crm/addresstwo?utm_source=chatgpt.com",
+    "https://www.findmycrm.com/crm-directories/addresstwo-review?utm_source=chatgpt.com",
+    "https://www.getapp.com/customer-management-software/a/addresstwo/?utm_source=chatgpt.com",
+    "https://www.addresstwo.com/?page_id=48&utm_source=chatgpt.com",
+    "https://www.addresstwo.com/?utm_source=chatgpt.com",
+    "https://www.softwareadvice.com/crm/addresstwo-profile/?utm_source=chatgpt.com",
+    "https://www.discovercloud.com/products/addresstwo?utm_source=chatgpt.com",
+    "https://ug2.addresstwo.com/crm-tutorials/?v=guNmaE78kvc&utm_source=chatgpt.com",
+    "https://softwarefinder.com/crm/addresstwo?utm_source=chatgpt.com",
+    "https://crozdesk.com/software/addresstwo-crm/review?utm_source=chatgpt.com",
+    "https://crozdesk.com/software/addresstwo-crm?utm_source=chatgpt.com",
+    "https://www.business-software.com/product/carter-and-company-llc-addresstwo-simple-crm/?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-4o",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [
+    "gmail",
+    "gcal",
+    "gcontacts"
+  ],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

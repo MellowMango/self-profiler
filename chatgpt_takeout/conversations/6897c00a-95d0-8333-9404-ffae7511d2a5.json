@@ -1,0 +1,2535 @@
+{
+  "title": "Alternatives to Twilio",
+  "create_time": 1754775563.14986,
+  "update_time": 1754775811.033485,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "7c1941cd-f29a-4926-8304-20fb7b2dffab"
+      ]
+    },
+    "7c1941cd-f29a-4926-8304-20fb7b2dffab": {
+      "id": "7c1941cd-f29a-4926-8304-20fb7b2dffab",
+      "message": {
+        "id": "7c1941cd-f29a-4926-8304-20fb7b2dffab",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "3bf5af28-1e0a-4b92-8676-3f419bbc3fa5"
+      ]
+    },
+    "3bf5af28-1e0a-4b92-8676-3f419bbc3fa5": {
+      "id": "3bf5af28-1e0a-4b92-8676-3f419bbc3fa5",
+      "message": {
+        "id": "3bf5af28-1e0a-4b92-8676-3f419bbc3fa5",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7c1941cd-f29a-4926-8304-20fb7b2dffab",
+      "children": [
+        "60aa934d-6b16-428a-a5aa-9860b4e29cb3"
+      ]
+    },
+    "60aa934d-6b16-428a-a5aa-9860b4e29cb3": {
+      "id": "60aa934d-6b16-428a-a5aa-9860b4e29cb3",
+      "message": {
+        "id": "60aa934d-6b16-428a-a5aa-9860b4e29cb3",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775562.309,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "is there an alternative to twilio that i can get a phone number for agents to use given that I'm currently at a hackathon and don't have time to wait for twilio to verify the phone number - if there's a good short-term solution too this is fine"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96ca67e12aeafa01-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3bf5af28-1e0a-4b92-8676-3f419bbc3fa5",
+      "children": [
+        "fe208619-62ae-4f0f-b0d1-856d39af3965"
+      ]
+    },
+    "fe208619-62ae-4f0f-b0d1-856d39af3965": {
+      "id": "fe208619-62ae-4f0f-b0d1-856d39af3965",
+      "message": {
+        "id": "fe208619-62ae-4f0f-b0d1-856d39af3965",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775562.9871066,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"is there an alternative to twilio that i can get a phone number for agents to use given that I'm currently at a hackathon and don't have time to wait for twilio to verify the phone number - if there's a good short-term solution too this is fine\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96ca67e12aeafa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "60aa934d-6b16-428a-a5aa-9860b4e29cb3",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "60aa934d-6b16-428a-a5aa-9860b4e29cb3",
+      "children": [
+        "4936ecb9-8b9b-4cb5-aa18-baaf504655cb"
+      ]
+    },
+    "4936ecb9-8b9b-4cb5-aa18-baaf504655cb": {
+      "id": "4936ecb9-8b9b-4cb5-aa18-baaf504655cb",
+      "message": {
+        "id": "4936ecb9-8b9b-4cb5-aa18-baaf504655cb",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775563.092096,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96ca67e12aeafa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "fe208619-62ae-4f0f-b0d1-856d39af3965",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "fe208619-62ae-4f0f-b0d1-856d39af3965",
+      "children": [
+        "bd3a0d57-c34d-4137-a75d-aa7d19e8d449"
+      ]
+    },
+    "bd3a0d57-c34d-4137-a75d-aa7d19e8d449": {
+      "id": "bd3a0d57-c34d-4137-a75d-aa7d19e8d449",
+      "message": {
+        "id": "bd3a0d57-c34d-4137-a75d-aa7d19e8d449",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775563.0926423,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​Absolutely, Max. Given your time constraints at the hackathon, here are some immediate alternatives to Twilio for acquiring a phone number and enabling agent communication:\n\n---\n\n### 🚀 Quick-Setup Alternatives\n\n1. **TextBee.dev**  \n   An open-source tool that transforms any Android phone into an SMS gateway. Ideal if you have an Android device available. It offers a web dashboard and API for sending and receiving messages. Setup is swift, making it perfect for hackathon scenarios. citeturn0search0\n\n2. **Clerk Chat**  \n   Designed for rapid deployment, Clerk Chat provides instant phone number provisioning without lengthy verification processes. It's tailored for quick SMS marketing and app notifications, making it suitable for short-term projects. citeturn0search2\n\n3. **SMS Gateway Emulator**  \n   This tool emulates the Twilio API, allowing you to send SMS messages through an Android phone. It's a practical solution for testing SMS functionalities without the need for actual Twilio integration. citeturn0search2\n\n---\n\n### 🧠 Considerations\n\n- **Carrier Compliance**: Using personal devices or SIM cards for SMS gateways may violate carrier terms of service. Ensure you review your carrier's policies to avoid potential issues.\n\n- **Scalability**: While these solutions are excellent for immediate needs, they might not scale well for larger applications or production environments. For long-term projects, consider more robust platforms like Telnyx or Plivo.\n\n---\n\nIf you need assistance integrating any of these solutions into your project or have further questions, feel free to ask! "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6897c009fdd08004bc3a9ac1314acc1a",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+                  "title": "I replaced twilio with a tool I built to save hundreds of ...",
+                  "snippet": "So I built my own tool that turns any android phone into an SMS gateway, with a web dashboard and API for sending messages. It works best if you ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com",
+                  "title": "Twilio Alternative for sending text messages",
+                  "snippet": "If you're looking for an alternative with faster verification and no URL restrictions, I suggest trying Clerk Chat. It's quick to set up ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "textellent.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://textellent.com/blog/twilio-alternatives/?utm_source=chatgpt.com",
+                  "title": "5 Best Twilio Alternatives for 2025 (Complete Review)",
+                  "snippet": "Jan 9, 2025 — In this article, we will explore five Twilio alternatives for 2025, highlighting their unique features, pricing structures, and areas of specialization.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Textellent"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "twilio.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/ngrok-for-hackathons?utm_source=chatgpt.com",
+                  "title": "Impressing Your Hackathon with Ngrok, Python, and Flask",
+                  "snippet": "Jun 23, 2020 — The URLs make forwarding incoming Twilio SMS requests or other webhooks to your local development setup fast, easy, and impressive! As ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Twilio"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "telnyx.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://telnyx.com/resources/twilio-verify-api-alternatives?utm_source=chatgpt.com",
+                  "title": "Top 5 Twilio Verify API alternatives",
+                  "snippet": "Aug 20, 2024 — Top Twilio Verify alternatives in today's market · 1. Telnyx Verify API · 2. Vonage Verify API · 3. Authy by Twilio · 4. MessageBird Verify API · 5.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Telnyx"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=HTzl_SduX4c&utm_source=chatgpt.com",
+                  "title": "Top Twilio Alternative for 2025 (Easy to Use & Set Up)",
+                  "snippet": "Lead Connector could be the perfect choice for you it's easy to use and has all the features you need to run your business smoothly.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=AFqLDbGtigo&utm_source=chatgpt.com",
+                  "title": "Best Twilio Alternatives | Twilio vs Bandwidth vs Vonage vs ...",
+                  "snippet": "In this video you will find out some of the Best Twilio Alternatives. Chapters: 0:00 ... 0:47 Vonage vs Twilio 2:42 Plivo vs Twilio 4:23 ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "getvoip.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://getvoip.com/blog/twilio-alternatives/?utm_source=chatgpt.com",
+                  "title": "Top Twilio Alternatives + Why They Are Good",
+                  "snippet": "Sep 9, 2024 — Phone number lookup: Lets users validate a phone number's carrier and network for improved routing, number type (landline, mobile, etc.), ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GetVoIP"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "textdrip.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://textdrip.com/blog/best-twilio-alternatives-sms-solutions?utm_source=chatgpt.com",
+                  "title": "Best Twilio Alternatives in 2025: Top 11 SMS Solutions for ...",
+                  "snippet": "Feb 26, 2025 — In short, Sinch offers reliable messaging and voice APIs that make it a smarter Twilio alternative. The platform offers a smart routing engine ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Textdrip"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "gohighlevel.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://blog.gohighlevel.com/what-does-twilio-do-powerful-text-voice-automations-for-agencies/?utm_source=chatgpt.com",
+                  "title": "Twilio: A Cost-Effective Text and Voice Solutions",
+                  "snippet": "May 6, 2024 — With Twilio Voice, you can automate phone and video calls, obscuring private numbers for privacy and security. One successful example is Callify ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "HighLevel"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "technologyadvice.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+                  "title": "Top Twilio Alternatives for 2025 to Cut Costs & Simplify Use",
+                  "snippet": "Mar 4, 2025 — Find out how top Twilio alternatives, Telnyx, Sinch, and Bandwidth, outperform Twilio for messaging, communication, ease of use, and budget-friendly pricing.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TechnologyAdvice"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "knock.app",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://knock.app/blog/the-top-sms-providers-for-developers?utm_source=chatgpt.com",
+                  "title": "Top 11 SMS providers for developers in 2025 - Knock",
+                  "snippet": "May 6, 2025 — Telnyx built its platform as a developer-friendly Twilio alternative with infrastructure advantages. The SMS service reaches more than 180 ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Knock"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "dev.to",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://dev.to/devteam/announcing-the-twilio-hackathon-on-dev-2lh8?utm_source=chatgpt.com",
+                  "title": "Announcing the Twilio Hackathon on DEV",
+                  "snippet": "Apr 2, 2020 — Running through April 30, this contest will be an opportunity to earn community bragging rights, build impactful projects with Twilio, and win ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "DEV Community"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "abstractapi.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.abstractapi.com/guides/alternatives-to/twilio-lookup-api-alternatives?utm_source=chatgpt.com",
+                  "title": "Top 5 Twilio Lookup API Alternatives in 2025",
+                  "snippet": "Mar 10, 2025 — Veriphone is a comprehensive phone number validation service that ensures the accuracy of phone numbers by identifying their type, location, and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Abstract API"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "ycloud.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+                  "title": "25 Best Twilio Alternatives with Pros, Cons, & Pricing",
+                  "snippet": "May 28, 2025 — Tired of diving into developer docs just to launch a simple campaign? Meet Wati, the Twilio alternative made for business teams, not tech teams.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YCloud"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "engagelab.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.engagelab.com/blog/twilio-alternative?utm_source=chatgpt.com",
+                  "title": "Which is the Top Twilio Alternative in 2025?",
+                  "snippet": "Tyntec is yet another Twilio SMS alternative that brings you reliable communication tools, including SMS and WhatsApp services. The platform has been ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 16
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "EngageLab"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "mobile-text-alerts.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://mobile-text-alerts.com/articles/twilio-alternatives?utm_source=chatgpt.com",
+                  "title": "6 Best Twilio Alternatives for 2025",
+                  "snippet": "Apr 10, 2025 — Vonage is one of the best Twilio alternatives for business phone numbers if you want more control.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 17
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Mobile Text Alerts"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "ringover.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.ringover.com/blog/twilio-alternatives?utm_source=chatgpt.com",
+                  "title": "The 11 Best Twilio Alternatives for 2026 - Ringover",
+                  "snippet": "Nov 5, 2024 — Cometchat is a communication API provider that offers real-time conversational features, including text messaging, voice and video calls, and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 18
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Ringover"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://www.engagelab.com/blog/twilio-alternative?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+            "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+            "https://telnyx.com/resources/twilio-verify-api-alternatives?utm_source=chatgpt.com",
+            "https://www.ringover.com/blog/twilio-alternatives?utm_source=chatgpt.com",
+            "https://knock.app/blog/the-top-sms-providers-for-developers?utm_source=chatgpt.com",
+            "https://getvoip.com/blog/twilio-alternatives/?utm_source=chatgpt.com",
+            "https://textdrip.com/blog/best-twilio-alternatives-sms-solutions?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://frizbit.com/blog/best-5-twilio-alternatives?utm_source=chatgpt.com",
+                "https://news.ycombinator.com/item?id=38528712&utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "Ask HN: What are some great alternatives to Twilio?",
+                  "subtitle": "ycombinator.com",
+                  "domain": "ycombinator.com",
+                  "url": "https://news.ycombinator.com/item?id=38528712&utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "news.ycombinator.com"
+                },
+                {
+                  "title": "Best 5 Twilio Alternatives in 2024 - Frizbit",
+                  "subtitle": "frizbit.com",
+                  "domain": "frizbit.com",
+                  "url": "https://frizbit.com/blog/best-5-twilio-alternatives?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "frizbit.com"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 18,
+              "end_idx": 19,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Given your time constraints at the hackathon, here are some immediate alternatives to Twilio for acquiring a phone number and enabling agent communication:",
+              "start_idx": 19,
+              "end_idx": 174,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Given your time constraints at the hackathon, here are some immediate alternatives to Twilio for acquiring a phone number and enabling agent communication:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 174,
+              "end_idx": 175,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 175,
+              "end_idx": 176,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "citeturn0search0",
+              "start_idx": 490,
+              "end_idx": 509,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([reddit.com](https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "I replaced twilio with a tool I built to save hundreds of ...",
+                  "url": "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+                  "pub_date": 1753184762.752,
+                  "snippet": "So I built my own tool that turns any android phone into an SMS gateway, with a web dashboard and API for sending messages. It works best if you ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 764,
+              "end_idx": 783,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([reddit.com](https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Twilio Alternative for sending text messages",
+                  "url": "https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com",
+                  "pub_date": 1686410663.609,
+                  "snippet": "If you're looking for an alternative with faster verification and no URL restrictions, I suggest trying Clerk Chat. It's quick to set up ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 1019,
+              "end_idx": 1038,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([reddit.com](https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Twilio Alternative for sending text messages",
+                  "url": "https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com",
+                  "pub_date": 1686410663.609,
+                  "snippet": "If you're looking for an alternative with faster verification and no URL restrictions, I suggest trying Clerk Chat. It's quick to set up ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1093,
+              "end_idx": 1094,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Using personal devices or SIM cards for SMS gateways may violate carrier terms of service.",
+              "start_idx": 1094,
+              "end_idx": 1184,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Using personal devices or SIM cards for SMS gateways may violate carrier terms of service.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "176-9",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1184,
+              "end_idx": 1185,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1186,
+              "end_idx": 1187,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Ensure you review your carrier's policies to avoid potential issues.",
+              "start_idx": 1187,
+              "end_idx": 1255,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Ensure you review your carrier's policies to avoid potential issues.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "176-10",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1255,
+              "end_idx": 1256,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1256,
+              "end_idx": 1257,
+              "refs": [],
+              "alt": "([Reddit](https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "I replaced twilio with a tool I built to save hundreds of ...",
+                  "url": "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+                  "pub_date": 1753184762.752,
+                  "snippet": "So I built my own tool that turns any android phone into an SMS gateway, with a web dashboard and API for sending messages. It works best if you ...",
+                  "attribution_segments": [
+                    "176-9"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1278,
+              "end_idx": 1279,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "While these solutions are excellent for immediate needs, they might not scale well for larger applications or production environments.",
+              "start_idx": 1279,
+              "end_idx": 1413,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "While these solutions are excellent for immediate needs, they might not scale well for larger applications or production environments.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1257-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1413,
+              "end_idx": 1414,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1415,
+              "end_idx": 1416,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "For long-term projects, consider more robust platforms like Telnyx or Plivo.",
+              "start_idx": 1416,
+              "end_idx": 1492,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "For long-term projects, consider more robust platforms like Telnyx or Plivo.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1257-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1492,
+              "end_idx": 1493,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1493,
+              "end_idx": 1494,
+              "refs": [],
+              "alt": "([Knock](https://knock.app/blog/the-top-sms-providers-for-developers?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Top 11 SMS providers for developers in 2025 - Knock",
+                  "url": "https://knock.app/blog/the-top-sms-providers-for-developers?utm_source=chatgpt.com",
+                  "pub_date": 1746532800.0,
+                  "snippet": "May 6, 2025 — Telnyx built its platform as a developer-friendly Twilio alternative with infrastructure advantages. The SMS service reaches more than 180 ...",
+                  "attribution_segments": [
+                    "1257-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Which is the Top Twilio Alternative in 2025?",
+                      "url": "https://www.engagelab.com/blog/twilio-alternative?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Tyntec is yet another Twilio SMS alternative that brings you reliable communication tools, including SMS and WhatsApp services. The platform has been ...",
+                      "attribution": "EngageLab"
+                    },
+                    {
+                      "title": "Top 5 Twilio Verify API alternatives",
+                      "url": "https://telnyx.com/resources/twilio-verify-api-alternatives?utm_source=chatgpt.com",
+                      "pub_date": 1724025600.0,
+                      "snippet": "Aug 20, 2024 — Top Twilio Verify alternatives in today's market · 1. Telnyx Verify API · 2. Vonage Verify API · 3. Authy by Twilio · 4. MessageBird Verify API · 5.",
+                      "attribution": "Telnyx"
+                    },
+                    {
+                      "title": "Top Twilio Alternatives for 2025 to Cut Costs & Simplify Use",
+                      "url": "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+                      "pub_date": 1741094319.0,
+                      "snippet": "Mar 4, 2025 — Find out how top Twilio alternatives, Telnyx, Sinch, and Bandwidth, outperform Twilio for messaging, communication, ease of use, and budget-friendly pricing.",
+                      "attribution": "TechnologyAdvice"
+                    },
+                    {
+                      "title": "The 11 Best Twilio Alternatives for 2026 - Ringover",
+                      "url": "https://www.ringover.com/blog/twilio-alternatives?utm_source=chatgpt.com",
+                      "pub_date": 1730764800.0,
+                      "snippet": "Nov 5, 2024 — Cometchat is a communication API provider that offers real-time conversational features, including text messaging, voice and video calls, and ...",
+                      "attribution": "Ringover"
+                    },
+                    {
+                      "title": "Best Twilio Alternatives in 2025: Top 11 SMS Solutions for ...",
+                      "url": "https://textdrip.com/blog/best-twilio-alternatives-sms-solutions?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Feb 26, 2025 — In short, Sinch offers reliable messaging and voice APIs that make it a smarter Twilio alternative. The platform offers a smart routing engine ...",
+                      "attribution": "Textdrip"
+                    },
+                    {
+                      "title": "Top Twilio Alternatives + Why They Are Good",
+                      "url": "https://getvoip.com/blog/twilio-alternatives/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Sep 9, 2024 — Phone number lookup: Lets users validate a phone number's carrier and network for improved routing, number type (landline, mobile, etc.), ...",
+                      "attribution": "GetVoIP"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Knock"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 1621,
+              "end_idx": 1621,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "I replaced twilio with a tool I built to save hundreds of ...",
+                  "url": "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+                  "attribution": "Reddit"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 18,
+              "end_ix": 19,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 174,
+              "end_ix": 175,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 175,
+              "end_ix": 176,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 490,
+              "end_ix": 509,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 764,
+              "end_ix": 783,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1019,
+              "end_ix": 1038,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1093,
+              "end_ix": 1094,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1184,
+              "end_ix": 1185,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1186,
+              "end_ix": 1187,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1255,
+              "end_ix": 1256,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1256,
+              "end_ix": 1257,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1278,
+              "end_ix": 1279,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1413,
+              "end_ix": 1414,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1415,
+              "end_ix": 1416,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1492,
+              "end_ix": 1493,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1493,
+              "end_ix": 1494,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1621,
+              "end_ix": 1621,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96ca67e12aeafa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "4936ecb9-8b9b-4cb5-aa18-baaf504655cb",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "4936ecb9-8b9b-4cb5-aa18-baaf504655cb",
+      "children": [
+        "60c7c8aa-7328-4186-8c5f-193d509a3ef5"
+      ]
+    },
+    "60c7c8aa-7328-4186-8c5f-193d509a3ef5": {
+      "id": "60c7c8aa-7328-4186-8c5f-193d509a3ef5",
+      "message": {
+        "id": "60c7c8aa-7328-4186-8c5f-193d509a3ef5",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775802.682,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "i don't have an android - and clerk chat is giving me problems - could i do it on whatsapp or just skip twilio and make the tenant messaging within the app?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "selected_github_repos": [],
+          "system_hints": [
+            "search"
+          ],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "bd3a0d57-c34d-4137-a75d-aa7d19e8d449",
+      "children": [
+        "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e"
+      ]
+    },
+    "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e": {
+      "id": "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e",
+      "message": {
+        "id": "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775803.488508,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_system_message": true,
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "60c7c8aa-7328-4186-8c5f-193d509a3ef5",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "60c7c8aa-7328-4186-8c5f-193d509a3ef5",
+      "children": [
+        "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446"
+      ]
+    },
+    "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446": {
+      "id": "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446",
+      "message": {
+        "id": "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775803.6778562,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f7523f02-aaa4-46e0-9f7f-4aa25e6ed16e",
+      "children": [
+        "8c839197-ee1e-402b-aca2-aa712867e6b0"
+      ]
+    },
+    "8c839197-ee1e-402b-aca2-aa712867e6b0": {
+      "id": "8c839197-ee1e-402b-aca2-aa712867e6b0",
+      "message": {
+        "id": "8c839197-ee1e-402b-aca2-aa712867e6b0",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754775803.4864902,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"i don't have an android - and clerk chat is giving me problems - could i do it on whatsapp or just skip twilio and make the tenant messaging within the app?\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "d83e8cc7-1df2-4e55-aae7-dc2a72ef9446",
+      "children": [
+        "f7ad35bf-22dc-42a2-bbc8-d8be11a46225"
+      ]
+    },
+    "f7ad35bf-22dc-42a2-bbc8-d8be11a46225": {
+      "id": "f7ad35bf-22dc-42a2-bbc8-d8be11a46225",
+      "message": {
+        "id": "f7ad35bf-22dc-42a2-bbc8-d8be11a46225",
+        "author": {
+          "role": "tool",
+          "name": "web.run",
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775804.3599937,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "www.reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/",
+                  "title": "Official or unofficial API for WhatsApp Messenger.",
+                  "snippet": "Using only one or two Twilio branded numbers provided through their sandbox to experiment with the official WhatsApp Business API. Having users ...",
+                  "ref_id": null,
+                  "pub_date": 1556142925.184,
+                  "attribution": "www.reddit.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/",
+                  "title": "Alternatives for Twilio for whatsapp messages : r/webdev",
+                  "snippet": "Wati is a much better option—cheaper, easier to set up, and built specifically for WhatsApp. It doesn't charge per template like Twilio, which ...",
+                  "ref_id": null,
+                  "pub_date": 1730284026.966,
+                  "attribution": "www.reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Gupshup",
+                  "title": "Gupshup",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1750144503.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/CEQUENS",
+                  "title": "CEQUENS",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1738938677.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Cequens",
+                  "title": "Cequens",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1741654949.0,
+                  "attribution": "en.wikipedia.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0",
+                  "title": "How to get FREE WhatsApp Business API in 10 minutes | Step ...",
+                  "snippet": "English tutorial on how to apply for FREE WhatsApp Business API in just 10 minutes using AiSensy. Want to apply for WhatsApp Business API ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.youtube.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/discovery-at-nesta/combining-whatsapp-with-large-language-models-prototyping-with-twilio-and-flask-c29228d80feb",
+                  "title": "Combining WhatsApp with large language models",
+                  "snippet": "A simple WhatsApp chatbot prototype using a large language model to answer questions and generate activity ideas.",
+                  "ref_id": null,
+                  "pub_date": 1692113239.108,
+                  "attribution": "medium.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "botpenguin.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://botpenguin.com/blogs/twilio-alternatives",
+                  "title": "5 Twilio Alternatives that You Can Try Right Now!",
+                  "snippet": "Feb 27, 2025 — Exploring Twilio alternatives like Plivo, Vonage, Sinch, Bandwidth, and TextMagic can offer more user-friendly, cost-effective, and customizable ...",
+                  "ref_id": null,
+                  "pub_date": 1671148800.0,
+                  "attribution": "botpenguin.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.wappbiz.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.wappbiz.com/blogs/twilio-alternatives/",
+                  "title": "Top 10 Best Twilio Alternatives for WhatsApp Business API ...",
+                  "snippet": "Nov 20, 2024 — DoubleTick is a customer-friendly Whatsapp API for small- to medium-sized businesses. It makes WhatsApp marketing very easy as easy automation, ...",
+                  "ref_id": null,
+                  "pub_date": 1732104139.0,
+                  "attribution": "www.wappbiz.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "apidog.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://apidog.com/blog/whatsapp-business-api-for-free/",
+                  "title": "How to use WhatsApp Business API for free ( Complete ...",
+                  "snippet": "The WhatsApp Business API enables businesses to automate and scale customer interactions, but access often requires Meta approval and costs.",
+                  "ref_id": null,
+                  "pub_date": 1742889012.0,
+                  "attribution": "apidog.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "zixflow.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://zixflow.com/blog/whatsapp-api-providers",
+                  "title": "23 Best WhatsApp API Providers for Businesses in 2025 ...",
+                  "snippet": "The best WhatsApp API providers include Zixflow, Twilio, Intrakt, Wati, Infobip, Brevo, Tyntec, Ameyo, BotSpace, DelightChat, DashCX, 360Dialog, Verloop, ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "zixflow.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "dev.to",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2",
+                  "title": "How I Built A Whatsapp Bot For Free (No third-party service)",
+                  "snippet": "Jun 12, 2021 — So I jumped to Twilio WhatsApp Business API and the cost was fair $0.0042 to send a WhatsApp Template message and $0.005 for WhatsApp ...",
+                  "ref_id": null,
+                  "pub_date": 1623545065.0,
+                  "attribution": "dev.to"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "gallabox.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://gallabox.com/blog/twilio-alternatives-whatsapp-api",
+                  "title": "Top 12 Twilio alternatives for WhatsApp APIs",
+                  "snippet": "Explore a comprehensive list of the best Twilio alternatives for WhatsApp Business APIs. Find the perfect solution for your needs.",
+                  "ref_id": null,
+                  "pub_date": 1750809600.0,
+                  "attribution": "gallabox.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.capterra.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.capterra.com/compare/180158-10005471/Twilio-Communications-Platform-vs-WhatsApp-Business-API",
+                  "title": "Compare Twilio vs WhatsApp Business API 2025",
+                  "snippet": "Jul 12, 2025 — Unsure of what to choose? Check Capterra to compare Twilio and WhatsApp Business API based on pricing, features, product details, ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.capterra.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "technologyadvice.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://technologyadvice.com/blog/information-technology/twilio-alternatives/",
+                  "title": "Top Twilio Alternatives for 2025 to Cut Costs & Simplify Use",
+                  "snippet": "Mar 4, 2025 — Find out how top Twilio alternatives, Telnyx, Sinch, and Bandwidth, outperform Twilio for messaging, communication, ease of use, and budget-friendly pricing.",
+                  "ref_id": null,
+                  "pub_date": 1741094319.0,
+                  "attribution": "technologyadvice.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "emitrr.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://emitrr.com/blog/twilio-alternative/",
+                  "title": "Twilio Not Right for You? Here Are the 10 Best Alternatives ...",
+                  "snippet": "10 Best Twilio Alternatives: 1.Emitrr 2.Sinch 3.Plivo 4.Vonage 5.Bandwidth 6.MessageBird 7.Amazon Web Services (AWS) 8.Infobip 9.Podium 10.Telnyx.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "emitrr.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.ycloud.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors",
+                  "title": "25 Best Twilio Alternatives with Pros, Cons, & Pricing",
+                  "snippet": "May 28, 2025 — Meet Wati, the Twilio alternative made for business teams, not tech teams. Built as a no-code WhatsApp Business API platform, Wati helps you ...",
+                  "ref_id": null,
+                  "pub_date": 1748431630.122,
+                  "attribution": "www.ycloud.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "wabaconnect.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/",
+                  "title": "10 Top WhatsApp Business API Providers in 2025",
+                  "snippet": "Feb 14, 2025 — 10 Top WhatsApp Business API Providers in 2025 · 1. WABA Connect · 2. Zixflow · 3. SleekFlow WhatsApp API Provider · 4. 360dialog · 5. Twilio · 6.",
+                  "ref_id": null,
+                  "pub_date": 1739533519.0,
+                  "attribution": "wabaconnect.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.webmaxy.co",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/",
+                  "title": "Top Twilio Alternatives for WhatsApp APIs",
+                  "snippet": "Jun 25, 2025 — These alternatives mostly give more customized solutions for businesses primarily using WhatsApp for customer communication. WebMaxy, Gallabox, ...",
+                  "ref_id": null,
+                  "pub_date": 1750834137.0,
+                  "attribution": "www.webmaxy.co"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.wati.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.wati.io/blog/twilio-alternative/",
+                  "title": "Wati vs Twilio: Finding Your Ideal Twilio Alternative",
+                  "snippet": "May 20, 2024 — Wati, for instance, focuses on simplicity and user-friendly interfaces, making it an ideal Twilio alternative for businesses of all sizes.",
+                  "ref_id": null,
+                  "pub_date": 1716204155.0,
+                  "attribution": "www.wati.io"
+                }
+              ]
+            }
+          ],
+          "debug_sonic_thread_id": "thread_6897c009fdd08004bc3a9ac1314acc1a",
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "8c839197-ee1e-402b-aca2-aa712867e6b0",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8c839197-ee1e-402b-aca2-aa712867e6b0",
+      "children": [
+        "176a9963-b9e6-4ff6-9317-41580ee4083b"
+      ]
+    },
+    "176a9963-b9e6-4ff6-9317-41580ee4083b": {
+      "id": "176a9963-b9e6-4ff6-9317-41580ee4083b",
+      "message": {
+        "id": "176a9963-b9e6-4ff6-9317-41580ee4083b",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754775805.907735,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You're right to think outside the box. Grab what wins fast—you’re at a hackathon, not a PhD program in API setup. Let’s slice into your options:\n\n---\n\n###  Option 1: Use WhatsApp via a Quick Business API Provider\n\nThere are providers designed for friction-free onboarding—no weeks of waiting, no corporate rigmarole:\n\n- **WABA Connect**  \n  Offers activation in *5–10 minutes*, free 7-day trial, and access to features like no-code chatbots and collaborative inboxes. A legit play for hackathons.citeturn0search12\n\n- **Wati**  \n  Built for ease, automation, and speed. No-code setup and built-in mobile app management make it a killer choice when time matters.citeturn0search4turn0search1\n\n- **DoubleTick**, **Gallabox**, **Infobip**, **SleekFlow**, **WebMaxy**, **AiSensy**  \n  All reliable alternatives tailored to WhatsApp messaging with varying pricing, customization, and setup paths.citeturn0search2turn0search14turn0search12\n\n**TL;DR**: If you want messaging fast without Twilio, go **WABA Connect** (blazing quick) or **Wati** (super user-friendly). Both get you up and running ASAP.\n\n---\n\n### Option 2: Do In-App Messaging—Skip WhatsApp Entirely\n\nIf you're stuck or WhatsApp integration is giving grief, pivot to **in-app messaging** for tenants. \n\n**Pros:**\n- **Zero delays**—no external API approvals, no number verification.\n- **Total control**—you craft UX, UI, flow. Full flexibility.\n- **Scalable and internal**—you avoid per-message costs and external complexity.\n\n**Cons:**\n- Requires building at least a basic chat system—frontend + real-time backend.\n- Might feel like extra dev work, but fully doable in a hackathon if scoped tightly.\n\n---\n\n###  Final Recommendation\n\n- **Best for speed & outside:** Go with **WABA Connect** or **Wati**. Get WhatsApp up and running in minutes.\n- **Best for full control & simplicity:** Build a lean in-app messaging module. You own it, you move fast, zero red tape.\n\nTell you what—want a skeleton template for in-app messaging (maybe Firebase, Pusher, or socket.io)? Or guidance picking between Wati vs. WABA Connect? I’ve got you covered."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "content_references": [
+            {
+              "matched_text": "You're right to think outside the box. Grab what wins fast—you’re at a hackathon, not a PhD program in API setup. Let’s slice into your options:",
+              "start_idx": 0,
+              "end_idx": 144,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "You're right to think outside the box. Grab what wins fast—you’re at a hackathon, not a PhD program in API setup. Let’s slice into your options:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "There are providers designed for friction-free onboarding—no weeks of waiting, no corporate rigmarole:",
+              "start_idx": 214,
+              "end_idx": 316,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "There are providers designed for friction-free onboarding—no weeks of waiting, no corporate rigmarole:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Offers activation in *5–10 minutes*, free 7-day trial, and access to features like no-code chatbots and collaborative inboxes. A legit play for hackathons.",
+              "start_idx": 341,
+              "end_idx": 496,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Offers activation in *5–10 minutes*, free 7-day trial, and access to features like no-code chatbots and collaborative inboxes. A legit play for hackathons.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search12",
+              "start_idx": 496,
+              "end_idx": 516,
+              "safe_urls": [
+                "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([WABA Connect](https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "10 Top WhatsApp Business API Providers in 2025",
+                  "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                  "pub_date": 1739533519.0,
+                  "snippet": "Feb 14, 2025 — 10 Top WhatsApp Business API Providers in 2025 · 1. WABA Connect · 2. Zixflow · 3. SleekFlow WhatsApp API Provider · 4. 360dialog · 5. Twilio · 6.",
+                  "attribution_segments": [
+                    "0-2"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "WABA Connect"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "10 Top WhatsApp Business API Providers in 2025",
+                  "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                  "pub_date": 1739533519.0,
+                  "snippet": "Feb 14, 2025 — 10 Top WhatsApp Business API Providers in 2025 · 1. WABA Connect · 2. Zixflow · 3. SleekFlow WhatsApp API Provider · 4. 360dialog · 5. Twilio · 6.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "Built for ease, automation, and speed. No-code setup and built-in mobile app management make it a killer choice when time matters.",
+              "start_idx": 533,
+              "end_idx": 663,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Built for ease, automation, and speed. No-code setup and built-in mobile app management make it a killer choice when time matters.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "516-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search4turn0search1",
+              "start_idx": 663,
+              "end_idx": 695,
+              "safe_urls": [
+                "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([YCloud](https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com), [Reddit](https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "25 Best Twilio Alternatives with Pros, Cons, & Pricing",
+                  "url": "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+                  "pub_date": 1748431630.122,
+                  "snippet": "May 28, 2025 — Meet Wati, the Twilio alternative made for business teams, not tech teams. Built as a no-code WhatsApp Business API platform, Wati helps you ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "YCloud"
+                },
+                {
+                  "title": "Alternatives for Twilio for whatsapp messages : r/webdev",
+                  "url": "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                  "pub_date": 1730284026.966,
+                  "snippet": "Wati is a much better option—cheaper, easier to set up, and built specifically for WhatsApp. It doesn't charge per template like Twilio, which ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "25 Best Twilio Alternatives with Pros, Cons, & Pricing",
+                  "url": "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+                  "pub_date": 1748431630.122,
+                  "snippet": "May 28, 2025 — Meet Wati, the Twilio alternative made for business teams, not tech teams. Built as a no-code WhatsApp Business API platform, Wati helps you ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Alternatives for Twilio for whatsapp messages : r/webdev",
+                  "url": "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                  "pub_date": 1730284026.966,
+                  "snippet": "Wati is a much better option—cheaper, easier to set up, and built specifically for WhatsApp. It doesn't charge per template like Twilio, which ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**DoubleTick**, **Gallabox**, **Infobip**, **SleekFlow**, **WebMaxy**, **AiSensy**",
+              "start_idx": 699,
+              "end_idx": 781,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**DoubleTick**, **Gallabox**, **Infobip**, **SleekFlow**, **WebMaxy**, **AiSensy**",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "695-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "All reliable alternatives tailored to WhatsApp messaging with varying pricing, customization, and setup paths.",
+              "start_idx": 786,
+              "end_idx": 896,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "All reliable alternatives tailored to WhatsApp messaging with varying pricing, customization, and setup paths.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "695-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search2turn0search14turn0search12",
+              "start_idx": 896,
+              "end_idx": 943,
+              "safe_urls": [
+                "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2?utm_source=chatgpt.com",
+                "https://emitrr.com/blog/twilio-alternative/?utm_source=chatgpt.com",
+                "https://gallabox.com/blog/twilio-alternatives-whatsapp-api?utm_source=chatgpt.com",
+                "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+                "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+                "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+                "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0&utm_source=chatgpt.com",
+                "https://zixflow.com/blog/whatsapp-api-providers?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([wappbiz.com](https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Top 10 Best Twilio Alternatives for WhatsApp Business API ...",
+                  "url": "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+                  "pub_date": 1732104139.0,
+                  "snippet": "Nov 20, 2024 — DoubleTick is a customer-friendly Whatsapp API for small- to medium-sized businesses. It makes WhatsApp marketing very easy as easy automation, ...",
+                  "attribution_segments": [
+                    "695-0",
+                    "695-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Top Twilio Alternatives for WhatsApp APIs",
+                      "url": "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+                      "pub_date": 1750834137.0,
+                      "snippet": "Jun 25, 2025 — These alternatives mostly give more customized solutions for businesses primarily using WhatsApp for customer communication. WebMaxy, Gallabox, ...",
+                      "attribution": "webmaxy.co"
+                    },
+                    {
+                      "title": "10 Top WhatsApp Business API Providers in 2025",
+                      "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                      "pub_date": 1739533519.0,
+                      "snippet": "Feb 14, 2025 — 10 Top WhatsApp Business API Providers in 2025 · 1. WABA Connect · 2. Zixflow · 3. SleekFlow WhatsApp API Provider · 4. 360dialog · 5. Twilio · 6.",
+                      "attribution": "WABA Connect"
+                    },
+                    {
+                      "title": "Alternatives for Twilio for whatsapp messages : r/webdev",
+                      "url": "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                      "pub_date": 1730284026.966,
+                      "snippet": "Wati is a much better option—cheaper, easier to set up, and built specifically for WhatsApp. It doesn't charge per template like Twilio, which ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Top 12 Twilio alternatives for WhatsApp APIs",
+                      "url": "https://gallabox.com/blog/twilio-alternatives-whatsapp-api?utm_source=chatgpt.com",
+                      "pub_date": 1750809600.0,
+                      "snippet": "Explore a comprehensive list of the best Twilio alternatives for WhatsApp Business APIs. Find the perfect solution for your needs.",
+                      "attribution": "gallabox.com"
+                    },
+                    {
+                      "title": "23 Best WhatsApp API Providers for Businesses in 2025 ...",
+                      "url": "https://zixflow.com/blog/whatsapp-api-providers?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The best WhatsApp API providers include Zixflow, Twilio, Intrakt, Wati, Infobip, Brevo, Tyntec, Ameyo, BotSpace, DelightChat, DashCX, 360Dialog, Verloop, ...",
+                      "attribution": "zixflow.com"
+                    },
+                    {
+                      "title": "How to get FREE WhatsApp Business API in 10 minutes | Step ...",
+                      "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "English tutorial on how to apply for FREE WhatsApp Business API in just 10 minutes using AiSensy. Want to apply for WhatsApp Business API ...",
+                      "attribution": "youtube.com"
+                    },
+                    {
+                      "title": "Official or unofficial API for WhatsApp Messenger.",
+                      "url": "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/?utm_source=chatgpt.com",
+                      "pub_date": 1556142925.184,
+                      "snippet": "Using only one or two Twilio branded numbers provided through their sandbox to experiment with the official WhatsApp Business API. Having users ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "How I Built A Whatsapp Bot For Free (No third-party service)",
+                      "url": "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2?utm_source=chatgpt.com",
+                      "pub_date": 1623545065.0,
+                      "snippet": "Jun 12, 2021 — So I jumped to Twilio WhatsApp Business API and the cost was fair $0.0042 to send a WhatsApp Template message and $0.005 for WhatsApp ...",
+                      "attribution": "dev.to"
+                    },
+                    {
+                      "title": "Top Twilio Alternatives for 2025 to Cut Costs & Simplify Use",
+                      "url": "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+                      "pub_date": 1741094319.0,
+                      "snippet": "Mar 4, 2025 — Find out how top Twilio alternatives, Telnyx, Sinch, and Bandwidth, outperform Twilio for messaging, communication, ease of use, and budget-friendly pricing.",
+                      "attribution": "technologyadvice.com"
+                    },
+                    {
+                      "title": "Twilio Not Right for You? Here Are the 10 Best Alternatives ...",
+                      "url": "https://emitrr.com/blog/twilio-alternative/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "10 Best Twilio Alternatives: 1.Emitrr 2.Sinch 3.Plivo 4.Vonage 5.Bandwidth 6.MessageBird 7.Amazon Web Services (AWS) 8.Infobip 9.Podium 10.Telnyx.",
+                      "attribution": "emitrr.com"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 15
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "wappbiz.com"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Top 10 Best Twilio Alternatives for WhatsApp Business API ...",
+                  "url": "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+                  "pub_date": 1732104139.0,
+                  "snippet": "Nov 20, 2024 — DoubleTick is a customer-friendly Whatsapp API for small- to medium-sized businesses. It makes WhatsApp marketing very easy as easy automation, ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Top Twilio Alternatives for WhatsApp APIs",
+                  "url": "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+                  "pub_date": 1750834137.0,
+                  "snippet": "Jun 25, 2025 — These alternatives mostly give more customized solutions for businesses primarily using WhatsApp for customer communication. WebMaxy, Gallabox, ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "10 Top WhatsApp Business API Providers in 2025",
+                  "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                  "pub_date": 1739533519.0,
+                  "snippet": "Feb 14, 2025 — 10 Top WhatsApp Business API Providers in 2025 · 1. WABA Connect · 2. Zixflow · 3. SleekFlow WhatsApp API Provider · 4. 360dialog · 5. Twilio · 6.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2105,
+              "end_idx": 2105,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "10 Top WhatsApp Business API Providers in 2025",
+                  "url": "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+                  "attribution": "WABA Connect"
+                },
+                {
+                  "title": "25 Best Twilio Alternatives with Pros, Cons, & Pricing",
+                  "url": "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+                  "attribution": "YCloud"
+                },
+                {
+                  "title": "Alternatives for Twilio for whatsapp messages : r/webdev",
+                  "url": "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+                  "attribution": "Reddit"
+                },
+                {
+                  "title": "Top 10 Best Twilio Alternatives for WhatsApp Business API ...",
+                  "url": "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+                  "attribution": "wappbiz.com"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "safe_urls": [
+            "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+            "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+            "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2?utm_source=chatgpt.com",
+            "https://emitrr.com/blog/twilio-alternative/?utm_source=chatgpt.com",
+            "https://gallabox.com/blog/twilio-alternatives-whatsapp-api?utm_source=chatgpt.com",
+            "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+            "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+            "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+            "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+            "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0&utm_source=chatgpt.com",
+            "https://zixflow.com/blog/whatsapp-api-providers?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "gallabox.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://gallabox.com/blog/twilio-alternatives-whatsapp-api?utm_source=chatgpt.com",
+                  "title": "Top 12 Twilio alternatives for WhatsApp APIs",
+                  "snippet": "Explore a comprehensive list of the best Twilio alternatives for WhatsApp Business APIs. Find the perfect solution for your needs.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "pub_date": null,
+                  "attribution": "gallabox.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/?utm_source=chatgpt.com",
+                  "title": "Official or unofficial API for WhatsApp Messenger.",
+                  "snippet": "Using only one or two Twilio branded numbers provided through their sandbox to experiment with the official WhatsApp Business API. Having users ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "pub_date": null,
+                  "attribution": "reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "dev.to",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2?utm_source=chatgpt.com",
+                  "title": "How I Built A Whatsapp Bot For Free (No third-party service)",
+                  "snippet": "Jun 12, 2021 — So I jumped to Twilio WhatsApp Business API and the cost was fair $0.0042 to send a WhatsApp Template message and $0.005 for WhatsApp ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "pub_date": null,
+                  "attribution": "dev.to"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "technologyadvice.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+                  "title": "Top Twilio Alternatives for 2025 to Cut Costs & Simplify Use",
+                  "snippet": "Mar 4, 2025 — Find out how top Twilio alternatives, Telnyx, Sinch, and Bandwidth, outperform Twilio for messaging, communication, ease of use, and budget-friendly pricing.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "pub_date": null,
+                  "attribution": "technologyadvice.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0&utm_source=chatgpt.com",
+                  "title": "How to get FREE WhatsApp Business API in 10 minutes | Step ...",
+                  "snippet": "English tutorial on how to apply for FREE WhatsApp Business API in just 10 minutes using AiSensy. Want to apply for WhatsApp Business API ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "pub_date": null,
+                  "attribution": "youtube.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "emitrr.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://emitrr.com/blog/twilio-alternative/?utm_source=chatgpt.com",
+                  "title": "Twilio Not Right for You? Here Are the 10 Best Alternatives ...",
+                  "snippet": "10 Best Twilio Alternatives: 1.Emitrr 2.Sinch 3.Plivo 4.Vonage 5.Bandwidth 6.MessageBird 7.Amazon Web Services (AWS) 8.Infobip 9.Podium 10.Telnyx.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "pub_date": null,
+                  "attribution": "emitrr.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "apidog.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://apidog.com/blog/whatsapp-business-api-for-free/?utm_source=chatgpt.com",
+                  "title": "How to use WhatsApp Business API for free ( Complete ...",
+                  "snippet": "The WhatsApp Business API enables businesses to automate and scale customer interactions, but access often requires Meta approval and costs.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "pub_date": null,
+                  "attribution": "apidog.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "botpenguin.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://botpenguin.com/blogs/twilio-alternatives?utm_source=chatgpt.com",
+                  "title": "5 Twilio Alternatives that You Can Try Right Now!",
+                  "snippet": "Feb 27, 2025 — Exploring Twilio alternatives like Plivo, Vonage, Sinch, Bandwidth, and TextMagic can offer more user-friendly, cost-effective, and customizable ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "pub_date": null,
+                  "attribution": "botpenguin.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "capterra.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.capterra.com/compare/180158-10005471/Twilio-Communications-Platform-vs-WhatsApp-Business-API?utm_source=chatgpt.com",
+                  "title": "Compare Twilio vs WhatsApp Business API 2025",
+                  "snippet": "Jul 12, 2025 — Unsure of what to choose? Check Capterra to compare Twilio and WhatsApp Business API based on pricing, features, product details, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "pub_date": null,
+                  "attribution": "capterra.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/discovery-at-nesta/combining-whatsapp-with-large-language-models-prototyping-with-twilio-and-flask-c29228d80feb?utm_source=chatgpt.com",
+                  "title": "Combining WhatsApp with large language models",
+                  "snippet": "A simple WhatsApp chatbot prototype using a large language model to answer questions and generate activity ideas.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "pub_date": null,
+                  "attribution": "medium.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "webmaxy.co",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+                  "title": "Top Twilio Alternatives for WhatsApp APIs",
+                  "snippet": "Jun 25, 2025 — These alternatives mostly give more customized solutions for businesses primarily using WhatsApp for customer communication. WebMaxy, Gallabox, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "pub_date": null,
+                  "attribution": "webmaxy.co"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "zixflow.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://zixflow.com/blog/whatsapp-api-providers?utm_source=chatgpt.com",
+                  "title": "23 Best WhatsApp API Providers for Businesses in 2025 ...",
+                  "snippet": "The best WhatsApp API providers include Zixflow, Twilio, Intrakt, Wati, Infobip, Brevo, Tyntec, Ameyo, BotSpace, DelightChat, DashCX, 360Dialog, Verloop, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "pub_date": null,
+                  "attribution": "zixflow.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "wati.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.wati.io/blog/twilio-alternative/?utm_source=chatgpt.com",
+                  "title": "Wati vs Twilio: Finding Your Ideal Twilio Alternative",
+                  "snippet": "May 20, 2024 — Wati, for instance, focuses on simplicity and user-friendly interfaces, making it an ideal Twilio alternative for businesses of all sizes.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 16
+                  },
+                  "pub_date": null,
+                  "attribution": "wati.io"
+                }
+              ]
+            }
+          ],
+          "citations": [],
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96ca6dc12e0dfa01-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "f7ad35bf-22dc-42a2-bbc8-d8be11a46225",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f7ad35bf-22dc-42a2-bbc8-d8be11a46225",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "176a9963-b9e6-4ff6-9317-41580ee4083b",
+  "plugin_ids": null,
+  "conversation_id": "6897c00a-95d0-8333-9404-ffae7511d2a5",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://textdrip.com/blog/best-twilio-alternatives-sms-solutions?utm_source=chatgpt.com",
+    "https://telnyx.com/resources/twilio-verify-api-alternatives?utm_source=chatgpt.com",
+    "https://getvoip.com/blog/twilio-alternatives/?utm_source=chatgpt.com",
+    "https://www.ringover.com/blog/twilio-alternatives?utm_source=chatgpt.com",
+    "https://technologyadvice.com/blog/information-technology/twilio-alternatives/?utm_source=chatgpt.com",
+    "https://gallabox.com/blog/twilio-alternatives-whatsapp-api?utm_source=chatgpt.com",
+    "https://github.com/huggingface/transformers",
+    "https://emitrr.com/blog/twilio-alternative/?utm_source=chatgpt.com",
+    "https://dev.to/cyril_ogoh/i-built-a-whatsapp-bot-and-linked-it-to-my-site-free-no-third-party-service-23f2?utm_source=chatgpt.com",
+    "https://zixflow.com/blog/whatsapp-api-providers?utm_source=chatgpt.com",
+    "https://wabaconnect.com/10-top-whatsapp-business-api-providers-in-2025/?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/twilio/comments/14630gh/twilio_alternative_for_sending_text_messages/?utm_source=chatgpt.com",
+    "https://www.ycloud.com/blog/top-twilio-alternatives-and-competitors?utm_source=chatgpt.com",
+    "https://www.wappbiz.com/blogs/twilio-alternatives/?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/opensource/comments/1m6bwdq/i_replaced_twilio_with_a_tool_i_built_to_save/?utm_source=chatgpt.com",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://www.engagelab.com/blog/twilio-alternative?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=UIH0nvDgxw0&utm_source=chatgpt.com",
+    "https://knock.app/blog/the-top-sms-providers-for-developers?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://www.reddit.com/r/webdev/comments/1gfjbak/alternatives_for_twilio_for_whatsapp_messages/?utm_source=chatgpt.com",
+    "https://www.webmaxy.co/blog/whatsapp-business-api/twilio-alternatives/?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/AskProgramming/comments/bh0kdl/official_or_unofficial_api_for_whatsapp_messenger/?utm_source=chatgpt.com",
+    "https://github.com/lxe/simple-llm-finetuner"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

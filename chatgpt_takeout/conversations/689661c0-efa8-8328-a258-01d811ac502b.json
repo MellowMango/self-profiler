@@ -1,0 +1,222 @@
+{
+  "title": "Entering negative values FAFSA",
+  "create_time": 1754685895.915254,
+  "update_time": 1754685902.778863,
+  "mapping": {
+    "99f6a51e-cee2-4f92-bd69-81ba47f88f8b": {
+      "id": "99f6a51e-cee2-4f92-bd69-81ba47f88f8b",
+      "message": null,
+      "parent": null,
+      "children": [
+        "b7a4291d-6a80-4720-b152-29738b711291"
+      ]
+    },
+    "b7a4291d-6a80-4720-b152-29738b711291": {
+      "id": "b7a4291d-6a80-4720-b152-29738b711291",
+      "message": {
+        "id": "b7a4291d-6a80-4720-b152-29738b711291",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "99f6a51e-cee2-4f92-bd69-81ba47f88f8b",
+      "children": [
+        "756ebadd-e7ef-4d02-9851-62e6223efbfc"
+      ]
+    },
+    "756ebadd-e7ef-4d02-9851-62e6223efbfc": {
+      "id": "756ebadd-e7ef-4d02-9851-62e6223efbfc",
+      "message": {
+        "id": "756ebadd-e7ef-4d02-9851-62e6223efbfc",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b7a4291d-6a80-4720-b152-29738b711291",
+      "children": [
+        "1b2ca6d9-4448-45bf-b0f2-589e75240aec"
+      ]
+    },
+    "1b2ca6d9-4448-45bf-b0f2-589e75240aec": {
+      "id": "1b2ca6d9-4448-45bf-b0f2-589e75240aec",
+      "message": {
+        "id": "1b2ca6d9-4448-45bf-b0f2-589e75240aec",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754685894.722127,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "how do i enter a negative value: Current Net Worth of Investments, Including Real Estate\nThe net worth of your (and if married, your spouse’s) current investments is the amount left over after subtracting the debt from the value of each investment. See example 1.\n\nA negative value of one property can’t be used to reduce the value of other investment properties. It should instead be calculated as a value of zero when adding the values of all investment properties. See example 2.\n\nInvestment value means the current balance or market value of these investments as of the day you submit your Free Application for Federal Student Aid (FAFSA®) form. Investment debt means only those debts that are related to the investments.\n\nRound to the nearest dollar and don’t include commas or decimal points.\n\nInvestments include the following:\n\nreal estate (don’t include the home in which you live, or real estate owned by a business that was reported under the Current Net Worth of Businesses and Investment Farms question)\n\nrental property (includes a unit within a family home that has its own entrance, kitchen, and bath rented to someone other than a family member)\n\nvacation homes\n\ntrust funds\n\nUniform Gifts to Minors Act (UGMA) and Uniform Transfers to Minors Act (UTMA) accounts\n\nmoney market funds\n\nmutual funds\n\ncertificates of deposit\n\nstocks\n\nstock options\n\nbonds\n\nsecurities\n\ninstallment and land sale contracts (including mortgages held)\n\ntax shelters\n\naccounts designated for the student’s benefit, (including qualified education benefits, or education savings accounts such as Coverdell savings accounts, 529 college savings plans, and the refund value of 529 prepaid tuition plans)\n\nNote: Qualified education benefits or education savings accounts must be reported as an asset of the parent if the student is considered a dependent on the FAFSA form. If the student is considered an independent student on the FAFSA form, the education benefit or savings account is reported as an asset of the student. UGMA and UTMA accounts are considered the student’s assets and must be reported as an asset of the student on the FAFSA form, regardless of the student’s dependency status.\n\nInvestments don’t include the following:\n\nthe home in which you (and if married, your spouse) live\n\ncash, savings and checking accounts\n\nABLE accounts\n\nthe value of life insurance and retirement plans (401[k] plans, pension funds, annuities, noneducation IRAs, Keogh plans, etc.)\n\nUGMA/UTMA accounts for which the student is the custodian but not the owner\n\nthe value of qualified education benefits or education savings accounts that are for the benefit of the parent’s other children (not the student)\n\nthe value of a business or a farm\n\nExample 1\nYou own (and if married, your spouse owns) an investment property valued at $100,000; however, $75,000 in debt is owed on the property. The net worth of the investment is $25,000 ($100,000 - $75,000 = $25,000).\n\nIf you own (and if married, your spouse owns) multiple investments, total the net worth amounts and report them as a lump sum.\n\nExample 2\nYou own (and if married, your spouse owns) two investment properties.\n\nThe first investment property is valued at $100,000. The debt that is owed on the property is $110,000.\n\nTo calculate the net worth, perform the following calculation:\n\n(Value of Property) minus (Debt Owed on Property) = net worth\n\n$100,000 - $110,000 = –$10,000\n\nThe net worth of this first investment property is considered $0, not negative value of $10,000.\n\nThe second investment property is valued at $200,000. The debt that is owed on the property is $100,000.\n\n(Value of Property) minus (Debt Owed on Property) = net worth\n\n$200,000 - $100,000 = $100,000\n\nThe net worth of this second investment property is $100,000.\n\nIf the net worth of the first investment property is $0 and the net worth of the second investment property is $100,000, then the amount to be reported for both properties is $100,000.\n\nIf your (and if married, your spouse’s) net worth as of the day you submit your FAFSA® form is\nEnter\nTen million or more\n9999999\nZero or less than zero\n0\nFor more information about reporting investments, contact the Federal Student Aid Information Center.\n\n"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c1dabaf86ccb86-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "756ebadd-e7ef-4d02-9851-62e6223efbfc",
+      "children": [
+        "04a7facc-7bec-4f94-89e3-e72cc44fa402"
+      ]
+    },
+    "04a7facc-7bec-4f94-89e3-e72cc44fa402": {
+      "id": "04a7facc-7bec-4f94-89e3-e72cc44fa402",
+      "message": {
+        "id": "04a7facc-7bec-4f94-89e3-e72cc44fa402",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754685895.242089,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96c1dabaf86ccb86-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "1b2ca6d9-4448-45bf-b0f2-589e75240aec",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "1b2ca6d9-4448-45bf-b0f2-589e75240aec",
+      "children": [
+        "40662ca2-6b09-423d-8bd7-c5206f7d035f"
+      ]
+    },
+    "40662ca2-6b09-423d-8bd7-c5206f7d035f": {
+      "id": "40662ca2-6b09-423d-8bd7-c5206f7d035f",
+      "message": {
+        "id": "40662ca2-6b09-423d-8bd7-c5206f7d035f",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754685895.265054,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You can’t actually enter a **negative** number for that FAFSA question — they explicitly say that if any single property has a negative net worth, you must treat it as **$0** instead of subtracting it from other investments.  \n\nSo the process is:  \n1. **Calculate each investment separately** → Value – Debt = Net Worth.  \n2. **If the result is negative** → use **0** for that property.  \n3. **Add up the remaining net worths** → this total is what you enter.  \n\nIf *all* of your investments have negative net worth, your total is **0** — not a negative number.  \n\nExample:  \n- Property A: $100,000 value – $110,000 debt = –$10,000 → report as $0.  \n- Property B: $200,000 value – $100,000 debt = $100,000 → report as $100,000.  \n- Total reported net worth = $100,000.  \n\nIf both were underwater, total would be **0**.  \n\nIf you want, I can show you a **quick calculation template** so you can do this for all your investments without messing up the FAFSA rules."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c1dabaf86ccb86-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "04a7facc-7bec-4f94-89e3-e72cc44fa402",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "04a7facc-7bec-4f94-89e3-e72cc44fa402",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "40662ca2-6b09-423d-8bd7-c5206f7d035f",
+  "plugin_ids": null,
+  "conversation_id": "689661c0-efa8-8328-a258-01d811ac502b",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/mendableai/firecrawl.git"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

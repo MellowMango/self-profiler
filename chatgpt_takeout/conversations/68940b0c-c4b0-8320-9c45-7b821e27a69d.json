@@ -1,0 +1,222 @@
+{
+  "title": "Refine scraping prompt",
+  "create_time": 1754532629.640234,
+  "update_time": 1754532637.264162,
+  "mapping": {
+    "e288917c-939e-485e-8c8f-9e37a139600a": {
+      "id": "e288917c-939e-485e-8c8f-9e37a139600a",
+      "message": null,
+      "parent": null,
+      "children": [
+        "ca4a7743-e408-4068-97c0-f1eeb9629797"
+      ]
+    },
+    "ca4a7743-e408-4068-97c0-f1eeb9629797": {
+      "id": "ca4a7743-e408-4068-97c0-f1eeb9629797",
+      "message": {
+        "id": "ca4a7743-e408-4068-97c0-f1eeb9629797",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e288917c-939e-485e-8c8f-9e37a139600a",
+      "children": [
+        "9f08707a-a9ef-4a40-ae6d-8f7c100f1b20"
+      ]
+    },
+    "9f08707a-a9ef-4a40-ae6d-8f7c100f1b20": {
+      "id": "9f08707a-a9ef-4a40-ae6d-8f7c100f1b20",
+      "message": {
+        "id": "9f08707a-a9ef-4a40-ae6d-8f7c100f1b20",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ca4a7743-e408-4068-97c0-f1eeb9629797",
+      "children": [
+        "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc"
+      ]
+    },
+    "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc": {
+      "id": "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc",
+      "message": {
+        "id": "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754532628.7012901,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "please refine the following prompt: okay fantastic!! The scraping and          │\n│   particularly lab identification appears    │\n│   to be doing stupendusly. Now we just need  │\n│   to carefully find and identify what is     │\n│   causing the limiting of only capturing 6   │\n│   faculty. The psychology department of u    │\n│   of a empirically has 76 total faculty.     │\n│   Please help to ensure that the scraper     │\n│   can capture the full set of faculty        │\n│   members. "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96b33ce23e24a99e-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9f08707a-a9ef-4a40-ae6d-8f7c100f1b20",
+      "children": [
+        "60e25383-3728-4a35-bb60-23db1ccef6fb"
+      ]
+    },
+    "60e25383-3728-4a35-bb60-23db1ccef6fb": {
+      "id": "60e25383-3728-4a35-bb60-23db1ccef6fb",
+      "message": {
+        "id": "60e25383-3728-4a35-bb60-23db1ccef6fb",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754532629.0511153,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96b33ce23e24a99e-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "08cef0e3-7a30-4f2a-818c-a2a58ba2acdc",
+      "children": [
+        "dd7ae950-4965-4113-9183-5a17a086499e"
+      ]
+    },
+    "dd7ae950-4965-4113-9183-5a17a086499e": {
+      "id": "dd7ae950-4965-4113-9183-5a17a086499e",
+      "message": {
+        "id": "dd7ae950-4965-4113-9183-5a17a086499e",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754532629.076431,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Here’s a refined, more effective and general-purpose version of your prompt — ready for structured agent use or LLM chaining:\n\n```\nThe scraper appears to be working well, especially in identifying labs. However, it is currently only capturing 6 faculty members, while the Psychology department at the University of Arizona has a known total of 76. Please analyze and identify what might be causing this limitation — whether it's due to pagination, dynamic content, filtering logic, or incomplete traversal. Help ensure that the scraper reliably captures the full list of faculty members for the department.\n```\n\nLet me know if you want a more *agentic*, *diagnostic-focused*, or *multi-step prompt* version."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96b33ce23e24a99e-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "60e25383-3728-4a35-bb60-23db1ccef6fb",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "60e25383-3728-4a35-bb60-23db1ccef6fb",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "dd7ae950-4965-4113-9183-5a17a086499e",
+  "plugin_ids": null,
+  "conversation_id": "68940b0c-c4b0-8320-9c45-7b821e27a69d",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/mendableai/firecrawl.git",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/codebasics/project-genai-cold-email-generator"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-4o",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,610 @@
+{
+  "title": "Refine scraper prompt",
+  "create_time": 1754680569.434977,
+  "update_time": 1754680879.587741,
+  "mapping": {
+    "19733a73-7129-41f2-a535-32c5b3a541d0": {
+      "id": "19733a73-7129-41f2-a535-32c5b3a541d0",
+      "message": null,
+      "parent": null,
+      "children": [
+        "1f158f2a-1551-403f-a771-e53e29382037"
+      ]
+    },
+    "1f158f2a-1551-403f-a771-e53e29382037": {
+      "id": "1f158f2a-1551-403f-a771-e53e29382037",
+      "message": {
+        "id": "1f158f2a-1551-403f-a771-e53e29382037",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "19733a73-7129-41f2-a535-32c5b3a541d0",
+      "children": [
+        "126cce4d-de56-4c47-b0ff-fe1b4e2df02f"
+      ]
+    },
+    "126cce4d-de56-4c47-b0ff-fe1b4e2df02f": {
+      "id": "126cce4d-de56-4c47-b0ff-fe1b4e2df02f",
+      "message": {
+        "id": "126cce4d-de56-4c47-b0ff-fe1b4e2df02f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "1f158f2a-1551-403f-a771-e53e29382037",
+      "children": [
+        "21045874-2fd8-42d5-9fee-fea8b0a4a856"
+      ]
+    },
+    "21045874-2fd8-42d5-9fee-fea8b0a4a856": {
+      "id": "21045874-2fd8-42d5-9fee-fea8b0a4a856",
+      "message": {
+        "id": "21045874-2fd8-42d5-9fee-fea8b0a4a856",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680568.7110682,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "can you help me refine this prompt: so i'm seeing a few eye-raising things: \n  1. the faculty list is very much \n  incomplete, there are far more faculty \n  than were scraped. \\\n  2. i'm not seeing a dedicated labs \n  section (which may be fine as we do want \n  the labs to be associated with faculty) \n  but this brings up the point that no labs\n   were found. However, no labs being found\n   while it could be due simply to the very\n   small sample size of the faculty meaning\n   we should solve that issue #1 first, \n  there is indication as the faculty scrape\n   doesn't show any associated_lab key \n  indicating to me that the scraper isn't \n  structured in a way that can actually get\n   that info, or the lab info which will \n  come directly from a) pulling links on \n  the individual faculty member pages, b) \n  discerning whether those links are for a \n  lab or not, c) taking a look at the \n  faculty biographies and determining if \n  the faculty members have talked about a \n  lab or research lab that they're \n  associated with there and if so, what the\n   name is and what the link to that lab or\n   to more info about that lab may be if \n  one is given. This is a critical \n  functionality of the scraper, and we'll \n  only be able to find the labs via parsing\n   faculty profiles as universities rarely \n  self-declare a full list of the labs they\n   host."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c158b39d8af7b5-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "126cce4d-de56-4c47-b0ff-fe1b4e2df02f",
+      "children": [
+        "69cb4f6e-4a40-4fcf-9667-75b54bca2a27"
+      ]
+    },
+    "69cb4f6e-4a40-4fcf-9667-75b54bca2a27": {
+      "id": "69cb4f6e-4a40-4fcf-9667-75b54bca2a27",
+      "message": {
+        "id": "69cb4f6e-4a40-4fcf-9667-75b54bca2a27",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680569.0959845,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96c158b39d8af7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "21045874-2fd8-42d5-9fee-fea8b0a4a856",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "21045874-2fd8-42d5-9fee-fea8b0a4a856",
+      "children": [
+        "6871abd0-495c-410e-a757-570ad36886fc"
+      ]
+    },
+    "6871abd0-495c-410e-a757-570ad36886fc": {
+      "id": "6871abd0-495c-410e-a757-570ad36886fc",
+      "message": {
+        "id": "6871abd0-495c-410e-a757-570ad36886fc",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680569.114656,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Here’s a cleaner, more concise rewrite of your prompt that keeps all the core requirements but removes repetition, makes priorities clearer, and frames it as actionable instructions for whoever/whatever is running the scraper:  \n\n---\n\n**Refined Prompt:**  \nWe need to address two critical issues with the scraper:  \n\n1. **Incomplete Faculty List** – The number of faculty scraped is far below the actual total. This must be fixed first. Ensure the scraper captures *all* faculty members in the department.  \n\n2. **Missing Lab Associations** – No labs are being returned, and there’s no `associated_lab` key in the results. The scraper must be capable of identifying and returning lab data. Since universities rarely publish a full lab list, this will require:  \n   - Navigating to individual faculty profile pages.  \n   - Identifying any links that point to labs or research groups.  \n   - Parsing faculty biographies for mentions of associated labs.  \n   - Returning the lab name and a link to more information (if available).  \n\nLab extraction is **critical functionality** and should run as part of the faculty scrape so every faculty member’s profile is checked for lab details.  \n\n---\n\nIf you want, I can also give you a **more “AI-friendly” version** tuned for large language models to follow without ambiguity. That one would be more structured like a **step-by-step crawler task spec** rather than human prose. Would you like me to do that next?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c158b39d8af7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "69cb4f6e-4a40-4fcf-9667-75b54bca2a27",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "69cb4f6e-4a40-4fcf-9667-75b54bca2a27",
+      "children": [
+        "a1dab31c-3e47-46b2-a977-73b009bff7d8"
+      ]
+    },
+    "a1dab31c-3e47-46b2-a977-73b009bff7d8": {
+      "id": "a1dab31c-3e47-46b2-a977-73b009bff7d8",
+      "message": {
+        "id": "a1dab31c-3e47-46b2-a977-73b009bff7d8",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680720.425055,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "the lab extraction seemed like it was working nicely but it turns out that it was actually a bunch of demo data which is not good we wanted real data only. the scraper.py is where I was seeing the demo data. the other issue was that the scraper wasn't running on all of the faculty although now it's questionable if it was running on any or just running the demo data"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c15c67aed5f7b5-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6871abd0-495c-410e-a757-570ad36886fc",
+      "children": [
+        "8f5d5f3e-288b-4024-95c9-aa04e19acb11"
+      ]
+    },
+    "8f5d5f3e-288b-4024-95c9-aa04e19acb11": {
+      "id": "8f5d5f3e-288b-4024-95c9-aa04e19acb11",
+      "message": {
+        "id": "8f5d5f3e-288b-4024-95c9-aa04e19acb11",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680722.0822887,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_developer_message": true,
+          "request_id": "96c15c67aed5f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "a1dab31c-3e47-46b2-a977-73b009bff7d8",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a1dab31c-3e47-46b2-a977-73b009bff7d8",
+      "children": [
+        "3b5bb651-c841-4eda-9902-02f676e78f31"
+      ]
+    },
+    "3b5bb651-c841-4eda-9902-02f676e78f31": {
+      "id": "3b5bb651-c841-4eda-9902-02f676e78f31",
+      "message": {
+        "id": "3b5bb651-c841-4eda-9902-02f676e78f31",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680722.668807,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Refining the prompt",
+              "content": "I need to refine a prompt with new info about demo data contamination—ensuring real data, disabling demo mode, asserting data provenance, and validation. The user likes output in a bash box, so I'll provide it that way. I’ll also give both a human-readable brief and an LLM-executable directive, including steps, assertions, and a grep command to remove demo data."
+            }
+          ],
+          "source_analysis_msg_id": "ea899443-98b6-4e44-9951-f02c7d907c90"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "request_id": "96c15c67aed5f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "8f5d5f3e-288b-4024-95c9-aa04e19acb11",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8f5d5f3e-288b-4024-95c9-aa04e19acb11",
+      "children": [
+        "11a425d6-e02a-478c-81eb-e672195feee5"
+      ]
+    },
+    "11a425d6-e02a-478c-81eb-e672195feee5": {
+      "id": "11a425d6-e02a-478c-81eb-e672195feee5",
+      "message": {
+        "id": "11a425d6-e02a-478c-81eb-e672195feee5",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680727.653438,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for 4 seconds"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 4,
+          "request_id": "96c15c67aed5f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "3b5bb651-c841-4eda-9902-02f676e78f31",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3b5bb651-c841-4eda-9902-02f676e78f31",
+      "children": [
+        "c03b527f-9c93-4e34-a2e6-a7d052087173"
+      ]
+    },
+    "c03b527f-9c93-4e34-a2e6-a7d052087173": {
+      "id": "c03b527f-9c93-4e34-a2e6-a7d052087173",
+      "message": {
+        "id": "c03b527f-9c93-4e34-a2e6-a7d052087173",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680721.743666,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Got it—demo data leaking into prod is a hard no. Let’s lock this down and tell the scraper *exactly* what to do, how to prove it did it, and what “done” means.\n\n# Drop-in Prompt / Task Spec (paste into your agent/runbook)\n\n```text\nObjective\n- Replace any demo/fixture data with ONLY real, live-scraped faculty + lab data.\n- Ensure the scraper iterates over the full faculty list and enriches each record with lab associations pulled from faculty pages.\n\nConstraints / Non-Negotiables\n- Absolutely NO demo/seed/fixture data. If any demo path is detected, abort and raise an error.\n- Every output record MUST include:\n  - source_url (canonical page the data came from)\n  - fetched_at (ISO8601 UTC)\n  - evidence (short text snippet or the anchor text/DOM context supporting the field)\n- If a field is inferred, include evidence and inference_method.\n- Respect robots.txt and rate limits; backoff on 429/5xx.\n\nScope\n1) Faculty Coverage\n   - Discover and crawl the department’s official faculty index pages until no new faculty are found.\n   - Follow pagination/“load more”/alphabetical tabs as needed.\n   - For each faculty member, visit the individual profile page.\n\n2) Lab Extraction (per faculty profile)\n   - Parse internal/external links and biography sections for lab/research group names.\n   - Normalize lab names (trim, dedupe, collapse trivial variants).\n   - Capture: lab_name, lab_url (if present), evidence (exact anchor or bio sentence), source_url (faculty profile).\n\nAnti-Demo Guardrails\n- Before running, assert that any demo/fixture code paths are disabled. Examples to block:\n  - environment flags: DEMO=true, USE_FIXTURES, SAMPLE_MODE, MOCK_RESPONSE\n  - files/dirs: demo*, seed*, fixture*, sample*, mocks*\n- If any such flag/file is present or a code path returns canned objects, RAISE a hard error and stop.\n\nOutput Schema (JSON per record)\n{\n  \"faculty_name\": str,\n  \"title\": str|null,\n  \"email\": str|null,\n  \"profile_url\": str,\n  \"labs\": [\n    {\n      \"lab_name\": str,\n      \"lab_url\": str|null,\n      \"evidence\": str\n    }\n  ],\n  \"source_url\": str,\n  \"fetched_at\": str,\n  \"evidence\": str\n}\n\nInstrumentation & Proof\n- Log per faculty: {profile_url, http_status, bytes, parse_time_ms, labs_found_count}.\n- Emit a run summary: {faculty_discovered, faculty_crawled, labs_total, pages_errored, pages_skipped_due_to_robots}.\n- Save raw HTML snapshots for N=5 random profiles as audit samples (file names include hash of URL).\n\nAcceptance Criteria (fail the run if any is false)\n- faculty_discovered ≥ known_baseline (configurable) OR a strong reason is logged for shortfall (e.g., index page empty).\n- faculty_crawled == faculty_discovered (minus logged errors/retries).\n- ≥ 80% of faculty records include labs=[] (possibly empty) with evidence fields present.\n- ZERO records without source_url and fetched_at.\n- ZERO records contain strings matching /(demo|fixture|seed|sample|mock)/i in any field.\n\nRetry/Resilience\n- For 429/5xx: exponential backoff (ceil 3 retries).\n- If a profile is JS-rendered, use the JS-capable fetch path; if still blocked, log and continue.\n\nDeliverables\n- JSONL of faculty records (schema above).\n- run_summary.json with instrumentation.\n- audit/ containing 5 HTML snapshots and a dedupe report.\n\nRun Mode Switches (must exist)\n- --no-demo (default true)\n- --fresh (bust cache; ignore local JSON/DB caches)\n- --dept-url=<faculty index url>\n```\n\n# Quick fixes to apply in `scraper.py` (do this now)\n\n- **Kill demo paths** hard:\n  - Guard any “demo/fixture/sample/mock” imports or branches with a runtime check that raises if enabled.\n  - Default `NO_DEMO=true` and require an explicit `ALLOW_DEMO=true` to run fixtures (which you’ll never set in prod).\n\n- **Force provenance**:\n  - Add `source_url`, `fetched_at`, and `evidence` to the dataclass/model and require them at construction. If missing, throw.\n\n- **Add coverage logging**:\n  - At discovery: count and log all faculty URLs found.\n  - At crawl: increment a counter and echo each `profile_url` so we can diff discovered vs crawled.\n\n# Sanity commands (fast checks)\n\n```bash\n# 1) Find any demo/fixture references\ngrep -RniE '(demo|fixture|seed|sample|mock|canned|example_data)' -n .\n\n# 2) Dry run with hard no-demo + fresh\npython scraper.py --no-demo --fresh --dept-url \"https://<dept>/faculty\" \\\n  | tee run.log\n\n# 3) Prove coverage counts\nrg 'faculty_discovered|faculty_crawled|labs_total' run.log\n\n# 4) Ensure no “demo” strings in outputs\nrg -ni 'demo|fixture|seed|sample|mock' output/*.jsonl\n```\n\n# Tip\nIf you’re still unsure whether it ever hit the network: log **HTTP status + content-length** for each fetch, and save **5 random raw pages** per run. If those aren’t present, you weren’t scraping— you were replaying.\n\nIf you want, paste your current `scraper.py` flags/top-level flow and I’ll mark exactly where to add the guards and counters."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c15c67aed5f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "11a425d6-e02a-478c-81eb-e672195feee5",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "11a425d6-e02a-478c-81eb-e672195feee5",
+      "children": [
+        "541b20ab-f5aa-45df-8bd2-0043c42fdcb5"
+      ]
+    },
+    "541b20ab-f5aa-45df-8bd2-0043c42fdcb5": {
+      "id": "541b20ab-f5aa-45df-8bd2-0043c42fdcb5",
+      "message": {
+        "id": "541b20ab-f5aa-45df-8bd2-0043c42fdcb5",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680852.8311028,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "please don't make stack assumptions - i do want to see the json output but the scraper should focus on sending the data to the mongodb which should already be set up and working although I can't personally confirm or deny this, also please don't assume the output schema and instead ask the agent to find the schema specified in the /docs folder and generally to only research further and find the details necessary to understand what we're looking for in those docs which are a fantastic source of truth for the repo, while mentioning our concerns/notes"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c15fa2ef35f7b5-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c03b527f-9c93-4e34-a2e6-a7d052087173",
+      "children": [
+        "b632f4d2-a8d3-4a8d-8217-fd8adca08a98"
+      ]
+    },
+    "b632f4d2-a8d3-4a8d-8217-fd8adca08a98": {
+      "id": "b632f4d2-a8d3-4a8d-8217-fd8adca08a98",
+      "message": {
+        "id": "b632f4d2-a8d3-4a8d-8217-fd8adca08a98",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680854.3798354,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_developer_message": true,
+          "request_id": "96c15fa2ef35f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "541b20ab-f5aa-45df-8bd2-0043c42fdcb5",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "541b20ab-f5aa-45df-8bd2-0043c42fdcb5",
+      "children": [
+        "def64858-9dfd-4c45-9e3b-ec515bd589fa"
+      ]
+    },
+    "def64858-9dfd-4c45-9e3b-ec515bd589fa": {
+      "id": "def64858-9dfd-4c45-9e3b-ec515bd589fa",
+      "message": {
+        "id": "def64858-9dfd-4c45-9e3b-ec515bd589fa",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680854.485054,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Refining task constraints",
+              "content": "I need to refine the prompt by eliminating stack assumptions — Mongo exists but is unconfirmed. The agent needs to find the schema in the /docs directory and use internal docs as the source of truth. I'll focus the scraper on sending data to Mongo without assuming schema. It should verify real scraping, full coverage, no demo data, and ensure proper instrumentation — while being clear and generic in language. Max values strong, concise opinions. I'll present this as an actionable instruction."
+            }
+          ],
+          "source_analysis_msg_id": "7491a2fa-4e9e-4361-b819-ff07126d5c12"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "request_id": "96c15fa2ef35f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "b632f4d2-a8d3-4a8d-8217-fd8adca08a98",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b632f4d2-a8d3-4a8d-8217-fd8adca08a98",
+      "children": [
+        "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52"
+      ]
+    },
+    "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52": {
+      "id": "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52",
+      "message": {
+        "id": "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680863.15026,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for 8s"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 8,
+          "request_id": "96c15fa2ef35f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "def64858-9dfd-4c45-9e3b-ec515bd589fa",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "def64858-9dfd-4c45-9e3b-ec515bd589fa",
+      "children": [
+        "1aaa779d-aaa0-4ff3-850d-cc54d292139e"
+      ]
+    },
+    "1aaa779d-aaa0-4ff3-850d-cc54d292139e": {
+      "id": "1aaa779d-aaa0-4ff3-850d-cc54d292139e",
+      "message": {
+        "id": "1aaa779d-aaa0-4ff3-850d-cc54d292139e",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754680853.990368,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Got it. No stack guesses, Mongo is the sink (but unconfirmed), and the repo’s `/docs` defines the schema/truth. Here’s a tight, drop-in prompt you can paste into your agent/runbook.\n\n# Refined Prompt (repo-aware, no stack assumptions)\n\n```text\nObjective\n- Ingest REAL faculty + lab data (no demo/fixtures) and persist to MongoDB using the schema and rules defined in this repo’s /docs.\n- Ensure full faculty coverage, and per-faculty lab association extraction from their profile pages.\n\nSource of Truth (must read before scraping)\n- Read /docs to determine:\n  1) Exact output schema(s) and required fields\n  2) MongoDB connection details, collection names, and write semantics (upsert keys, dedupe)\n  3) Department discovery rules and any pagination/tab patterns\n  4) Field definitions for “lab” and “associated_lab” (names, links, evidence requirements)\n\nHard Rules / Guardrails\n- Absolutely NO demo/fixture/seed/sample/mock data. If any path or file suggests canned data, abort with a clear error.\n- Every persisted record MUST include provenance fields exactly as specified in /docs (e.g., source URL, timestamps, evidence) — use the doc’s names.\n- Respect robots.txt / rate limits described in /docs. If none specified, default to conservative pacing.\n\nWhat to Do (high level)\n1) Repo Intake\n   - Parse /docs and extract: schema, persistence rules, discovery approach.\n   - Emit a short “doc_summary” log containing the discovered schema version and target collections.\n\n2) Faculty Discovery\n   - Enumerate all faculty from the official department index per /docs rules (pagination, tabs, filters).\n   - Produce a deduped list of faculty profile URLs.\n\n3) Per-Faculty Enrichment\n   - Visit each profile URL.\n   - Extract fields required by the /docs schema.\n   - Identify labs/research groups via links and biography text as defined in /docs (names, URLs, and any evidence fields that /docs requires).\n   - Normalize text per /docs normalization rules (if any). Do NOT invent new fields.\n\n4) MongoDB Persistence\n   - Connect using the repo’s documented method and target collections from /docs.\n   - Upsert per the /docs unique keys (e.g., profile_url or faculty_id; do not assume—read).\n   - If Mongo connection fails or collection is missing, stop and return an explicit error (do not fall back to local demo data).\n\n5) JSON Preview (for operator visibility)\n   - In addition to DB writes, output a small JSONL preview (e.g., first 10 valid records) EXACTLY matching the /docs schema for spot checks.\n   - Include only real scraped data with proper provenance.\n\nAnti-Demo Verification\n- Before any network calls, scan the code path you run for references to: demo, seed, fixture, sample, mock.\n- During runtime, verify at least one live network fetch occurred (record HTTP status and content length or equivalent per /docs).\n- Fail the run if any output field contains strings matching /(demo|fixture|seed|sample|mock)/i.\n\nInstrumentation & Run Summary\n- Log counts:\n  - faculty_discovered\n  - faculty_processed\n  - labs_found_total\n  - pages_errored\n- Log N (e.g., 5) randomly sampled profile URLs and their status as proof of live scraping.\n- After writing to Mongo, read back counts from the target collection(s) to confirm upserts occurred (per /docs read policy).\n\nAcceptance Criteria (must all be true)\n- /docs schema was detected and used (log the schema name/version).\n- faculty_processed equals faculty_discovered minus explicit, logged errors/retries.\n- All preview JSONL records validate against the /docs schema.\n- Mongo write confirmation succeeded (read-back counts > 0 or increased by expected delta).\n- Zero evidence of demo/fixture content anywhere in outputs or logs.\n\nNotes / Concerns to Address\n- We previously observed demo data originating from scraper.py. Treat any canned dataset as a fatal error.\n- It’s unclear whether the scraper ever ran against real pages; prove live fetches in logs.\n- MongoDB is assumed configured; if not reachable, fail loudly with the exact reason and stop (no silent fallbacks).\n\nDeliverables\n- JSONL preview (small sample) strictly following /docs schema.\n- Run summary with the metrics above and a short “doc_summary” showing what was read from /docs.\n- Clear error if any /docs requirement is missing or contradictory.\n```\n\nIf you want, paste the names of the actual schema file(s) in `/docs` (e.g., `faculty.schema.json`, `labs.schema.md`) and I’ll tailor the acceptance checks to those exact fields without guessing."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c15fa2ef35f7b5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "6ce77d0f-6b0e-4cf5-81b4-5b8f8a2c4c52",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "1aaa779d-aaa0-4ff3-850d-cc54d292139e",
+  "plugin_ids": null,
+  "conversation_id": "68964cf1-91a4-8329-8cc1-921e6ee5d7cf",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/mendableai/firecrawl.git",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/codebasics/project-genai-cold-email-generator"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

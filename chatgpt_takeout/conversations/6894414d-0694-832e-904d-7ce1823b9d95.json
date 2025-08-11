@@ -1,0 +1,1778 @@
+{
+  "title": "AI engineers and FP use",
+  "create_time": 1754546523.770325,
+  "update_time": 1754546532.23328,
+  "mapping": {
+    "9aeec8d4-4c42-4991-92c1-694f878945e8": {
+      "id": "9aeec8d4-4c42-4991-92c1-694f878945e8",
+      "message": null,
+      "parent": null,
+      "children": [
+        "5b8762e9-c59b-4059-ac2a-e4bc1b819744"
+      ]
+    },
+    "5b8762e9-c59b-4059-ac2a-e4bc1b819744": {
+      "id": "5b8762e9-c59b-4059-ac2a-e4bc1b819744",
+      "message": {
+        "id": "5b8762e9-c59b-4059-ac2a-e4bc1b819744",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9aeec8d4-4c42-4991-92c1-694f878945e8",
+      "children": [
+        "b3af6ea9-0763-4e44-b700-fa51145ca547"
+      ]
+    },
+    "b3af6ea9-0763-4e44-b700-fa51145ca547": {
+      "id": "b3af6ea9-0763-4e44-b700-fa51145ca547",
+      "message": {
+        "id": "b3af6ea9-0763-4e44-b700-fa51145ca547",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "5b8762e9-c59b-4059-ac2a-e4bc1b819744",
+      "children": [
+        "74591d3f-7167-449c-86c1-3060eebe5af9"
+      ]
+    },
+    "74591d3f-7167-449c-86c1-3060eebe5af9": {
+      "id": "74591d3f-7167-449c-86c1-3060eebe5af9",
+      "message": {
+        "id": "74591d3f-7167-449c-86c1-3060eebe5af9",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754546523.255574,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "do ai engineers at top labs use functional programming?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96b4901b2ec0f7c7-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b3af6ea9-0763-4e44-b700-fa51145ca547",
+      "children": [
+        "f10af2d7-83b2-40b4-993f-dbf2e382fe80"
+      ]
+    },
+    "f10af2d7-83b2-40b4-993f-dbf2e382fe80": {
+      "id": "f10af2d7-83b2-40b4-993f-dbf2e382fe80",
+      "message": {
+        "id": "f10af2d7-83b2-40b4-993f-dbf2e382fe80",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754546523.535643,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96b4901b2ec0f7c7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "74591d3f-7167-449c-86c1-3060eebe5af9",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "74591d3f-7167-449c-86c1-3060eebe5af9",
+      "children": [
+        "6b400247-46c7-44b4-939d-29d25e0b20fd"
+      ]
+    },
+    "6b400247-46c7-44b4-939d-29d25e0b20fd": {
+      "id": "6b400247-46c7-44b4-939d-29d25e0b20fd",
+      "message": {
+        "id": "6b400247-46c7-44b4-939d-29d25e0b20fd",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754546523.5569487,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"do ai engineers at top labs use functional programming?\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": 20.97144303843379,
+            "search_prob": 0.6295027730866413,
+            "complex_search_prob": 0.07673998595618468,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_paid_v1_merge_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96b4901b2ec0f7c7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "f10af2d7-83b2-40b4-993f-dbf2e382fe80",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "f10af2d7-83b2-40b4-993f-dbf2e382fe80",
+      "children": [
+        "71842423-2e8b-4b3c-9ed7-ce2afeba6c63"
+      ]
+    },
+    "71842423-2e8b-4b3c-9ed7-ce2afeba6c63": {
+      "id": "71842423-2e8b-4b3c-9ed7-ce2afeba6c63",
+      "message": {
+        "id": "71842423-2e8b-4b3c-9ed7-ce2afeba6c63",
+        "author": {
+          "role": "tool",
+          "name": "web.run",
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754546523.9911473,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "arxiv.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/abs/2404.16730",
+                  "title": "Finch: Sparse and Structured Tensor Programming with Control Flow",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1714063272.0,
+                  "attribution": "arxiv.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/abs/1811.01457",
+                  "title": "Fashionable Modelling with Flux",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1541032347.0,
+                  "attribution": "arxiv.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/abs/2304.09276",
+                  "title": "A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1681849816.0,
+                  "attribution": "arxiv.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/abs/1808.08143",
+                  "title": "Functional Federated Learning in Erlang (ffl-erl)",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1535119432.0,
+                  "attribution": "arxiv.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/html/2405.16956v2",
+                  "title": "Functional Programming Paradigm of Python for Scientific ...",
+                  "snippet": "Jun 3, 2024 — As the preferred programming language for artificial intelligence (AI), Python has gained immense popularity due to its versatile syntax, ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "arxiv.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "levelup.gitconnected.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d",
+                  "title": "Why Functional Programming? — with Scala and AI ...",
+                  "snippet": "Scala and functional languages use lambda expressions and handy list operations like filter, merge, and map. However, these features have been adopted by most ...",
+                  "ref_id": null,
+                  "pub_date": 1715102005.967,
+                  "attribution": "levelup.gitconnected.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.theverge.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.theverge.com/decoder-podcast-with-nilay-patel/715267/anysphere-ceo-michael-truell-cursor-ai-automate-programming-interview",
+                  "title": "Why tech is racing to adopt AI coding",
+                  "snippet": "In this episode of Decoder, guest host Casey Newton interviews Michael Truell, CEO and cofounder of Anysphere, the startup behind the AI-powered coding tool Cursor. Cursor integrates with AI models from OpenAI and Anthropic, acting like a supercharged IDE to help developers efficiently write software. Truell explains that Cursor emerged from the cofounders' deep interest in AI and programming, eventually shifting from an initial focus on CAD tools to tackling software development directly.\n\nCursor distinguishes itself by combining user-friendly interface design with a custom ensemble of AI models, enabling autocompletion and intelligent task delegation. Truell emphasizes the tool’s appeal lies in how it allows developers to automate portions of coding, significantly improving productivity. While some worry about job losses due to AI, Truell believes fully automated programming is still years away due to challenges like long-term memory in models.\n\nCursor has grown rapidly, now employing about 150 people, and aims to remain a lean, focused team. Truell envisions a future where programming languages evolve to accommodate AI collaboration, making coding more intuitive. He maintains a pragmatic view on AGI, expecting incremental progress over decades rather than a sudden breakthrough.",
+                  "ref_id": null,
+                  "pub_date": 1754316000.0,
+                  "attribution": "www.theverge.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.businessinsider.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.businessinsider.com/microsoft-cto-ai-generated-code-software-developer-job-change-2025-4",
+                  "title": "Microsoft CTO breaks down how he sees software developer jobs evolving in the next 5 years",
+                  "snippet": "Microsoft CTO Kevin Scott predicts that within the next five years, 95% of code will be generated by AI, with minimal line-by-line coding done by humans. However, he emphasizes that this shift does not diminish the importance of human software engineers, as the creative and problem-solving aspects of programming will remain human-driven. Scott, who has been programming for over four decades, likens the current transition to the shift from Assembly language to high-level programming in the 1980s. He believes the best developers will effectively integrate AI tools into their workflows and sees the potential for AI to lower the entry barrier to coding. While AI can handle simpler tasks and personal projects, solving complex computational problems will still require expert programmers. AI is expected to reduce the need for developers to anticipate user needs and write corresponding code, enabling users to create their own tools. Scott hopes this evolution will empower small, motivated teams to execute large-scale projects more efficiently, as AI significantly enhances their productivity and capabilities.",
+                  "ref_id": null,
+                  "pub_date": 1743694686.0,
+                  "attribution": "www.businessinsider.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.businessinsider.com/andrew-ng-vibe-coding-unfortunate-term-exhausting-job-2025-6",
+                  "title": "Andrew Ng says vibe coding is a bad name for a very real and exhausting job",
+                  "snippet": "Renowned AI expert and Stanford professor Andrew Ng criticized the term \"vibe coding\" as misleading, arguing it trivializes the intellectual rigor required for AI-assisted coding. At the LangChain Interrupt conference in May, Ng expressed concern that the term, popularized by OpenAI cofounder Andrej Karpathy, implies a casual approach to coding, whereas he finds the process mentally exhausting due to its complexity. Despite the terminology, Ng strongly supports AI-assisted development, praising its efficiency and transformative potential for both technical and non-technical users. He highlighted a case where a non-engineer used AI tools to build a functioning app.\n\nNg also urged companies to lift restrictions on AI-assisted coding tools and stressed the importance of coding literacy, refuting claims that AI will make human coding obsolete. At his startup, AI Fund, all employees—including non-engineering staff—know how to code, which he believes enhances productivity by enabling clearer communication with machines. Ng emphasized that understanding programming principles empowers individuals to provide more precise instructions to AI, leading to better outcomes.",
+                  "ref_id": null,
+                  "pub_date": 1749020312.0,
+                  "attribution": "www.businessinsider.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.businessinsider.com/openai-chairman-computer-science-cs-degrees-ai-vibecoding-valuable-2025-8",
+                  "title": "OpenAI chairman says students should still get computer science degrees &mdash; even if they won't be typing code",
+                  "snippet": "Bret Taylor, chairman of OpenAI, emphasizes the continued value of computer science degrees despite the rise of AI-assisted coding tools like OpenAI's Codex. In a podcast with Lenny Rachitsky, Taylor argued that studying computer science offers far more than just learning to code—it develops \"systems thinking\" and a deep understanding of fundamental concepts such as Big O notation, complexity theory, and cache misses. He explained that in the future, engineers will increasingly operate AI code generators rather than manually writing code, but the strategic and analytical skills underpinning computer science will remain crucial.\n\nTaylor and other tech leaders, including Microsoft’s Aparna Chennapragada and Google’s Sameer Samat, agree that programming is evolving but still essential. Samat even proposed a rebranding of computer science as the science of problem-solving. Supporting this shift, Google CEO Sundar Pichai noted that AI now writes 30% of the company's new code. Ultimately, Taylor asserts that while coding becomes more abstract, the ability to think critically and architect systems is what will define successful engineers in the AI era.",
+                  "ref_id": null,
+                  "pub_date": 1754067899.0,
+                  "attribution": "www.businessinsider.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.businessinsider.com/vibe-coding-ai-silicon-valley-andrej-karpathy-2025-2",
+                  "title": "Silicon Valley's next act: bringing 'vibe coding' to the world",
+                  "snippet": "Silicon Valley is revolutionizing coding with a new concept termed \"vibe coding,\" championed by Andrej Karpathy, co-founder of OpenAI. Vibe coding involves AI doing most of the coding work, allowing developers to interact with code using simple prompts, voice commands, or by copy-pasting error messages for auto-resolution. This method contrasts traditional coding approaches requiring intricate human logic and understanding. Various tools like Composer and Superwhisper are facilitating this shift, making coding accessible to beginners and accelerating productive outcomes. Despite its benefits, experts warn of potential drawbacks such as lack of learning depth, technical debt, and security vulnerabilities. While some find vibe coding overhyped and challenging for maintaining large projects, proponents believe it holds transformative potential for the industry.",
+                  "ref_id": null,
+                  "pub_date": 1739440939.0,
+                  "attribution": "www.businessinsider.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.wired.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.wired.com/2016/05/the-end-of-code",
+                  "title": "Soon We Won't Program Computers. We'll Train Them Like Dogs",
+                  "snippet": "The evolution of technology has significantly shifted how we understand and interact with computers. Initially, behaviorist psychologists focused on stimulus and response without delving into the brain's inner workings. This changed in the 1950s with the cognitive revolution, likening the brain to a computer processing information. Today, coding is seen as a crucial skill, but the advent of machine learning is changing that dynamic. Unlike traditional programming, machine learning involves training computers with data rather than explicit instructions, leading to systems like neural networks that can perform complex tasks autonomously. These systems operate in ways that are often opaque to their programmers, creating black boxes. This new model suggests that understanding machine behavior will become more important than understanding the code itself. As technology continues to evolve, we might see a future where programming becomes more accessible to everyone, similar to how web development became simplified. This shift could democratize technology further and lead to a more nuanced interaction with our devices, akin to parenting rather than controlling them directly.",
+                  "ref_id": null,
+                  "pub_date": 1463482244.0,
+                  "attribution": "www.wired.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.wired.com/beyond-the-beyond/2019/07/gen-new-ai-programming-language-mit",
+                  "title": "Gen, a new AI programming language from MIT",
+                  "snippet": "MIT researchers have developed a new probabilistic-programming system called \"Gen\" that simplifies AI programming for both novices and experts. Presented at the Programming Language Design and Implementation conference, Gen allows users to write models and algorithms without having to manually code equations or high-performance code. It is versatile in applications across fields like computer vision, robotics, and statistics.\n\nNotably, the researchers illustrated Gen's capability with a program that efficiently infers 3-D body poses, integrating techniques such as graphics rendering, deep learning, and probability simulations. The advancements in accuracy and speed from this program offer improvements over previous systems.\n\nGen is accessible to users with varying levels of expertise, and its simplicity and automation help experts quickly prototype AI systems. Marco Cusumano-Towner, a PhD student involved in the project, noted the aim of making AI more accessible and improving productivity for all users. The research indicates significant time savings and improved performance using Gen over other systems in specific tasks like particle filtering for object tracking.",
+                  "ref_id": null,
+                  "pub_date": 1562480556.0,
+                  "attribution": "www.wired.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.hyro.ai",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.hyro.ai/glossary/functional-programming/",
+                  "title": "What is Functional Programming",
+                  "snippet": "Functional programming, also known as FP, is the process of using pure functions to build a software which helps to avoid the use of mutable data and.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.hyro.ai"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.r-bloggers.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/",
+                  "title": "Leveraging AI to Enhance Functional Programming in 2025",
+                  "snippet": "Dec 30, 2024 — In this post, we'll explore how to use AI to create individual functions that can later be composed into a complete program using functional programming ...",
+                  "ref_id": null,
+                  "pub_date": 1735603200.0,
+                  "attribution": "www.r-bloggers.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.researchgate.net",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence",
+                  "title": "Why is functional programming advantageous in Artificial ...",
+                  "snippet": "Aug 2, 2012 — FP is good for AI because FP languages tend to be problem oriented; whereas languages like C and Java tend to representation oriented (they pay ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.researchgate.net"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/",
+                  "title": "Functional Programming or AI fundamentals",
+                  "snippet": "I'd say functional programming. This is because many of the AI models / techniques you will want to deploy will be a lot easier to structure in code with ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.reddit.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/",
+                  "title": "Machine Learning in functional programming languages",
+                  "snippet": "The big data age turned into the machine learning age and again it seemed like the perfect application for functional programming.",
+                  "ref_id": null,
+                  "pub_date": 1510211651.301,
+                  "attribution": "www.reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.sciencedirect.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S2472630322015801",
+                  "title": "Laboratory Automation in a Functional Programming ...",
+                  "snippet": "by C Runciman · 2014 — This article explores one way to use Haskell, a functional programming language, in the development of control programs for laboratory automation systems.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.sciencedirect.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57",
+                  "title": "Functional AI Programming: Building Smarter, Safer, and ...",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1743905418.236,
+                  "attribution": "medium.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Owl_Scientific_Computing",
+                  "title": "Owl Scientific Computing",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1735057778.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence",
+                  "title": "List of programming languages for artificial intelligence",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1754344889.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Martin_Vechev",
+                  "title": "Martin Vechev",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1753712829.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Futhark_%28programming_language%29",
+                  "title": "Futhark (programming language)",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1737848435.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/John_Launchbury",
+                  "title": "John Launchbury",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1726212505.0,
+                  "attribution": "en.wikipedia.org"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Julia_%28programming_language%29",
+                  "title": "Julia (programming language)",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1752824713.0,
+                  "attribution": "en.wikipedia.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.refontelearning.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers",
+                  "title": "Essential Programming Languages for AI Engineers",
+                  "snippet": "Mar 6, 2025 — AI engineers use programming languages to: Develop machine learning and deep learning models. Process large datasets.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.refontelearning.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "langdev.stackexchange.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://langdev.stackexchange.com/questions/2440/what-language-design-features-made-lisp-useful-for-artificial-intelligence-resea",
+                  "title": "What language design features made Lisp useful for ...",
+                  "snippet": "Jul 19, 2023 — Lisp is often claimed to be one of the \"[original] favored programming language[s] for artificial intelligence (AI) research\"",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "langdev.stackexchange.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "scicomp.stackexchange.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing",
+                  "title": "Functional Programming and Scientific Computing",
+                  "snippet": "Nov 8, 2013 — My question is: as high performance computing / scientific computing experts, should we be interested in functional programming?",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "scicomp.stackexchange.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "aisingapore.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/",
+                  "title": "The Rise of Functional Frameworks in Machine Learning",
+                  "snippet": "Dec 2, 2022 — Yes, it's true that some machine learning frameworks are adopting functional programming paradigms. This is because functional programming can ...",
+                  "ref_id": null,
+                  "pub_date": 1669962526.0,
+                  "attribution": "aisingapore.org"
+                }
+              ]
+            }
+          ],
+          "debug_sonic_thread_id": "thread_6894415c00f48004a59224e0d3a778e6",
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96b4901b2ec0f7c7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "6b400247-46c7-44b4-939d-29d25e0b20fd",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6b400247-46c7-44b4-939d-29d25e0b20fd",
+      "children": [
+        "d0d38411-0ddc-433a-bc1d-a2562ad85771"
+      ]
+    },
+    "d0d38411-0ddc-433a-bc1d-a2562ad85771": {
+      "id": "d0d38411-0ddc-433a-bc1d-a2562ad85771",
+      "message": {
+        "id": "d0d38411-0ddc-433a-bc1d-a2562ad85771",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754546525.393354,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Straight talk—AI engineers at top research labs **do not typically use functional programming as their main paradigm**, but they do borrow and leverage its powerful concepts strategically. Here's how it shakes out:\n\n---\n\n###  Where Functional Programming Makes an Impact\n\n- **Frameworks with FP flavor**: Modern ML tools like **JAX** and **functorch** embrace functional programming constructs—pure functions, immutability, composability—because they make code more modular, testable, and parallelizable. citeturn0search8\n\n- **Functional languages in AI research**: Certain work, such as the OCaml-based **Owl scientific library**, shows functional languages can excel in numerical and AI computations, offering safety and conciseness without performance trade-offs. citeturn0search27\n\n- **Concepts in neurosymbolic AI**: Papers exploring neural networks tied to **lambda calculus**—the foundation of functional programming—demonstrate that these mathematical underpinnings can guide novel AI research approaches. citeturn0academia32\n\n---\n\n###  But Traditional FP Isn’t the Daily Driver\n\n- **Mainstream languages dominate**: In everyday AI development, engineers lean heavily on Python, R, Java, Julia, C++, and others—respectively, for their rich ecosystems, speed, or domain fit—not on pure functional languages like Haskell or Erlang. citeturn0search2turn0search30\n\n- **FP languages have niche appeal**: Haskell is ideal for expressing non-deterministic algorithms and symbolic processing, but its limitations—like steep learning curve and ecosystem gaps—keep it from being widely used in production AI. citeturn0search30turn0search15\n\n- **FP in distributed systems**: Languages like Erlang have been mapped to specific AI applications like federated learning, but these are more experimental than the norm. citeturn0academia33\n\n---\n\n###  Inside the FP vs. OOP Debate\n\n- **Community debates**: One seasoned AI practitioner on Reddit argued FP helps structure AI code better:\n\n  > “Many of the AI models/techniques you will want to deploy will be a lot easier to structure in code with functional techniques.” citeturn0search5\n\n  But others caution it can feel restrictive, especially where side effects or performance tuning matters. citeturn0search6\n\n---\n\n###  Reality Check: Do AI Labs Use FP?\n\n-  *Yes—but selectively.* They borrow FP tools (like JAX or functional-style design) to make code cleaner and parallelism easier.\n-  *No—they don’t write most systems in FP languages.* Python, C++, Julia, etc., remain central because of practical tooling, performance, and community support.\n\n---\n\n###  Final Word\n\nFunctional programming isn’t the backbone of AI engineering at elite labs—but smart engineers **steal its best ideas** when they fit. Immutability, pure functions, composability—they act like secret weapons when you need clean, parallel-friendly, testable code. But day-to-day, Python et al. still runs the show.\n\nWant to dig into FP-style frameworks like JAX or libraries like Owl? I’ve got suggestions if you’re keen to go deeper."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "content_references": [
+            {
+              "matched_text": "Straight talk—AI engineers at top research labs **do not typically use functional programming as their main paradigm**, but they do borrow and leverage its powerful concepts strategically. Here's how it shakes out:",
+              "start_idx": 0,
+              "end_idx": 214,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Straight talk—AI engineers at top research labs **do not typically use functional programming as their main paradigm**, but they do borrow and leverage its powerful concepts strategically. Here's how it shakes out:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Frameworks with FP flavor**: Modern ML tools like **JAX** and **functorch** embrace functional programming constructs—pure functions, immutability, composability—because they make code more modular, testable, and parallelizable.",
+              "start_idx": 274,
+              "end_idx": 504,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Frameworks with FP flavor**: Modern ML tools like **JAX** and **functorch** embrace functional programming constructs—pure functions, immutability, composability—because they make code more modular, testable, and parallelizable.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search8",
+              "start_idx": 505,
+              "end_idx": 524,
+              "safe_urls": [
+                "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+                "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                "https://arxiv.org/html/2405.16956v2?utm_source=chatgpt.com",
+                "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d?utm_source=chatgpt.com",
+                "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+                "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+                "https://www.hyro.ai/glossary/functional-programming/?utm_source=chatgpt.com",
+                "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/?utm_source=chatgpt.com",
+                "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([AI Singapore](https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "The Rise of Functional Frameworks in Machine Learning",
+                  "url": "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+                  "pub_date": 1669962526.0,
+                  "snippet": "Dec 2, 2022 — Yes, it's true that some machine learning frameworks are adopting functional programming paradigms. This is because functional programming can ...",
+                  "attribution_segments": [
+                    "0-0",
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Leveraging AI to Enhance Functional Programming in 2025",
+                      "url": "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/?utm_source=chatgpt.com",
+                      "pub_date": 1735603200.0,
+                      "snippet": "Dec 30, 2024 — In this post, we'll explore how to use AI to create individual functions that can later be composed into a complete program using functional programming ...",
+                      "attribution": "R-bloggers"
+                    },
+                    {
+                      "title": "Why is functional programming advantageous in Artificial ...",
+                      "url": "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Aug 2, 2012 — FP is good for AI because FP languages tend to be problem oriented; whereas languages like C and Java tend to representation oriented (they pay ...",
+                      "attribution": "ResearchGate"
+                    },
+                    {
+                      "title": "Functional Programming and Scientific Computing",
+                      "url": "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 8, 2013 — My question is: as high performance computing / scientific computing experts, should we be interested in functional programming?",
+                      "attribution": "Computational Science Stack Exchange"
+                    },
+                    {
+                      "title": "Functional Programming or AI fundamentals",
+                      "url": "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "I'd say functional programming. This is because many of the AI models / techniques you will want to deploy will be a lot easier to structure in code with ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Why Functional Programming? — with Scala and AI ...",
+                      "url": "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d?utm_source=chatgpt.com",
+                      "pub_date": 1715102005.967,
+                      "snippet": "Scala and functional languages use lambda expressions and handy list operations like filter, merge, and map. However, these features have been adopted by most ...",
+                      "attribution": "Level Up Coding"
+                    },
+                    {
+                      "title": "Functional AI Programming: Building Smarter, Safer, and ...",
+                      "url": "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+                      "pub_date": 1743905418.236,
+                      "snippet": null,
+                      "attribution": "Medium"
+                    },
+                    {
+                      "title": "What is Functional Programming",
+                      "url": "https://www.hyro.ai/glossary/functional-programming/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Functional programming, also known as FP, is the process of using pure functions to build a software which helps to avoid the use of mutable data and.",
+                      "attribution": "Hyro.ai"
+                    },
+                    {
+                      "title": "Functional Programming Paradigm of Python for Scientific ...",
+                      "url": "https://arxiv.org/html/2405.16956v2?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jun 3, 2024 — As the preferred programming language for artificial intelligence (AI), Python has gained immense popularity due to its versatile syntax, ...",
+                      "attribution": "arXiv"
+                    },
+                    {
+                      "title": "A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming",
+                      "url": "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                      "pub_date": 1681849816.0,
+                      "snippet": "Title: A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming\nAuthors: João Flach, Luis C. Lamb\nDate: Tue Apr 18 20:30:16 2023\n\nOver the last decades,...",
+                      "attribution": "arXiv"
+                    },
+                    {
+                      "title": "Machine Learning in functional programming languages",
+                      "url": "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/?utm_source=chatgpt.com",
+                      "pub_date": 1510211651.301,
+                      "snippet": "The big data age turned into the machine learning age and again it seemed like the perfect application for functional programming.",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 17
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "academia",
+                      "ref_index": 32
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "AI Singapore"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "The Rise of Functional Frameworks in Machine Learning",
+                  "url": "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+                  "pub_date": 1669962526.0,
+                  "snippet": "Dec 2, 2022 — Yes, it's true that some machine learning frameworks are adopting functional programming paradigms. This is because functional programming can ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Functional languages in AI research**: Certain work, such as the OCaml-based **Owl scientific library**, shows functional languages can excel in numerical and AI computations, offering safety and conciseness without performance trade-offs.",
+              "start_idx": 528,
+              "end_idx": 769,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Functional languages in AI research**: Certain work, such as the OCaml-based **Owl scientific library**, shows functional languages can excel in numerical and AI computations, offering safety and conciseness without performance trade-offs.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "524-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search27",
+              "start_idx": 770,
+              "end_idx": 790,
+              "safe_urls": [
+                "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Wikipedia](https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Owl Scientific Computing",
+                  "url": "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com",
+                  "pub_date": 1735057778.0,
+                  "snippet": "Owl Scientific Computing is a software system for scientific and engineering computing developed in the Department of Computer Science and Technology, University of Cambridge. The System Research Grou...",
+                  "attribution_segments": [
+                    "524-0"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 27
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Wikipedia"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Owl Scientific Computing",
+                  "url": "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com",
+                  "pub_date": 1735057778.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 27
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Concepts in neurosymbolic AI**: Papers exploring neural networks tied to **lambda calculus**—the foundation of functional programming—demonstrate that these mathematical underpinnings can guide novel AI research approaches.",
+              "start_idx": 794,
+              "end_idx": 1019,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Concepts in neurosymbolic AI**: Papers exploring neural networks tied to **lambda calculus**—the foundation of functional programming—demonstrate that these mathematical underpinnings can guide novel AI research approaches.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "790-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0academia32",
+              "start_idx": 1020,
+              "end_idx": 1042,
+              "safe_urls": [
+                "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                "https://www.wired.com/beyond-the-beyond/2019/07/gen-new-ai-programming-language-mit?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([arXiv](https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming",
+                  "url": "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                  "pub_date": 1681849816.0,
+                  "snippet": "Title: A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming\nAuthors: João Flach, Luis C. Lamb\nDate: Tue Apr 18 20:30:16 2023\n\nOver the last decades,...",
+                  "attribution_segments": [
+                    "790-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Gen, a new AI programming language from MIT",
+                      "url": "https://www.wired.com/beyond-the-beyond/2019/07/gen-new-ai-programming-language-mit?utm_source=chatgpt.com",
+                      "pub_date": 1562480556.0,
+                      "snippet": "Looks like the artist-friendly version, to the extent that such a thing can exist Rob Matheson | MIT News Office June 26, 2019 A team of MIT researchers is making it easier for novices to get their f...",
+                      "attribution": "WIRED"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "academia",
+                      "ref_index": 32
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "news",
+                      "ref_index": 24
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "arXiv"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming",
+                  "url": "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                  "pub_date": 1681849816.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "academia",
+                      "ref_index": 32
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Mainstream languages dominate**: In everyday AI development, engineers lean heavily on Python, R, Java, Julia, C++, and others—respectively, for their rich ecosystems, speed, or domain fit—not on pure functional languages like Haskell or Erlang.",
+              "start_idx": 1099,
+              "end_idx": 1346,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Mainstream languages dominate**: In everyday AI development, engineers lean heavily on Python, R, Java, Julia, C++, and others—respectively, for their rich ecosystems, speed, or domain fit—not on pure functional languages like Haskell or Erlang.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1042-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search2turn0search30",
+              "start_idx": 1347,
+              "end_idx": 1380,
+              "safe_urls": [
+                "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Refonte Learning](https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com), [Wikipedia](https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Essential Programming Languages for AI Engineers",
+                  "url": "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Mar 6, 2025 — AI engineers use programming languages to: Develop machine learning and deep learning models. Process large datasets.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Refonte Learning"
+                },
+                {
+                  "title": "List of programming languages for artificial intelligence",
+                  "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                  "pub_date": 1754344889.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 30
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Wikipedia"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Essential Programming Languages for AI Engineers",
+                  "url": "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Mar 6, 2025 — AI engineers use programming languages to: Develop machine learning and deep learning models. Process large datasets.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "List of programming languages for artificial intelligence",
+                  "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                  "pub_date": 1754344889.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 30
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**FP languages have niche appeal**: Haskell is ideal for expressing non-deterministic algorithms and symbolic processing, but its limitations—like steep learning curve and ecosystem gaps—keep it from being widely used in production AI.",
+              "start_idx": 1384,
+              "end_idx": 1619,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**FP languages have niche appeal**: Haskell is ideal for expressing non-deterministic algorithms and symbolic processing, but its limitations—like steep learning curve and ecosystem gaps—keep it from being widely used in production AI.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1380-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search30turn0search15",
+              "start_idx": 1620,
+              "end_idx": 1654,
+              "safe_urls": [
+                "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+                "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Wikipedia](https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "List of programming languages for artificial intelligence",
+                  "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                  "pub_date": 1754344889.0,
+                  "snippet": "GENERAL-PURPOSE LANGUAGES  * Python is a high-level, general-purpose programming language that is popular in artificial intelligence. It has a simple, flexible and easily readable syntax. Its populari...",
+                  "attribution_segments": [
+                    "1380-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Why is functional programming advantageous in Artificial ...",
+                      "url": "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Aug 2, 2012 — FP is good for AI because FP languages tend to be problem oriented; whereas languages like C and Java tend to representation oriented (they pay ...",
+                      "attribution": "ResearchGate"
+                    },
+                    {
+                      "title": "Functional AI Programming: Building Smarter, Safer, and ...",
+                      "url": "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+                      "pub_date": 1743905418.236,
+                      "snippet": null,
+                      "attribution": "Medium"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 30
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Wikipedia"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "List of programming languages for artificial intelligence",
+                  "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+                  "pub_date": 1754344889.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 30
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "What language design features made Lisp useful for ...",
+                  "url": "https://langdev.stackexchange.com/questions/2440/what-language-design-features-made-lisp-useful-for-artificial-intelligence-resea?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Jul 19, 2023 — Lisp is often claimed to be one of the \"[original] favored programming language[s] for artificial intelligence (AI) research\"",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 15
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**FP in distributed systems**: Languages like Erlang have been mapped to specific AI applications like federated learning, but these are more experimental than the norm.",
+              "start_idx": 1658,
+              "end_idx": 1827,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**FP in distributed systems**: Languages like Erlang have been mapped to specific AI applications like federated learning, but these are more experimental than the norm.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1654-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0academia33",
+              "start_idx": 1828,
+              "end_idx": 1850,
+              "safe_urls": [
+                "https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([arXiv](https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Functional Federated Learning in Erlang (ffl-erl)",
+                  "url": "https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com",
+                  "pub_date": 1535119432.0,
+                  "snippet": "Title: Functional Federated Learning in Erlang (ffl-erl)\nAuthors: Gregor Ulm, Emil Gustavsson, Mats Jirstrand\nDate: Fri Aug 24 14:03:52 2018\n\nThe functional programming language Erlang is well-suited...",
+                  "attribution_segments": [
+                    "1654-0"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "academia",
+                      "ref_index": 33
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "arXiv"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Functional Federated Learning in Erlang (ffl-erl)",
+                  "url": "https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com",
+                  "pub_date": 1535119432.0,
+                  "snippet": "",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "academia",
+                      "ref_index": 33
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Community debates**: One seasoned AI practitioner on Reddit argued FP helps structure AI code better:",
+              "start_idx": 1894,
+              "end_idx": 1997,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Community debates**: One seasoned AI practitioner on Reddit argued FP helps structure AI code better:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1850-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "“Many of the AI models/techniques you will want to deploy will be a lot easier to structure in code with functional techniques.”",
+              "start_idx": 2003,
+              "end_idx": 2131,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "“Many of the AI models/techniques you will want to deploy will be a lot easier to structure in code with functional techniques.”",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1850-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 2132,
+              "end_idx": 2151,
+              "safe_urls": [
+                "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([ResearchGate](https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com), [Reddit](https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Why is functional programming advantageous in Artificial ...",
+                  "url": "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Aug 2, 2012 — FP is good for AI because FP languages tend to be problem oriented; whereas languages like C and Java tend to representation oriented (they pay ...",
+                  "attribution_segments": [
+                    "1850-0"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "ResearchGate"
+                },
+                {
+                  "title": "Functional Programming or AI fundamentals",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "I'd say functional programming. This is because many of the AI models / techniques you will want to deploy will be a lot easier to structure in code with ...",
+                  "attribution_segments": [
+                    "1850-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Functional Programming or AI fundamentals",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "I'd say functional programming. This is because many of the AI models / techniques you will want to deploy will be a lot easier to structure in code with ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "But others caution it can feel restrictive, especially where side effects or performance tuning matters.",
+              "start_idx": 2155,
+              "end_idx": 2259,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "But others caution it can feel restrictive, especially where side effects or performance tuning matters.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "2151-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search6",
+              "start_idx": 2260,
+              "end_idx": 2279,
+              "safe_urls": [
+                "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Computational Science Stack Exchange](https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Functional Programming and Scientific Computing",
+                  "url": "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Nov 8, 2013 — My question is: as high performance computing / scientific computing experts, should we be interested in functional programming?",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Computational Science Stack Exchange"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Functional Programming and Scientific Computing",
+                  "url": "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Nov 8, 2013 — My question is: as high performance computing / scientific computing experts, should we be interested in functional programming?",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 3073,
+              "end_idx": 3073,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "The Rise of Functional Frameworks in Machine Learning",
+                  "url": "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+                  "attribution": "AI Singapore"
+                },
+                {
+                  "title": "Owl Scientific Computing",
+                  "url": "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com",
+                  "attribution": "Wikipedia"
+                },
+                {
+                  "title": "A Neural Lambda Calculus: Neurosymbolic AI meets the foundations of computing and functional programming",
+                  "url": "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+                  "attribution": "arXiv"
+                },
+                {
+                  "title": "Essential Programming Languages for AI Engineers",
+                  "url": "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com",
+                  "attribution": "Refonte Learning"
+                },
+                {
+                  "title": "Why is functional programming advantageous in Artificial ...",
+                  "url": "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+                  "attribution": "ResearchGate"
+                },
+                {
+                  "title": "Functional Programming or AI fundamentals",
+                  "url": "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+                  "attribution": "Reddit"
+                },
+                {
+                  "title": "Functional Programming and Scientific Computing",
+                  "url": "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+                  "attribution": "Computational Science Stack Exchange"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "safe_urls": [
+            "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+            "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+            "https://arxiv.org/html/2405.16956v2?utm_source=chatgpt.com",
+            "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d?utm_source=chatgpt.com",
+            "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+            "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+            "https://www.hyro.ai/glossary/functional-programming/?utm_source=chatgpt.com",
+            "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/?utm_source=chatgpt.com",
+            "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com",
+            "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+            "https://www.wired.com/beyond-the-beyond/2019/07/gen-new-ai-programming-language-mit?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+            "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+            "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+            "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+            "https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+            "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+            "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+                  "title": "Functional AI Programming: Building Smarter, Safer, and ...",
+                  "snippet": "",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "pub_date": null,
+                  "attribution": "medium.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/%40talukdersunipun/python-for-ai-engineers-functional-programming-4-of-5-325140fcf271?utm_source=chatgpt.com",
+                  "title": "Python for AI Engineers: Functional Programming | 4 of 5",
+                  "snippet": "This 5-part blog series covers the essential Python skills every aspiring AI engineer should master. From variables and functions to working with libraries and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "pub_date": null,
+                  "attribution": "medium.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "r-bloggers.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/?utm_source=chatgpt.com",
+                  "title": "Leveraging AI to Enhance Functional Programming in 2025",
+                  "snippet": "Dec 30, 2024 — In this post, we'll explore how to use AI to create individual functions that can later be composed into a complete program using functional programming ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "pub_date": null,
+                  "attribution": "r-bloggers.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "arxiv.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://arxiv.org/html/2405.16956v2?utm_source=chatgpt.com",
+                  "title": "Functional Programming Paradigm of Python for Scientific ...",
+                  "snippet": "Jun 3, 2024 — As the preferred programming language for artificial intelligence (AI), Python has gained immense popularity due to its versatile syntax, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "pub_date": null,
+                  "attribution": "arxiv.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/?utm_source=chatgpt.com",
+                  "title": "Machine Learning in functional programming languages",
+                  "snippet": "The big data age turned into the machine learning age and again it seemed like the perfect application for functional programming.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "pub_date": null,
+                  "attribution": "reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "whtwnd.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://whtwnd.com/dio-the-debugger.bsky.social/3lsz7wczvat2c?utm_source=chatgpt.com",
+                  "title": "Functional Programming for AI Engineers Part I - WhiteWind",
+                  "snippet": "Jul 7, 2025 — Functional programming is a powerful paradigm whose depths have not been completely been mapped. It has a rich history, and a lot of power to ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "pub_date": null,
+                  "attribution": "whtwnd.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "sciencedirect.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S2472630322015801?utm_source=chatgpt.com",
+                  "title": "Laboratory Automation in a Functional Programming ...",
+                  "snippet": "by C Runciman · 2014 — This article explores one way to use Haskell, a functional programming language, in the development of control programs for laboratory automation systems.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "pub_date": null,
+                  "attribution": "sciencedirect.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "gitconnected.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d?utm_source=chatgpt.com",
+                  "title": "Why Functional Programming? — with Scala and AI ...",
+                  "snippet": "Scala and functional languages use lambda expressions and handy list operations like filter, merge, and map. However, these features have been adopted by most ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "pub_date": null,
+                  "attribution": "gitconnected.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stackexchange.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://langdev.stackexchange.com/questions/2440/what-language-design-features-made-lisp-useful-for-artificial-intelligence-resea?utm_source=chatgpt.com",
+                  "title": "What language design features made Lisp useful for ...",
+                  "snippet": "Jul 19, 2023 — Lisp is often claimed to be one of the \"[original] favored programming language[s] for artificial intelligence (AI) research\"",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "pub_date": null,
+                  "attribution": "stackexchange.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "hyro.ai",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.hyro.ai/glossary/functional-programming/?utm_source=chatgpt.com",
+                  "title": "What is Functional Programming",
+                  "snippet": "Functional programming, also known as FP, is the process of using pure functions to build a software which helps to avoid the use of mutable data and.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 17
+                  },
+                  "pub_date": null,
+                  "attribution": "hyro.ai"
+                }
+              ]
+            }
+          ],
+          "citations": [],
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96b4901b2ec0f7c7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "71842423-2e8b-4b3c-9ed7-ce2afeba6c63",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "71842423-2e8b-4b3c-9ed7-ce2afeba6c63",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "d0d38411-0ddc-433a-bc1d-a2562ad85771",
+  "plugin_ids": null,
+  "conversation_id": "6894414d-0694-832e-904d-7ce1823b9d95",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://scicomp.stackexchange.com/questions/8998/functional-programming-and-scientific-computing?utm_source=chatgpt.com",
+    "https://www.r-bloggers.com/2024/12/leveraging-ai-to-enhance-functional-programming-in-2025/?utm_source=chatgpt.com",
+    "https://arxiv.org/html/2405.16956v2?utm_source=chatgpt.com",
+    "https://aisingapore.org/the-rise-of-functional-frameworks-in-machine-learning/?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/haskell/comments/7brsuu/machine_learning_in_functional_programming/?utm_source=chatgpt.com",
+    "https://arxiv.org/abs/2304.09276?utm_source=chatgpt.com",
+    "https://www.researchgate.net/post/Why_is_functional_programming_advantageous_in_Artificial_Intelligence?utm_source=chatgpt.com",
+    "https://en.wikipedia.org/wiki/Owl_Scientific_Computing?utm_source=chatgpt.com",
+    "https://github.com/huggingface/transformers",
+    "https://medium.com/%40phillipmitchell872/functional-ai-programming-building-smarter-safer-and-scalable-intelligence-a7ab3bb3db57?utm_source=chatgpt.com",
+    "https://arxiv.org/abs/1808.08143?utm_source=chatgpt.com",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://www.reddit.com/r/AskProgramming/comments/m0opon/functional_programming_or_ai_fundamentals/?utm_source=chatgpt.com",
+    "https://www.hyro.ai/glossary/functional-programming/?utm_source=chatgpt.com",
+    "https://levelup.gitconnected.com/why-functional-programming-with-scala-and-ai-generated-code-c627e3ff992d?utm_source=chatgpt.com",
+    "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence?utm_source=chatgpt.com",
+    "https://www.wired.com/beyond-the-beyond/2019/07/gen-new-ai-programming-language-mit?utm_source=chatgpt.com",
+    "https://github.com/mendableai/firecrawl.git",
+    "https://www.refontelearning.com/blog/essential-programming-languages-for-ai-engineers?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-4o",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

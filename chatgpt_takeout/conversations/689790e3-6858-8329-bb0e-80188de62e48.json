@@ -1,0 +1,1933 @@
+{
+  "title": "Stagehand repositories comparison",
+  "create_time": 1754763491.804786,
+  "update_time": 1754763507.993376,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "c777e9b0-2e4d-468c-8205-06061463b8e5"
+      ]
+    },
+    "c777e9b0-2e4d-468c-8205-06061463b8e5": {
+      "id": "c777e9b0-2e4d-468c-8205-06061463b8e5",
+      "message": {
+        "id": "c777e9b0-2e4d-468c-8205-06061463b8e5",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "19bcaf1e-9d7f-495f-b4de-2fac7cfaf66d"
+      ]
+    },
+    "19bcaf1e-9d7f-495f-b4de-2fac7cfaf66d": {
+      "id": "19bcaf1e-9d7f-495f-b4de-2fac7cfaf66d",
+      "message": {
+        "id": "19bcaf1e-9d7f-495f-b4de-2fac7cfaf66d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c777e9b0-2e4d-468c-8205-06061463b8e5",
+      "children": [
+        "6e7be8db-9f13-40bc-a577-8663c9e6979d"
+      ]
+    },
+    "6e7be8db-9f13-40bc-a577-8663c9e6979d": {
+      "id": "6e7be8db-9f13-40bc-a577-8663c9e6979d",
+      "message": {
+        "id": "6e7be8db-9f13-40bc-a577-8663c9e6979d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754763491.114,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "stagehand repo"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96c9412c3b4a7afd-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "19bcaf1e-9d7f-495f-b4de-2fac7cfaf66d",
+      "children": [
+        "55600c91-343f-43ce-96a8-48018fa8e1f0"
+      ]
+    },
+    "55600c91-343f-43ce-96a8-48018fa8e1f0": {
+      "id": "55600c91-343f-43ce-96a8-48018fa8e1f0",
+      "message": {
+        "id": "55600c91-343f-43ce-96a8-48018fa8e1f0",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754763491.6871629,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"stagehand repo\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c9412c3b4a7afd-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "6e7be8db-9f13-40bc-a577-8663c9e6979d",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "6e7be8db-9f13-40bc-a577-8663c9e6979d",
+      "children": [
+        "282f2c1e-0859-4e45-ab6b-050ca85ef352"
+      ]
+    },
+    "282f2c1e-0859-4e45-ab6b-050ca85ef352": {
+      "id": "282f2c1e-0859-4e45-ab6b-050ca85ef352",
+      "message": {
+        "id": "282f2c1e-0859-4e45-ab6b-050ca85ef352",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754763491.7710469,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c9412c3b4a7afd-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "55600c91-343f-43ce-96a8-48018fa8e1f0",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "55600c91-343f-43ce-96a8-48018fa8e1f0",
+      "children": [
+        "d19a3991-f537-4909-ad7f-6c49d0a83ad5"
+      ]
+    },
+    "d19a3991-f537-4909-ad7f-6c49d0a83ad5": {
+      "id": "d19a3991-f537-4909-ad7f-6c49d0a83ad5",
+      "message": {
+        "id": "d19a3991-f537-4909-ad7f-6c49d0a83ad5",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754763491.7717988,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​There are several repositories named \"Stagehand,\" each serving different purposes. Here's a breakdown to help you find the one that fits your needs:\n\n---\n\n### 1. **Browserbase/Stagehand** – AI-Powered Browser Automation Framework\n\nAn advanced browser automation tool that combines Playwright with AI models like OpenAI and Anthropic. It allows developers to write automation scripts using both code and natural language, offering features like `act()`, `extract()`, and `agent()` for flexible automation. citeturn0search0\n\n- GitHub: linkturn0search0\n- Documentation: linkturn0search13\n\n---\n\n### 2. **Stagehand-Framework/Stagehand** – Automated Review Apps for Frontend Applications\n\nA solution that automates the deployment and management of review apps for frontend projects using AWS and GitHub Actions. It enables developers to preview changes in isolated environments before merging. citeturn0search4\n\n- GitHub: linkturn0search4\n- Website: linkturn0search2\n\n---\n\n### 3. **CashApp/Stagehand** – Type-Safe Animation Library for iOS\n\nA Swift library designed for building complex animations on iOS with a type-safe API. It emphasizes composition, separation of construction and execution, and testability. citeturn0search1\n\n- GitHub: linkturn0search1\n\n---\n\n### 4. **DFreeman/Stagehand** – Type-Safe Communication Between JS Processes\n\nA TypeScript library facilitating type-safe communication across message-passing boundaries like web workers or Node.js child processes. It provides a structured way to coordinate between different JavaScript execution contexts. citeturn0search3\n\n- GitHub: linkturn0search3\n\n---\n\n### 5. **CultureCode/Stagehand** – Staging Database Management for Content Editors\n\nA Ruby gem that assists in managing a staging database where content editors can make changes before publishing them to the production database. It ensures that updates in staging do not affect the live site until they're ready. citeturn0search8\n\n- GitHub: linkturn0search8\n\n---\n\nIf you specify the functionality you're interested in, I can provide more detailed information or guidance on using the appropriate Stagehand repository. "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_689790e318f880048873bcfef27ee5b3",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "github.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+                  "title": "browserbase/stagehand: The AI Browser Automation ...",
+                  "snippet": "By letting developers choose what to write in code vs. natural language, Stagehand is the natural choice for browser automations in production.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+                  "title": "cashapp/stagehand: Modern, type-safe API for building ...",
+                  "snippet": "Stagehand provides a modern, type-safe API for building animations on iOS. Stagehand is designed around a set of core ideas.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+                  "title": "dfreeman/stagehand: A type-safe library for communicating ...",
+                  "snippet": "Stagehand provides a type-safe means of coordinating communication across an evented message-passing boundary, such as a web worker or a Node.js child process.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com",
+                  "title": "Stagehand is an open-source drop-in solution for ...",
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. We are a framework that automatically manages review apps.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/uchagani/stagehand?utm_source=chatgpt.com",
+                  "title": "uchagani/stagehand: Page Objects made easy for Playwright",
+                  "snippet": "Stagehand is a Java library that helps you create clean and readable Page Objects. Inspired by Selenium's PageFactory, Stagehand allows you to create locators ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/hacker-mind/stagehand?utm_source=chatgpt.com",
+                  "title": "Stagehand is an AI browser automation framework that ...",
+                  "snippet": "Welcome to the Stagehand repository! This framework empowers developers to automate web browsing tasks using artificial intelligence.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+                  "title": "culturecode/stagehand",
+                  "snippet": "Stagehand is a gem that makes it easy to have a staging database where content editors can modify highly relational data, and then publish those changes to a ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/topics/stagehand?utm_source=chatgpt.com",
+                  "title": "stagehand · GitHub Topics",
+                  "snippet": "stagehand. Star. Here are 9 public repositories matching this topic ... Stagehand is an AI browser automation framework that simplifies web tasks.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/browserbase/stagehand-example-github?utm_source=chatgpt.com",
+                  "title": "browserbase/stagehand-example-github",
+                  "snippet": "Stagehand is an SDK for automating browsers. It's built on top of Playwright and provides a higher-level API for better debugging and AI fail-safes.See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/browserbase/stagehand/releases?utm_source=chatgpt.com",
+                  "title": "Releases · browserbase/stagehand",
+                  "snippet": "We're thrilled to announce the release of Stagehand 2.0, bringing significant improvements to make browser automation more powerful, faster, and easier to use ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stagehand-framework.github.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+                  "title": "Stagehand",
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. Using AWS, GitHub Actions, and some Stagehand client-side code.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stagehand.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.stagehand.dev/?utm_source=chatgpt.com",
+                  "title": "Stagehand: A browser automation SDK built for developers ...",
+                  "snippet": "Stagehand makes it easy for both developers and agents to control a browser. Write code once, run it anywhere.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+                  "title": "What is Stagehand? - Stagehand",
+                  "snippet": "Stagehand allows you to automate browsers with natural language and code. You can use Stagehand to do anything a web browser can do!",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=Qb1YrN0fZfM&utm_source=chatgpt.com",
+                  "title": "Stagehand V2: FULLY FREE Browser Use AI Agent! Automate ...",
+                  "snippet": "Stage Hand is a browser automation framework that lets you control web browsers using combinations of natural language code and AI tools.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://algoinsights.medium.com/stagehand-a-game-changer-for-browser-automation-40c2a504d5ff?utm_source=chatgpt.com",
+                  "title": "Stagehand: A Game-Changer for Browser Automation",
+                  "snippet": "If you wanna dig into the code, clone the repo: git clone https://github.com/browserbase/stagehand.git cd stagehand pnpm install pnpm ...See more",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Medium"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+            "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+            "https://www.stagehand.dev/?utm_source=chatgpt.com",
+            "https://github.com/browserbase/stagehand-example-github?utm_source=chatgpt.com",
+            "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com",
+            "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+            "https://github.com/topics/stagehand?utm_source=chatgpt.com",
+            "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+            "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+            "https://www.youtube.com/watch?v=Qb1YrN0fZfM&utm_source=chatgpt.com",
+            "https://algoinsights.medium.com/stagehand-a-game-changer-for-browser-automation-40c2a504d5ff?utm_source=chatgpt.com",
+            "https://github.com/uchagani/stagehand?utm_source=chatgpt.com",
+            "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+            "https://github.com/browserbase/stagehand/releases?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://github.com/culturecode/stagehand?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "culturecode/stagehand",
+                  "subtitle": "github.com",
+                  "domain": "github.com",
+                  "url": "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "GitHub"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "There are several repositories named \"Stagehand,\" each serving different purposes.",
+              "start_idx": 2,
+              "end_idx": 84,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "There are several repositories named \"Stagehand,\" each serving different purposes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 84,
+              "end_idx": 85,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 151,
+              "end_idx": 152,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 235,
+              "end_idx": 236,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "An advanced browser automation tool that combines Playwright with AI models like OpenAI and Anthropic.",
+              "start_idx": 236,
+              "end_idx": 338,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "An advanced browser automation tool that combines Playwright with AI models like OpenAI and Anthropic.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "152-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 338,
+              "end_idx": 339,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 340,
+              "end_idx": 341,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It allows developers to write automation scripts using both code and natural language, offering features like `act()`, `extract()`, and `agent()` for flexible automation.",
+              "start_idx": 341,
+              "end_idx": 511,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It allows developers to write automation scripts using both code and natural language, offering features like `act()`, `extract()`, and `agent()` for flexible automation.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "152-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 511,
+              "end_idx": 512,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search0",
+              "start_idx": 513,
+              "end_idx": 532,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([github.com](https://github.com/browserbase/stagehand?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "browserbase/stagehand: The AI Browser Automation ...",
+                  "url": "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The AI Browser Automation Framework. Contribute to browserbase/stagehand development by creating an account on GitHub.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 532,
+              "end_idx": 533,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/browserbase/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "browserbase/stagehand: The AI Browser Automation ...",
+                  "url": "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The AI Browser Automation Framework. Contribute to browserbase/stagehand development by creating an account on GitHub.",
+                  "attribution_segments": [
+                    "152-1",
+                    "152-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "browserbase/stagehand-example-github",
+                      "url": "https://github.com/browserbase/stagehand-example-github?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand is an SDK for automating browsers. It's built on top of Playwright and provides a higher-level API for better debugging and AI fail-safes.See more",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "Stagehand: A browser automation SDK built for developers ...",
+                      "url": "https://www.stagehand.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand makes it easy for both developers and agents to control a browser. Write code once, run it anywhere.",
+                      "attribution": "Stagehand"
+                    },
+                    {
+                      "title": "What is Stagehand? - Stagehand",
+                      "url": "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand allows you to automate browsers with natural language and code. You can use Stagehand to do anything a web browser can do!",
+                      "attribution": "Stagehand"
+                    },
+                    {
+                      "title": "stagehand · GitHub Topics",
+                      "url": "https://github.com/topics/stagehand?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "stagehand. Star. Here are 9 public repositories matching this topic ... Stagehand is an AI browser automation framework that simplifies web tasks.",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "Stagehand V2: FULLY FREE Browser Use AI Agent! Automate ...",
+                      "url": "https://www.youtube.com/watch?v=Qb1YrN0fZfM&utm_source=chatgpt.com",
+                      "pub_date": 1749819646.0,
+                      "snippet": "Stage Hand is a browser automation framework that lets you control web browsers using combinations of natural language code and AI tools.",
+                      "attribution": "YouTube"
+                    },
+                    {
+                      "title": "Stagehand: A Game-Changer for Browser Automation",
+                      "url": "https://algoinsights.medium.com/stagehand-a-game-changer-for-browser-automation-40c2a504d5ff?utm_source=chatgpt.com",
+                      "pub_date": 1753330099.242,
+                      "snippet": "If you wanna dig into the code, clone the repo: git clone https://github.com/browserbase/stagehand.git cd stagehand pnpm install pnpm ...See more",
+                      "attribution": "Medium"
+                    },
+                    {
+                      "title": "Releases · browserbase/stagehand",
+                      "url": "https://github.com/browserbase/stagehand/releases?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "We're thrilled to announce the release of Stagehand 2.0, bringing significant improvements to make browser automation more powerful, faster, and easier to use ...See more",
+                      "attribution": "GitHub"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "linkturn0search0",
+              "start_idx": 545,
+              "end_idx": 564,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/browserbase/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "browserbase/stagehand: The AI Browser Automation ...",
+                  "url": "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The AI Browser Automation Framework. Contribute to browserbase/stagehand development by creating an account on GitHub.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "linkturn0search13",
+              "start_idx": 582,
+              "end_idx": 602,
+              "refs": [],
+              "alt": "([Stagehand](https://docs.stagehand.dev/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "What is Stagehand? - Stagehand",
+                  "url": "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand allows you to automate browsers with natural language and code. You can use Stagehand to do anything a web browser can do!",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 701,
+              "end_idx": 702,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "A solution that automates the deployment and management of review apps for frontend projects using AWS and GitHub Actions.",
+              "start_idx": 702,
+              "end_idx": 824,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A solution that automates the deployment and management of review apps for frontend projects using AWS and GitHub Actions.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "533-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 824,
+              "end_idx": 825,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 826,
+              "end_idx": 827,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It enables developers to preview changes in isolated environments before merging.",
+              "start_idx": 827,
+              "end_idx": 908,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It enables developers to preview changes in isolated environments before merging.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "533-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 908,
+              "end_idx": 909,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 910,
+              "end_idx": 929,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([github.com](https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Stagehand is an open-source drop-in solution for ...",
+                  "url": "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. We are a framework that automatically manages review apps.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 929,
+              "end_idx": 930,
+              "refs": [],
+              "alt": "([Stagehand](https://stagehand-framework.github.io/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Stagehand",
+                  "url": "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. Using AWS, GitHub Actions, and some Stagehand client-side code.",
+                  "attribution_segments": [
+                    "533-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Stagehand is an open-source drop-in solution for ...",
+                      "url": "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. We are a framework that automatically manages review apps.",
+                      "attribution": "GitHub"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "linkturn0search4",
+              "start_idx": 942,
+              "end_idx": 961,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Stagehand is an open-source drop-in solution for ...",
+                  "url": "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. We are a framework that automatically manages review apps.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "linkturn0search2",
+              "start_idx": 973,
+              "end_idx": 992,
+              "refs": [],
+              "alt": "([Stagehand](https://stagehand-framework.github.io/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Stagehand",
+                  "url": "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a drop-in solution that provides review apps for modern frontend applications. Using AWS, GitHub Actions, and some Stagehand client-side code.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stagehand"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1067,
+              "end_idx": 1068,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "A Swift library designed for building complex animations on iOS with a type-safe API.",
+              "start_idx": 1068,
+              "end_idx": 1153,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A Swift library designed for building complex animations on iOS with a type-safe API.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "930-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1153,
+              "end_idx": 1154,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1155,
+              "end_idx": 1156,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It emphasizes composition, separation of construction and execution, and testability.",
+              "start_idx": 1156,
+              "end_idx": 1241,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It emphasizes composition, separation of construction and execution, and testability.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "930-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1241,
+              "end_idx": 1242,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search1",
+              "start_idx": 1243,
+              "end_idx": 1262,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([github.com](https://github.com/cashapp/stagehand?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "cashapp/stagehand: Modern, type-safe API for building ...",
+                  "url": "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a modern, type-safe API for building animations on iOS. Stagehand is designed around a set of core ideas.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1262,
+              "end_idx": 1263,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/cashapp/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "cashapp/stagehand: Modern, type-safe API for building ...",
+                  "url": "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a modern, type-safe API for building animations on iOS. Stagehand is designed around a set of core ideas.",
+                  "attribution_segments": [
+                    "930-3",
+                    "930-4"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "dfreeman/stagehand: A type-safe library for communicating ...",
+                      "url": "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand provides a type-safe means of coordinating communication across an evented message-passing boundary, such as a web worker or a Node.js child process.See more",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "uchagani/stagehand: Page Objects made easy for Playwright",
+                      "url": "https://github.com/uchagani/stagehand?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stagehand is a Java library that helps you create clean and readable Page Objects. Inspired by Selenium's PageFactory, Stagehand allows you to create locators ...See more",
+                      "attribution": "GitHub"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "linkturn0search1",
+              "start_idx": 1275,
+              "end_idx": 1294,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/cashapp/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "cashapp/stagehand: Modern, type-safe API for building ...",
+                  "url": "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a modern, type-safe API for building animations on iOS. Stagehand is designed around a set of core ideas.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1379,
+              "end_idx": 1380,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "A TypeScript library facilitating type-safe communication across message-passing boundaries like web workers or Node.js child processes.",
+              "start_idx": 1380,
+              "end_idx": 1516,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A TypeScript library facilitating type-safe communication across message-passing boundaries like web workers or Node.js child processes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1263-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1516,
+              "end_idx": 1517,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1518,
+              "end_idx": 1519,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It provides a structured way to coordinate between different JavaScript execution contexts.",
+              "start_idx": 1519,
+              "end_idx": 1610,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It provides a structured way to coordinate between different JavaScript execution contexts.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1263-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1610,
+              "end_idx": 1611,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search3",
+              "start_idx": 1612,
+              "end_idx": 1631,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([github.com](https://github.com/dfreeman/stagehand?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "dfreeman/stagehand: A type-safe library for communicating ...",
+                  "url": "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a type-safe means of coordinating communication across an evented message-passing boundary, such as a web worker or a Node.js child process.See more",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1631,
+              "end_idx": 1632,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/dfreeman/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "dfreeman/stagehand: A type-safe library for communicating ...",
+                  "url": "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a type-safe means of coordinating communication across an evented message-passing boundary, such as a web worker or a Node.js child process.See more",
+                  "attribution_segments": [
+                    "1263-2",
+                    "1263-3"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "linkturn0search3",
+              "start_idx": 1644,
+              "end_idx": 1663,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/dfreeman/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "dfreeman/stagehand: A type-safe library for communicating ...",
+                  "url": "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand provides a type-safe means of coordinating communication across an evented message-passing boundary, such as a web worker or a Node.js child process.See more",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1754,
+              "end_idx": 1755,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "A Ruby gem that assists in managing a staging database where content editors can make changes before publishing them to the production database.",
+              "start_idx": 1755,
+              "end_idx": 1899,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A Ruby gem that assists in managing a staging database where content editors can make changes before publishing them to the production database.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1632-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1899,
+              "end_idx": 1900,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1901,
+              "end_idx": 1902,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It ensures that updates in staging do not affect the live site until they're ready.",
+              "start_idx": 1902,
+              "end_idx": 1985,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It ensures that updates in staging do not affect the live site until they're ready.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1632-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1985,
+              "end_idx": 1986,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search8",
+              "start_idx": 1987,
+              "end_idx": 2006,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([github.com](https://github.com/culturecode/stagehand?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "culturecode/stagehand",
+                  "url": "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a gem that makes it easy to have a staging database where content editors can modify highly relational data, and then publish those changes to a ...See more",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2006,
+              "end_idx": 2007,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/culturecode/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "culturecode/stagehand",
+                  "url": "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a gem that makes it easy to have a staging database where content editors can modify highly relational data, and then publish those changes to a ...See more",
+                  "attribution_segments": [
+                    "1632-2",
+                    "1632-3"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "linkturn0search8",
+              "start_idx": 2019,
+              "end_idx": 2038,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/culturecode/stagehand?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "culturecode/stagehand",
+                  "url": "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Stagehand is a gem that makes it easy to have a staging database where content editors can modify highly relational data, and then publish those changes to a ...See more",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2198,
+              "end_idx": 2198,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "browserbase/stagehand: The AI Browser Automation ...",
+                  "url": "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+                  "attribution": "GitHub"
+                },
+                {
+                  "title": "What is Stagehand? - Stagehand",
+                  "url": "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+                  "attribution": "Stagehand"
+                },
+                {
+                  "title": "Stagehand",
+                  "url": "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+                  "attribution": "Stagehand"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 84,
+              "end_ix": 85,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 151,
+              "end_ix": 152,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 235,
+              "end_ix": 236,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 338,
+              "end_ix": 339,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 340,
+              "end_ix": 341,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 511,
+              "end_ix": 512,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 513,
+              "end_ix": 532,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 532,
+              "end_ix": 533,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 545,
+              "end_ix": 564,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 582,
+              "end_ix": 602,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 701,
+              "end_ix": 702,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 824,
+              "end_ix": 825,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 826,
+              "end_ix": 827,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 908,
+              "end_ix": 909,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 910,
+              "end_ix": 929,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 929,
+              "end_ix": 930,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 942,
+              "end_ix": 961,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 973,
+              "end_ix": 992,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1067,
+              "end_ix": 1068,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1153,
+              "end_ix": 1154,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1155,
+              "end_ix": 1156,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1241,
+              "end_ix": 1242,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1243,
+              "end_ix": 1262,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1262,
+              "end_ix": 1263,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1275,
+              "end_ix": 1294,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1379,
+              "end_ix": 1380,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1516,
+              "end_ix": 1517,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1518,
+              "end_ix": 1519,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1610,
+              "end_ix": 1611,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1612,
+              "end_ix": 1631,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1631,
+              "end_ix": 1632,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1644,
+              "end_ix": 1663,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1754,
+              "end_ix": 1755,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1899,
+              "end_ix": 1900,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1901,
+              "end_ix": 1902,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1985,
+              "end_ix": 1986,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1987,
+              "end_ix": 2006,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2006,
+              "end_ix": 2007,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2019,
+              "end_ix": 2038,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2198,
+              "end_ix": 2198,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c9412c3b4a7afd-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "282f2c1e-0859-4e45-ab6b-050ca85ef352",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "282f2c1e-0859-4e45-ab6b-050ca85ef352",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "d19a3991-f537-4909-ad7f-6c49d0a83ad5",
+  "plugin_ids": null,
+  "conversation_id": "689790e3-6858-8329-bb0e-80188de62e48",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/dfreeman/stagehand?utm_source=chatgpt.com",
+    "https://github.com/browserbase/stagehand-example-github?utm_source=chatgpt.com",
+    "https://github.com/browserbase/stagehand?utm_source=chatgpt.com",
+    "https://github.com/uchagani/stagehand?utm_source=chatgpt.com",
+    "https://github.com/cashapp/stagehand?utm_source=chatgpt.com",
+    "https://stagehand-framework.github.io/?utm_source=chatgpt.com",
+    "https://github.com/browserbase/stagehand/releases?utm_source=chatgpt.com",
+    "https://www.stagehand.dev/?utm_source=chatgpt.com",
+    "https://docs.stagehand.dev/?utm_source=chatgpt.com",
+    "https://github.com/culturecode/stagehand?utm_source=chatgpt.com",
+    "https://algoinsights.medium.com/stagehand-a-game-changer-for-browser-automation-40c2a504d5ff?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?v=Qb1YrN0fZfM&utm_source=chatgpt.com",
+    "https://github.com/topics/stagehand?utm_source=chatgpt.com",
+    "https://github.com/stagehand-framework/stagehand?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

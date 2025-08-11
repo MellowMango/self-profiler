@@ -1,0 +1,537 @@
+{
+  "title": "Site origin query",
+  "create_time": 1754865704.148985,
+  "update_time": 1754865776.435092,
+  "mapping": {
+    "8d12d788-798b-49d8-888a-c8277d1862f6": {
+      "id": "8d12d788-798b-49d8-888a-c8277d1862f6",
+      "message": null,
+      "parent": null,
+      "children": [
+        "63ddfddf-f25d-430f-954b-0b403343eef8"
+      ]
+    },
+    "63ddfddf-f25d-430f-954b-0b403343eef8": {
+      "id": "63ddfddf-f25d-430f-954b-0b403343eef8",
+      "message": {
+        "id": "63ddfddf-f25d-430f-954b-0b403343eef8",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8d12d788-798b-49d8-888a-c8277d1862f6",
+      "children": [
+        "0ab5ff4c-ee0a-4890-acf7-09b06e5bd6c2"
+      ]
+    },
+    "0ab5ff4c-ee0a-4890-acf7-09b06e5bd6c2": {
+      "id": "0ab5ff4c-ee0a-4890-acf7-09b06e5bd6c2",
+      "message": {
+        "id": "0ab5ff4c-ee0a-4890-acf7-09b06e5bd6c2",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_developer_message": true,
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "63ddfddf-f25d-430f-954b-0b403343eef8",
+      "children": [
+        "f5dd0189-5457-436b-a0f1-5cd76b7b5da6"
+      ]
+    },
+    "f5dd0189-5457-436b-a0f1-5cd76b7b5da6": {
+      "id": "f5dd0189-5457-436b-a0f1-5cd76b7b5da6",
+      "message": {
+        "id": "f5dd0189-5457-436b-a0f1-5cd76b7b5da6",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "0ab5ff4c-ee0a-4890-acf7-09b06e5bd6c2",
+      "children": [
+        "a8139afc-92ed-4b0a-b8fa-900e9a8d091d"
+      ]
+    },
+    "a8139afc-92ed-4b0a-b8fa-900e9a8d091d": {
+      "id": "a8139afc-92ed-4b0a-b8fa-900e9a8d091d",
+      "message": {
+        "id": "a8139afc-92ed-4b0a-b8fa-900e9a8d091d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865703.16348,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "file-service://file-3xpBkzkosCsu4m275qnAWE",
+              "size_bytes": 172675,
+              "width": 1077,
+              "height": 1536,
+              "fovea": null,
+              "metadata": {
+                "dalle": null,
+                "gizmo": null,
+                "generation": null,
+                "container_pixel_height": null,
+                "container_pixel_width": null,
+                "emu_omit_glimpse_image": null,
+                "emu_patches_override": null,
+                "lpe_keep_patch_ijhw": null,
+                "sanitized": true,
+                "asset_pointer_link": null,
+                "watermarked_asset_pointer": null
+              }
+            },
+            "what site is this from"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "attachments": [
+            {
+              "size": 172675,
+              "id": "file-3xpBkzkosCsu4m275qnAWE",
+              "height": 1536,
+              "width": 1077,
+              "mime_type": "image/png",
+              "name": "617BBA27-065C-47E1-A28F-23077B3D3543.jpeg"
+            }
+          ],
+          "request_id": "96d3009599312a8c-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f5dd0189-5457-436b-a0f1-5cd76b7b5da6",
+      "children": [
+        "d661d241-1a5b-45c5-af40-2b9ec9c66178"
+      ]
+    },
+    "d661d241-1a5b-45c5-af40-2b9ec9c66178": {
+      "id": "d661d241-1a5b-45c5-af40-2b9ec9c66178",
+      "message": {
+        "id": "d661d241-1a5b-45c5-af40-2b9ec9c66178",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865703.6610367,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96d3009599312a8c-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "a8139afc-92ed-4b0a-b8fa-900e9a8d091d",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a8139afc-92ed-4b0a-b8fa-900e9a8d091d",
+      "children": [
+        "0738a442-68bb-4f2f-b053-67d9c64333cf"
+      ]
+    },
+    "0738a442-68bb-4f2f-b053-67d9c64333cf": {
+      "id": "0738a442-68bb-4f2f-b053-67d9c64333cf",
+      "message": {
+        "id": "0738a442-68bb-4f2f-b053-67d9c64333cf",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865705.976303,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Identifying the source",
+              "content": "It looks like the site shown in the screenshot is \"iq-checker.xyz,\" which has the site's name right at the bottom. Since the user only asked what site it’s from, I'll keep the answer short and direct: \"iq-checker.xyz.\" I could also mention that it's a Twitter/X IQ checker, but the focus is on the site name."
+            }
+          ],
+          "source_analysis_msg_id": "032fad62-8fe6-47d0-9035-71217cb9ba53"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "request_id": "96d3009599312a8c-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "d661d241-1a5b-45c5-af40-2b9ec9c66178",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "d661d241-1a5b-45c5-af40-2b9ec9c66178",
+      "children": [
+        "a7c0666e-2fe6-4065-8584-214b737ce8ce"
+      ]
+    },
+    "a7c0666e-2fe6-4065-8584-214b737ce8ce": {
+      "id": "a7c0666e-2fe6-4065-8584-214b737ce8ce",
+      "message": {
+        "id": "a7c0666e-2fe6-4065-8584-214b737ce8ce",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865712.882776,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for 6s"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 6,
+          "request_id": "96d3009599312a8c-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "0738a442-68bb-4f2f-b053-67d9c64333cf",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "0738a442-68bb-4f2f-b053-67d9c64333cf",
+      "children": [
+        "c5ab09f0-52ae-42d3-99b6-9093d86bfd79"
+      ]
+    },
+    "c5ab09f0-52ae-42d3-99b6-9093d86bfd79": {
+      "id": "c5ab09f0-52ae-42d3-99b6-9093d86bfd79",
+      "message": {
+        "id": "c5ab09f0-52ae-42d3-99b6-9093d86bfd79",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865703.730513,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "iq-checker.xyz"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96d3009599312a8c-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "a7c0666e-2fe6-4065-8584-214b737ce8ce",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "a7c0666e-2fe6-4065-8584-214b737ce8ce",
+      "children": [
+        "48944766-3396-4fed-9278-6228f70b494f"
+      ]
+    },
+    "48944766-3396-4fed-9278-6228f70b494f": {
+      "id": "48944766-3396-4fed-9278-6228f70b494f",
+      "message": {
+        "id": "48944766-3396-4fed-9278-6228f70b494f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865752.4991798,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "not valid i’d imagine"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96d301c9bac8f7a7-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c5ab09f0-52ae-42d3-99b6-9093d86bfd79",
+      "children": [
+        "a8bedfe8-bb12-4361-a43b-2a7ab420937e"
+      ]
+    },
+    "a8bedfe8-bb12-4361-a43b-2a7ab420937e": {
+      "id": "a8bedfe8-bb12-4361-a43b-2a7ab420937e",
+      "message": {
+        "id": "a8bedfe8-bb12-4361-a43b-2a7ab420937e",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865753.51367,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Advising on suspicious sites",
+              "content": "The user seems to think the site \"iq-checker.xyz\" is invalid. They might suspect it’s a scam or fake. I should respond clearly that it's likely a novelty or phishing site. I’ll suggest steps to verify: check the domain, WHOIS, scan for trackers, and avoid logging in with personal info or permissions. Keep it straightforward and actionable."
+            },
+            {
+              "summary": "Cautioning about invalid IQ site",
+              "content": "The site \"IQ checker for Twitter users\" sounds bogus. I’ll confirm to the user that it’s likely meaningless and doesn’t offer reliable psychometric data. The results may be fake based on handle or bio info. I'll provide key reasons it’s invalid and suggest credible testing alternatives, like ICAR or WAIS-IV."
+            },
+            {
+              "summary": "Clarifying the fake IQ test",
+              "content": "You're right, it's a gimmick. There's no valid way to determine IQ from a Twitter handle or tweets. Real IQ tests need structured questions and controlled conditions. This site probably gives random or pseudo-random scores based on factors like follower count or time of day. Watch out for OAuth token fishing."
+            },
+            {
+              "summary": "Addressing the \"IQ test\" claim",
+              "content": "The \"Top 16%\" label is tied to a 115 score, which is 1 SD above the mean, correlating with the typical \"nerd\" stereotype. Be cautious: this could be an ad farm or phishing scam. Revoke any OAuth permissions. For legitimate cognitive tests, try ICAR-16 or Raven’s Matrices. Stay safe!"
+            }
+          ],
+          "source_analysis_msg_id": "1003f106-fb11-4b06-94c4-bbcd0e67b490"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "request_id": "96d301c9bac8f7a7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "48944766-3396-4fed-9278-6228f70b494f",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "48944766-3396-4fed-9278-6228f70b494f",
+      "children": [
+        "9f33bae3-c69b-427f-87a1-a0bc48565d82"
+      ]
+    },
+    "9f33bae3-c69b-427f-87a1-a0bc48565d82": {
+      "id": "9f33bae3-c69b-427f-87a1-a0bc48565d82",
+      "message": {
+        "id": "9f33bae3-c69b-427f-87a1-a0bc48565d82",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865770.860939,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for 17s"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 17,
+          "request_id": "96d301c9bac8f7a7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "a8bedfe8-bb12-4361-a43b-2a7ab420937e",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a8bedfe8-bb12-4361-a43b-2a7ab420937e",
+      "children": [
+        "9d3d9102-40dd-46c5-afb0-a138aadcd56c"
+      ]
+    },
+    "9d3d9102-40dd-46c5-afb0-a138aadcd56c": {
+      "id": "9d3d9102-40dd-46c5-afb0-a138aadcd56c",
+      "message": {
+        "id": "9d3d9102-40dd-46c5-afb0-a138aadcd56c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754865752.961363,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yeah—screenshot’s from **iq-checker.xyz**, and you’re right: it’s junk.\n\nWhy it’s not valid:\n- You can’t derive IQ from a handle or public tweets. Real IQ tests need itemized questions, reliability stats, and norming—not a username.\n- No methodology, no norm sample, just a stock bell curve and a percentile label (“Top 16%” ≈ IQ 115). It’s pure novelty/engagement bait.\n- Risk: these sites often ask for X (Twitter) OAuth to farm data. Don’t grant access; if you did, revoke in X → Settings → Security & account access → Apps & sessions.\n\nIf you want a legit measure:\n- Proctored: WAIS or Stanford–Binet.\n- Decent free-ish proxies: ICAR (16–60 item) or Raven-style matrices (still not a clinical IQ, but at least psychometric).\n\nWant me to find a safe online ICAR/Raven you can try?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "request_id": "96d301c9bac8f7a7-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5-thinking",
+          "default_model_slug": "gpt-5-thinking",
+          "parent_id": "9f33bae3-c69b-427f-87a1-a0bc48565d82",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "9f33bae3-c69b-427f-87a1-a0bc48565d82",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "9d3d9102-40dd-46c5-afb0-a138aadcd56c",
+  "plugin_ids": null,
+  "conversation_id": "68992022-8cbc-8331-b36d-07537f534d92",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://www.openai.com",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://github.com/huggingface/transformers"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5-thinking",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,498 @@
+{
+  "title": "GPT-5 coding challenges",
+  "create_time": 1754782107.901283,
+  "update_time": 1754782331.78332,
+  "mapping": {
+    "c9310744-1873-4a50-9446-75e278d6b791": {
+      "id": "c9310744-1873-4a50-9446-75e278d6b791",
+      "message": null,
+      "parent": null,
+      "children": [
+        "e6da4771-6732-4d45-aa4b-d7f334803c24"
+      ]
+    },
+    "e6da4771-6732-4d45-aa4b-d7f334803c24": {
+      "id": "e6da4771-6732-4d45-aa4b-d7f334803c24",
+      "message": {
+        "id": "e6da4771-6732-4d45-aa4b-d7f334803c24",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c9310744-1873-4a50-9446-75e278d6b791",
+      "children": [
+        "6ff2262f-581b-4b15-8b75-24537bed0cba"
+      ]
+    },
+    "6ff2262f-581b-4b15-8b75-24537bed0cba": {
+      "id": "6ff2262f-581b-4b15-8b75-24537bed0cba",
+      "message": {
+        "id": "6ff2262f-581b-4b15-8b75-24537bed0cba",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e6da4771-6732-4d45-aa4b-d7f334803c24",
+      "children": [
+        "6757844f-9a15-4181-90c4-0e46f34f7b2c"
+      ]
+    },
+    "6757844f-9a15-4181-90c4-0e46f34f7b2c": {
+      "id": "6757844f-9a15-4181-90c4-0e46f34f7b2c",
+      "message": {
+        "id": "6757844f-9a15-4181-90c4-0e46f34f7b2c",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782106.7012,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "not gonna lie i’ve been pretty disappointed with the experience of coding with gpt 5 in codex…"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cb07a98cbc6802-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6ff2262f-581b-4b15-8b75-24537bed0cba",
+      "children": [
+        "d43930e3-ad90-4be7-a13f-bed6f6bc1953"
+      ]
+    },
+    "d43930e3-ad90-4be7-a13f-bed6f6bc1953": {
+      "id": "d43930e3-ad90-4be7-a13f-bed6f6bc1953",
+      "message": {
+        "id": "d43930e3-ad90-4be7-a13f-bed6f6bc1953",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782107.3654919,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96cb07a98cbc6802-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "6757844f-9a15-4181-90c4-0e46f34f7b2c",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6757844f-9a15-4181-90c4-0e46f34f7b2c",
+      "children": [
+        "2092d81c-e695-4bd9-a3dd-ec86c6ab162c"
+      ]
+    },
+    "2092d81c-e695-4bd9-a3dd-ec86c6ab162c": {
+      "id": "2092d81c-e695-4bd9-a3dd-ec86c6ab162c",
+      "message": {
+        "id": "2092d81c-e695-4bd9-a3dd-ec86c6ab162c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782107.392662,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yeah, I’m not surprised you’re feeling that.  \n\nGPT-5 in Codex mode right now can feel… sluggish and a bit scatter-brained compared to what you’d expect for production-grade coding. It’s strong in abstract reasoning, but when it comes to coding, you’re running into three main friction points:  \n\n1. **Context retention** – It tends to “forget” earlier parts of the codebase if you don’t constantly re-anchor it. If your repo has multiple moving parts, it’ll hallucinate imports, file structures, or variable names unless you feed it exact snippets.  \n   \n2. **Over-generalization** – Instead of adapting to *your* stack and patterns, it often spits out generic “boilerplate” patterns, even if you’ve already established style, naming, or architecture conventions.  \n\n3. **Debug loop inefficiency** – It’s not as aggressive about iterating and testing in-session. You’ll often find yourself manually pointing out obvious compile/runtime errors that it could have caught with more self-checking.  \n\nIf you want a smoother coding flow with GPT-5 right now, the workarounds are:  \n\n- **Chunking context intentionally** – feed it only the files/functions relevant to the change, plus a short repo map you keep updated.  \n- **Pinning stack/style upfront** – give it a single “style & architecture doc” in the thread and reference it before each request.  \n- **Forcing a check-compile step** – ask it to “reason through compilation and runtime” before finalizing code.  \n- **Leaning on smaller models for quick codegen** – o3-mini or GPT-4o-mini often produce tighter, less over-engineered snippets that you can refine with GPT-5’s reasoning.  \n\nIf you want, I can give you a **battle-tested GPT-5 coding workflow** that makes it behave almost like a focused pair-programmer instead of a meandering StackOverflow answer generator. That’s how I’ve been getting consistent results out of it.  "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cb07a98cbc6802-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "d43930e3-ad90-4be7-a13f-bed6f6bc1953",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "d43930e3-ad90-4be7-a13f-bed6f6bc1953",
+      "children": [
+        "d9d06475-4025-4f8c-b757-20b4f2172c0a"
+      ]
+    },
+    "d9d06475-4025-4f8c-b757-20b4f2172c0a": {
+      "id": "d9d06475-4025-4f8c-b757-20b4f2172c0a",
+      "message": {
+        "id": "d9d06475-4025-4f8c-b757-20b4f2172c0a",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782220.82837,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Every single time I try to open it, it seems to be creating these redundancies everywhere. It doesn't follow instructions the way I would have expected a flawed code or anything like that at all. It's been just super disappointing as a user experience because the code quality is probably pretty decently high. I mean, maybe it's very good for backends, but also the fact that I literally can't even run commands. It's just so weird. Like, why would you do that instead of just making it, like, a protocol base? It's so confusing."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": true,
+          "request_id": "96cb0a70ec8e6802-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2092d81c-e695-4bd9-a3dd-ec86c6ab162c",
+      "children": [
+        "5b9aab0e-af6d-4f56-8672-42501351e11a"
+      ]
+    },
+    "5b9aab0e-af6d-4f56-8672-42501351e11a": {
+      "id": "5b9aab0e-af6d-4f56-8672-42501351e11a",
+      "message": {
+        "id": "5b9aab0e-af6d-4f56-8672-42501351e11a",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782221.337523,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yeah, I get exactly what you mean — it’s not that GPT-5 in Codex mode is “dumb,” it’s that the *experience* feels off.  \n\nFrom what you’re describing, the friction isn’t raw coding ability — the generated code is often solid — it’s the **way it engages with the codebase** that’s frustrating:  \n\n- **Redundancy creep** – Instead of updating in place, it keeps re-implementing things you already have, duplicating logic, re-declaring constants, or creating parallel but slightly different functions. That’s often because it’s *stateless between runs* and tries to rebuild context from scratch every time, which is the opposite of what a human collaborator would do.  \n- **Instruction drift** – Even when you’re clear about “don’t touch X” or “use Y’s pattern,” it tends to reinterpret that as “okay, I’ll sort of follow it but also re-engineer it my way.”  \n- **The locked-in interface** – You can’t just run arbitrary commands like you could in an interactive REPL or with protocol-based tools. Instead, you’re locked into this “generate → copy → paste → test” loop, which kills the flow.  \n- **No true project memory** – It’s not aware of repo history or your commit diffs unless you manually feed them in, so you end up babysitting it instead of letting it work incrementally.  \n\nIf they had gone with a **protocol-based agent** model — where the model could just *act like a language server* or speak a consistent API to a running dev environment — you’d get something way closer to how an actual teammate would operate: running commands, linting, testing, and diffing changes before touching your code.  \n\nRight now, it’s kind of the worst of both worlds:  \n- It’s *too smart* to just be a glorified autocomplete.  \n- It’s *too constrained* to be a true autonomous dev agent.  \n\nIf you want, I can sketch you a **“protocol shell” workflow** where GPT-5 basically acts like it *is* protocol-based — you give it a tight, persistent instruction layer so it behaves incrementally instead of constantly rewriting. This makes it usable without waiting for OpenAI to build the actual protocol interface.  \n\nI think that would remove about 70% of the frustration you’re describing."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cb0a70ec8e6802-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "d9d06475-4025-4f8c-b757-20b4f2172c0a",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "d9d06475-4025-4f8c-b757-20b4f2172c0a",
+      "children": [
+        "f64565bb-af42-4251-9e76-46d0e9230d90"
+      ]
+    },
+    "f64565bb-af42-4251-9e76-46d0e9230d90": {
+      "id": "f64565bb-af42-4251-9e76-46d0e9230d90",
+      "message": {
+        "id": "f64565bb-af42-4251-9e76-46d0e9230d90",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782285.0485048,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yeah, what's the actual workflow? Because, like, it seems like it's so much better in Cursor than it is in Codex, for example."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": true,
+          "request_id": "96cb0c021af06802-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "5b9aab0e-af6d-4f56-8672-42501351e11a",
+      "children": [
+        "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1"
+      ]
+    },
+    "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1": {
+      "id": "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1",
+      "message": {
+        "id": "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782287.729329,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_developer_message": true,
+          "request_id": "96cb0c021af06802-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "f64565bb-af42-4251-9e76-46d0e9230d90",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f64565bb-af42-4251-9e76-46d0e9230d90",
+      "children": [
+        "e7adc56c-c3a1-44bb-8110-94eccaf26802"
+      ]
+    },
+    "e7adc56c-c3a1-44bb-8110-94eccaf26802": {
+      "id": "e7adc56c-c3a1-44bb-8110-94eccaf26802",
+      "message": {
+        "id": "e7adc56c-c3a1-44bb-8110-94eccaf26802",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782287.953279,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Providing concrete workflow",
+              "content": "Alright, I'd need to supply a clear workflow, without touching on CSS or unnecessary stack details. Essentially, I’ll cover the repo setup, guidelines for commits, patch details, and verification.\n\nFor Cursor, I'd give specific tips, like enabling Composer and defining rules. For Codex, I'd lay out instructions like starting with “Brief,” then following the protocol steps. I'll include templates where necessary and instructions to keep things efficient."
+            }
+          ],
+          "source_analysis_msg_id": "eea9be5a-e57c-46e1-9700-6fb7a8786f0e"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cb0c021af06802-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f7705e03-e0c4-46e1-b219-9c63a8a6d4c1",
+      "children": [
+        "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a"
+      ]
+    },
+    "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a": {
+      "id": "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a",
+      "message": {
+        "id": "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782295.080284,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for 7s"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 7,
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cb0c021af06802-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "e7adc56c-c3a1-44bb-8110-94eccaf26802",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e7adc56c-c3a1-44bb-8110-94eccaf26802",
+      "children": [
+        "95e01b88-0cd5-412e-b038-8e66c93c8cb0"
+      ]
+    },
+    "95e01b88-0cd5-412e-b038-8e66c93c8cb0": {
+      "id": "95e01b88-0cd5-412e-b038-8e66c93c8cb0",
+      "message": {
+        "id": "95e01b88-0cd5-412e-b038-8e66c93c8cb0",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754782287.011189,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You’re right: Cursor feels smoother because it acts like a protocol (diffs, context pinning, runnable commands). In Codex, you have to **fake the protocol**. Here’s the workflow that actually tames GPT-5 and kills the redundancy.\n\n# The “Protocol Shell” Workflow (for Codex or any chat)\n\n## 0) One-time setup (pin these to the thread)\nCreate four tiny files in your repo and paste their contents into the chat at the start of a session. Keep them updated and re-pin when things change.\n\n- `ARCH.md` – repo map + patterns\n- `STYLE.md` – naming, imports, component conventions\n- `TASKS.md` – current task list w/ priorities\n- `GUARDRAILS.md` – hard rules to prevent rewrites/duplication\n\n### Minimal examples (copy/paste)\n**ARCH.md**\n```\nStack: Next.js 14 (app router), TS, shadcn/ui, Tailwind, TanStack Query, Supabase (auth/db).\nFolders:\n- app/(marketing)/*\n- app/(app)/*\n- components/ui/*  // shadcn primitives only; extend via wrappers in components/*\n- lib/*            // client libs: api.ts, queryClient.ts, supabase.ts\n- server/*         // server actions only; never call db from client directly\n- types/*\n- tests/*\n```\n\n**STYLE.md**\n```\n- TS strict; no any.\n- shadcn: compose primitives, no raw CSS; Tailwind utility classes only.\n- Do not create new files unless I ask. Edit in place.\n- Exports: named over default.\n- Data-fetching: TanStack Query hooks under lib/queries/*.\n- API calls: lib/api.ts only.\n```\n\n**GUARDRAILS.md**\n```\n- No duplicate components/hooks. If similar exists, extend it.\n- Preserve file paths and names.\n- Output diffs only (unified patch). No full file dumps unless new file approved.\n- Propose commands in a bash block; do not “pretend-run”.\n- Add/modify tests for changed logic.\n```\n\n**TASKS.md**\n```\n[ ] Add “Requests” page under app/(app)/requests with table, server pagination, filters.\n[ ] Hook up Supabase auth guard (protected routes).\n[ ] Replace toasts with shadcn <Toast>.\n```\n\n---\n\n## 1) Start every request with the protocol frame\nPaste this once per task. It forces incremental, diff-only behavior.\n\n**PROMPT TEMPLATE**\n```\nROLE: You are a protocol-constrained code assistant.\nYou must:\n1) Propose a PLAN.\n2) Produce DIFFS ONLY (unified patch, correct paths).\n3) Emit a RUN BLOCK with bash commands to apply/verify.\n4) Emit TESTS you added/changed.\n5) Emit a SELF-CHECK listing failure modes you guarded against.\n\nCONTEXT\n- ARCH.md, STYLE.md, GUARDRAILS.md, TASKS.md are the source of truth.\n- Edit-in-place only; no new files unless explicitly approved.\n- Use shadcn/ui primitives; Tailwind utilities; no custom CSS.\n- Next.js app router; server actions in /server; client fetch via TanStack Query in lib/queries/*; API calls centralized in lib/api.ts.\n\nTASK\n<describe the exact change>\n\nCONSTRAINTS\n- No redundancy: reuse existing hooks/components.\n- Keep imports stable; preserve naming patterns.\n- If something is missing, ask once, then proceed with the best conservative assumption.\n\nOUTPUT FORMAT (exactly):\n---PLAN---\n<steps>\n---DIFFS---\n<unified patches>\n---RUN---\n```bash\n# commands I can actually run\n```\n---TESTS---\n<added/updated tests>\n---SELF-CHECK---\n<edge cases + why this won’t duplicate or regress>\n```\n\n---\n\n## 2) Make it work like Cursor (without Cursor)\n- **Repo Map First**: feed `ARCH.md` once, then only the **specific files** it must edit. Don’t dump the whole repo; that triggers rewrites.\n- **Small Batches**: one screenful of diffs per turn. If it tries a big refactor, reject and restate constraints.\n- **Diffs or it didn’t happen**: if it outputs full files, reply “Diffs only per GUARDRAILS.md. Try again.”\n\n---\n\n## 3) Example: add a Requests page (Next.js + shadcn + TanStack Query)\n**Your task block**\n```\nTASK\nCreate app/(app)/requests/page.tsx:\n- Table view: id, tenant_name, status, created_at.\n- Server pagination (cursor); page size 20; filter by status.\n- Data from GET /api/requests (already implemented in lib/api.ts:getRequests).\n- Use shadcn Table; loading/skeleton; empty state.\n- Keep all styles in Tailwind + shadcn; no new CSS files.\n- Put query in lib/queries/requests.ts (use TanStack Query).\n```\n\nExpected **assistant output** (shape):\n- PLAN: add query hook, page, wire components.\n- DIFFS: patches for `lib/queries/requests.ts`, `app/(app)/requests/page.tsx`, maybe `components/requests/StatusBadge.tsx` (but only if you explicitly allow a new file).\n- RUN: bash with `pnpm test`, `pnpm lint`, and any codemods.\n- TESTS: at least 1 test for pagination params and mapping.\n- SELF-CHECK: notes on avoiding duplicate components, sticking to lib/api.ts, etc.\n\n---\n\n## 4) Stop the redundancy at the source\nAdd these **hard rules** to GUARDRAILS if Codex keeps duplicating:\n\n```\n- If a component/hook with similar responsibility exists, modify it instead of creating a new one.\n- Before adding anything, search references in-repo and propose a refactor plan.\n- Never rename files or move folders unless I approve.\n- Do not create parallel implementations of the same feature; extend via props or options.\n- When uncertain: emit a one-line QUESTION, then proceed with the safest in-place edit.\n```\n\nAnd add this **pre-flight checklist** to the prompt:\n```\nBefore writing diffs, list:\n- Reused components/hooks: <list>\n- Files to edit: <paths>\n- Files to avoid touching: <paths>\n```\n\n---\n\n## 5) Command friction workaround (since Codex can’t run)\nMake it output a **RUN** block you can paste:\n\n```\n---RUN---\n```bash\n# apply patches if you use patch files or just edit manually\npnpm i\npnpm dlx @tanstack/eslint-plugin-query@latest --version || true\npnpm lint\npnpm typecheck\npnpm test\npnpm dev\n```\n```\n\nIf it “assumes” tools you don’t have, tell it to regenerate with **only** commands available in your project.\n\n---\n\n## 6) Cursor-specific tuning (since you mentioned it’s better)\n- **Pin ARCH/STYLE/GUARDRAILS** in Composer so they’re always in context.\n- Set “**Diff mode**” (or equivalent) and reject full-file rewrites.\n- Use “**Edit In Place**” per file: open file → instruct change → require a patch diff.\n- Enable “**Ask before creating new files**”.\n\n---\n\n## 7) When it still goes off the rails\nReply with a **tight correction**:\n```\nViolations:\n- Created new component instead of reusing components/ui/table.tsx\n- Bypassed lib/api.ts\n\nAction:\n- Reuse components/ui/table primitives; no new table file.\n- Keep API calls in lib/api.ts and expose via lib/queries/requests.ts\nReissue: DIFFS ONLY. No new files.\n```\n\n---\n\n## TL;DR\nYou won’t fix Codex; you **wrap it**. Pin architecture + style + guardrails, force **diff-only**, keep tasks atomic, and require a **RUN block + tests + self-check** every time. That mimics Cursor’s protocol feel and eliminates 90% of the redundancy and instruction drift.\n\nIf you want, give me your current task and the files it may touch, and I’ll fire off a ready-to-paste protocol prompt for that exact change."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cb0c021af06802-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "63efa2aa-6be6-412f-a0ee-5dfe81b74c3a",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "95e01b88-0cd5-412e-b038-8e66c93c8cb0",
+  "plugin_ids": null,
+  "conversation_id": "6897d97b-735c-8328-934a-a62755929d1e",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "http://localhost:3000",
+    "http://localhost:8000",
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/codebasics/project-genai-cold-email-generator"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

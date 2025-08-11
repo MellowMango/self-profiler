@@ -1,0 +1,3208 @@
+{
+  "title": "Lovable.dev platform overview",
+  "create_time": 1754780758.402008,
+  "update_time": 1754780779.926806,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "1640f3e2-4ff7-4ed7-84bd-c9385ea3affd"
+      ]
+    },
+    "1640f3e2-4ff7-4ed7-84bd-c9385ea3affd": {
+      "id": "1640f3e2-4ff7-4ed7-84bd-c9385ea3affd",
+      "message": {
+        "id": "1640f3e2-4ff7-4ed7-84bd-c9385ea3affd",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "86411256-26e6-4cb4-9695-dba43cc59345"
+      ]
+    },
+    "86411256-26e6-4cb4-9695-dba43cc59345": {
+      "id": "86411256-26e6-4cb4-9695-dba43cc59345",
+      "message": {
+        "id": "86411256-26e6-4cb4-9695-dba43cc59345",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "1640f3e2-4ff7-4ed7-84bd-c9385ea3affd",
+      "children": [
+        "c719165c-edd2-4a3c-a1ff-32693584b84f"
+      ]
+    },
+    "c719165c-edd2-4a3c-a1ff-32693584b84f": {
+      "id": "c719165c-edd2-4a3c-a1ff-32693584b84f",
+      "message": {
+        "id": "c719165c-edd2-4a3c-a1ff-32693584b84f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780757.097,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "open lovable"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96cae6b55c18f95f-SJC",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "86411256-26e6-4cb4-9695-dba43cc59345",
+      "children": [
+        "177138b6-9f31-4c5a-b83d-f41d0c2766cb"
+      ]
+    },
+    "177138b6-9f31-4c5a-b83d-f41d0c2766cb": {
+      "id": "177138b6-9f31-4c5a-b83d-f41d0c2766cb",
+      "message": {
+        "id": "177138b6-9f31-4c5a-b83d-f41d0c2766cb",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780757.999488,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"open lovable\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cae6b55c18f95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "c719165c-edd2-4a3c-a1ff-32693584b84f",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "c719165c-edd2-4a3c-a1ff-32693584b84f",
+      "children": [
+        "f089bfef-beb4-4d1c-acab-593e123e4cf9"
+      ]
+    },
+    "f089bfef-beb4-4d1c-acab-593e123e4cf9": {
+      "id": "f089bfef-beb4-4d1c-acab-593e123e4cf9",
+      "message": {
+        "id": "f089bfef-beb4-4d1c-acab-593e123e4cf9",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754780758.1268797,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96cae6b55c18f95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "177138b6-9f31-4c5a-b83d-f41d0c2766cb",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "177138b6-9f31-4c5a-b83d-f41d0c2766cb",
+      "children": [
+        "21134338-3386-4299-9b81-17ea59f0e86a"
+      ]
+    },
+    "21134338-3386-4299-9b81-17ea59f0e86a": {
+      "id": "21134338-3386-4299-9b81-17ea59f0e86a",
+      "message": {
+        "id": "21134338-3386-4299-9b81-17ea59f0e86a",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754780758.1280773,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​Lovable.dev is an AI-powered platform designed to help users create full-stack web applications and websites through natural language prompts. It caters to both technical and non-technical users, enabling them to build functional MVPs without writing code.\n\n**Key Features:**\n\n- **Natural Language Development:** Users can describe their desired application or website in plain English, and Lovable generates the corresponding code. citeturn0search1\n\n- **Full-Stack Generation:** Lovable supports the creation of both frontend and backend components, utilizing technologies like React, TypeScript, and Supabase. citeturn0search10\n\n- **GitHub Integration:** Projects can be exported to GitHub, allowing users to own and control their codebase. citeturn0search8\n\n- **Use Case Templates:** The platform offers a variety of templates for different applications, including SaaS landing pages, personal blogs, and event pages. citeturn0search3\n\n**User Experience:**\n\nWhile Lovable.dev has been praised for its user-friendly interface and rapid prototyping capabilities, some users have reported challenges with prompt sensitivity and design customization. Effective prompting is essential to achieve the desired outcomes. citeturn0search2\n\n**Getting Started:**\n\nTo explore Lovable.dev, visit their official website: linkturn0search0. The platform offers a free plan with limited daily credits, allowing users to test its capabilities before committing to a paid subscription.\n\nIf you have specific questions about using Lovable.dev or need guidance on building a particular application, feel free to ask! "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6897d455022c8004b2e1336e6f95f05d",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "lovable.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                  "title": "Lovable.dev",
+                  "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "title": "Lovable Documentation: Welcome",
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Lovable Documentation"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/solutions?utm_source=chatgpt.com",
+                  "title": "Solutions for Every Use Case",
+                  "snippet": "Let AI help you build your next big idea. Lovable lets you turn your idea into a real, working app or website without writing code.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com",
+                  "title": "Why Non-Tech Founders No Longer Need a Developer to ...",
+                  "snippet": "Jan 30, 2025 — “Lovable serves as a non-technical founder's AI-powered technical co-pilot—validating ideas, building functional MVPs, and allowing rapid ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                  "title": "Loveable.dev review.. : r/nocode",
+                  "snippet": "Yeah, I've been there. Lovable is great for quick prototypes, but once stuff breaks or you need backend logic, it gets frustrating fast.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1k899qy/tried_lovabledev_to_build_an_app_heres_the_good/?utm_source=chatgpt.com",
+                  "title": "Tried Lovable.dev to Build an App – Here's the Good ...",
+                  "snippet": "I recently gave Lovable.dev a try — it's this AI platform that promises to help you build a working app just by describing it in normal human ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "shepbryan.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.shepbryan.com/blog/lovable-ai-engineer?utm_source=chatgpt.com",
+                  "title": "What 200+ Hours of AI Development Taught Me About ...",
+                  "snippet": "Feb 5, 2025 — If you're unfamiliar with this tool, Lovable is an AI software engineer that codes full stack apps for you when you chat with it. Starting ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Shep Bryan"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "x.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://x.com/lovable_dev?lang=en&utm_source=chatgpt.com",
+                  "title": "Lovable (@lovable_dev) / X",
+                  "snippet": "Build apps and websites by chatting with AI.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "X (formerly Twitter)"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "trustpilot.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.trustpilot.com/review/lovable.dev?utm_source=chatgpt.com",
+                  "title": "Read Customer Service Reviews of lovable.dev",
+                  "snippet": "Reviewers had a great experience with this company. Customers appreciate the platform's ability to transform ideas into functional websites and applications ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Trustpilot"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "uibakery.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                  "title": "What is Lovable AI? A Deep Dive into the Builder",
+                  "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "UI Bakery"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "refine.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+                  "title": "Lovable.dev - AI Web App Builder",
+                  "snippet": "Feb 12, 2025 — It's an AI-powered system that promises to remove the pain of app creation by generating the skeleton of your project with some basic instructions.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Refine"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://www.shepbryan.com/blog/lovable-ai-engineer?utm_source=chatgpt.com",
+            "https://lovable.dev/?utm_source=chatgpt.com",
+            "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+            "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1k899qy/tried_lovabledev_to_build_an_app_heres_the_good/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+            "https://docs.lovable.dev/?utm_source=chatgpt.com",
+            "https://lovable.dev/solutions?utm_source=chatgpt.com",
+            "https://www.trustpilot.com/review/lovable.dev?utm_source=chatgpt.com",
+            "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://lovable.dev?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "Lovable.dev",
+                  "subtitle": "lovable.dev",
+                  "domain": "lovable.dev",
+                  "url": "https://lovable.dev?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "Lovable"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Lovable.dev is an AI-powered platform designed to help users create full-stack web applications and websites through natural language prompts.",
+              "start_idx": 2,
+              "end_idx": 144,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Lovable.dev is an AI-powered platform designed to help users create full-stack web applications and websites through natural language prompts.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 144,
+              "end_idx": 145,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 146,
+              "end_idx": 147,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It caters to both technical and non-technical users, enabling them to build functional MVPs without writing code.",
+              "start_idx": 147,
+              "end_idx": 260,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It caters to both technical and non-technical users, enabling them to build functional MVPs without writing code.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 260,
+              "end_idx": 261,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 261,
+              "end_idx": 262,
+              "refs": [],
+              "alt": "([Lovable Documentation](https://docs.lovable.dev/?utm_source=chatgpt.com), [Lovable](https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Lovable Documentation: Welcome",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "What is Lovable AI? A Deep Dive into the Builder",
+                      "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                      "attribution": "UI Bakery"
+                    },
+                    {
+                      "title": "Solutions for Every Use Case",
+                      "url": "https://lovable.dev/solutions?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Let AI help you build your next big idea. Lovable lets you turn your idea into a real, working app or website without writing code.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Lovable.dev - AI Web App Builder",
+                      "url": "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+                      "pub_date": 1739318400.0,
+                      "snippet": "Feb 12, 2025 — It's an AI-powered system that promises to remove the pain of app creation by generating the skeleton of your project with some basic instructions.",
+                      "attribution": "Refine"
+                    },
+                    {
+                      "title": "Loveable.dev review.. : r/nocode",
+                      "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                      "pub_date": 1740032029.788,
+                      "snippet": "I've personally built a full-stack saas app using it and it's amazing. I realized you've to be good at prompt engineering plus you need to know what you're ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Read Customer Service Reviews of lovable.dev",
+                      "url": "https://www.trustpilot.com/review/lovable.dev?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Reviewers had a great experience with this company. Customers appreciate the platform's ability to transform ideas into functional websites and applications ...",
+                      "attribution": "Trustpilot"
+                    },
+                    {
+                      "title": "Lovable.dev",
+                      "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Tried Lovable.dev to Build an App – Here's the Good ...",
+                      "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1k899qy/tried_lovabledev_to_build_an_app_heres_the_good/?utm_source=chatgpt.com",
+                      "pub_date": 1745660729.824,
+                      "snippet": "I recently gave Lovable.dev a try — it's this AI platform that promises to help you build a working app just by describing it in normal human ...",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable Documentation"
+                },
+                {
+                  "title": "Why Non-Tech Founders No Longer Need a Developer to ...",
+                  "url": "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Jan 30, 2025 — “Lovable serves as a non-technical founder's AI-powered technical co-pilot—validating ideas, building functional MVPs, and allowing rapid ...",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 319,
+              "end_idx": 320,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Users can describe their desired application or website in plain English, and Lovable generates the corresponding code.",
+              "start_idx": 320,
+              "end_idx": 439,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Users can describe their desired application or website in plain English, and Lovable generates the corresponding code.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "262-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 439,
+              "end_idx": 440,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search1",
+              "start_idx": 441,
+              "end_idx": 460,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([docs.lovable.dev](https://docs.lovable.dev/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Lovable Documentation: Welcome",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 460,
+              "end_idx": 461,
+              "refs": [],
+              "alt": "([Lovable Documentation](https://docs.lovable.dev/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Lovable Documentation: Welcome",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "attribution_segments": [
+                    "262-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "What is Lovable AI? A Deep Dive into the Builder",
+                      "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                      "attribution": "UI Bakery"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable Documentation"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 492,
+              "end_idx": 493,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Lovable supports the creation of both frontend and backend components, utilizing technologies like React, TypeScript, and Supabase.",
+              "start_idx": 493,
+              "end_idx": 624,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Lovable supports the creation of both frontend and backend components, utilizing technologies like React, TypeScript, and Supabase.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "461-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 624,
+              "end_idx": 625,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search10",
+              "start_idx": 626,
+              "end_idx": 646,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([refine.dev](https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Lovable.dev - AI Web App Builder",
+                  "url": "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+                  "pub_date": 1739318400.0,
+                  "snippet": "Feb 12, 2025 — It's an AI-powered system that promises to remove the pain of app creation by generating the skeleton of your project with some basic instructions.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 646,
+              "end_idx": 647,
+              "refs": [],
+              "alt": "([Reddit](https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Loveable.dev review.. : r/nocode",
+                  "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                  "pub_date": 1740032029.788,
+                  "snippet": "I've personally built a full-stack saas app using it and it's amazing. I realized you've to be good at prompt engineering plus you need to know what you're ...",
+                  "attribution_segments": [
+                    "461-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "What 200+ Hours of AI Development Taught Me About ...",
+                      "url": "https://www.shepbryan.com/blog/lovable-ai-engineer?utm_source=chatgpt.com",
+                      "pub_date": 1738792049.0,
+                      "snippet": "Feb 5, 2025 — If you're unfamiliar with this tool, Lovable is an AI software engineer that codes full stack apps for you when you chat with it. Starting ...",
+                      "attribution": "Shep Bryan"
+                    },
+                    {
+                      "title": "Lovable.dev - AI Web App Builder",
+                      "url": "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+                      "pub_date": 1739318400.0,
+                      "snippet": "Feb 12, 2025 — It's an AI-powered system that promises to remove the pain of app creation by generating the skeleton of your project with some basic instructions.",
+                      "attribution": "Refine"
+                    },
+                    {
+                      "title": "Why Non-Tech Founders No Longer Need a Developer to ...",
+                      "url": "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jan 30, 2025 — “Lovable serves as a non-technical founder's AI-powered technical co-pilot—validating ideas, building functional MVPs, and allowing rapid ...",
+                      "attribution": "Lovable"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 675,
+              "end_idx": 676,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Projects can be exported to GitHub, allowing users to own and control their codebase.",
+              "start_idx": 676,
+              "end_idx": 761,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Projects can be exported to GitHub, allowing users to own and control their codebase.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "647-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 761,
+              "end_idx": 762,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search8",
+              "start_idx": 763,
+              "end_idx": 782,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([uibakery.io](https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "What is Lovable AI? A Deep Dive into the Builder",
+                  "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 782,
+              "end_idx": 783,
+              "refs": [],
+              "alt": "([UI Bakery](https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "What is Lovable AI? A Deep Dive into the Builder",
+                  "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                  "attribution_segments": [
+                    "647-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "UI Bakery"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 811,
+              "end_idx": 812,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "The platform offers a variety of templates for different applications, including SaaS landing pages, personal blogs, and event pages.",
+              "start_idx": 812,
+              "end_idx": 945,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "The platform offers a variety of templates for different applications, including SaaS landing pages, personal blogs, and event pages.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "783-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 945,
+              "end_idx": 946,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search3",
+              "start_idx": 947,
+              "end_idx": 966,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([lovable.dev](https://lovable.dev/solutions?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Solutions for Every Use Case",
+                  "url": "https://lovable.dev/solutions?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Let AI help you build your next big idea. Lovable lets you turn your idea into a real, working app or website without writing code.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 966,
+              "end_idx": 967,
+              "refs": [],
+              "alt": "([Lovable](https://lovable.dev/solutions?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Solutions for Every Use Case",
+                  "url": "https://lovable.dev/solutions?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Let AI help you build your next big idea. Lovable lets you turn your idea into a real, working app or website without writing code.",
+                  "attribution_segments": [
+                    "783-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 991,
+              "end_idx": 992,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "While Lovable.dev has been praised for its user-friendly interface and rapid prototyping capabilities, some users have reported challenges with prompt sensitivity and design customization.",
+              "start_idx": 992,
+              "end_idx": 1180,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "While Lovable.dev has been praised for its user-friendly interface and rapid prototyping capabilities, some users have reported challenges with prompt sensitivity and design customization.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "967-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1180,
+              "end_idx": 1181,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1182,
+              "end_idx": 1183,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Effective prompting is essential to achieve the desired outcomes.",
+              "start_idx": 1183,
+              "end_idx": 1248,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Effective prompting is essential to achieve the desired outcomes.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "967-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1248,
+              "end_idx": 1249,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 1250,
+              "end_idx": 1269,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([reddit.com](https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Loveable.dev review.. : r/nocode",
+                  "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                  "pub_date": 1740032029.788,
+                  "snippet": "I've personally built a full-stack saas app using it and it's amazing. I realized you've to be good at prompt engineering plus you need to know what you're ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1269,
+              "end_idx": 1270,
+              "refs": [],
+              "alt": "([UI Bakery](https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com), [Lovable Documentation](https://docs.lovable.dev/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "What is Lovable AI? A Deep Dive into the Builder",
+                  "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Apr 30, 2025 — Lovable AI is an AI-powered app development platform that allows users to build entire web applications using natural language prompts.",
+                  "attribution_segments": [
+                    "967-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Loveable.dev review.. : r/nocode",
+                      "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                      "pub_date": 1740032029.788,
+                      "snippet": "I've personally built a full-stack saas app using it and it's amazing. I realized you've to be good at prompt engineering plus you need to know what you're ...",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "UI Bakery"
+                },
+                {
+                  "title": "Lovable Documentation: Welcome",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "attribution_segments": [
+                    "967-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Why Non-Tech Founders No Longer Need a Developer to ...",
+                      "url": "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jan 30, 2025 — “Lovable serves as a non-technical founder's AI-powered technical co-pilot—validating ideas, building functional MVPs, and allowing rapid ...",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Loveable.dev review.. : r/nocode",
+                      "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                      "pub_date": 1740032029.788,
+                      "snippet": "I've personally built a full-stack saas app using it and it's amazing. I realized you've to be good at prompt engineering plus you need to know what you're ...",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable Documentation"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1294,
+              "end_idx": 1295,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "To explore Lovable.dev, visit their official website:",
+              "start_idx": 1295,
+              "end_idx": 1348,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "To explore Lovable.dev, visit their official website:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1270-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1348,
+              "end_idx": 1349,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "linkturn0search0",
+              "start_idx": 1350,
+              "end_idx": 1369,
+              "refs": [],
+              "alt": "([Lovable](https://lovable.dev/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Lovable.dev",
+                  "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Lovable"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2_link"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1371,
+              "end_idx": 1372,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "The platform offers a free plan with limited daily credits, allowing users to test its capabilities before committing to a paid subscription.",
+              "start_idx": 1372,
+              "end_idx": 1513,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "The platform offers a free plan with limited daily credits, allowing users to test its capabilities before committing to a paid subscription.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1270-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1513,
+              "end_idx": 1514,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1514,
+              "end_idx": 1515,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 1644,
+              "end_idx": 1644,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Lovable Documentation: Welcome",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "attribution": "Lovable Documentation"
+                },
+                {
+                  "title": "Why Non-Tech Founders No Longer Need a Developer to ...",
+                  "url": "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com",
+                  "attribution": "Lovable"
+                },
+                {
+                  "title": "Lovable.dev - AI Web App Builder",
+                  "url": "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+                  "attribution": "Refine"
+                },
+                {
+                  "title": "Loveable.dev review.. : r/nocode",
+                  "url": "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+                  "attribution": "Reddit"
+                },
+                {
+                  "title": "What is Lovable AI? A Deep Dive into the Builder",
+                  "url": "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+                  "attribution": "UI Bakery"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 144,
+              "end_ix": 145,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 146,
+              "end_ix": 147,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 260,
+              "end_ix": 261,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 261,
+              "end_ix": 262,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 319,
+              "end_ix": 320,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 439,
+              "end_ix": 440,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 441,
+              "end_ix": 460,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 460,
+              "end_ix": 461,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 492,
+              "end_ix": 493,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 624,
+              "end_ix": 625,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 626,
+              "end_ix": 646,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 646,
+              "end_ix": 647,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 675,
+              "end_ix": 676,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 761,
+              "end_ix": 762,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 763,
+              "end_ix": 782,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 782,
+              "end_ix": 783,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 811,
+              "end_ix": 812,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 945,
+              "end_ix": 946,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 947,
+              "end_ix": 966,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 966,
+              "end_ix": 967,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 991,
+              "end_ix": 992,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1180,
+              "end_ix": 1181,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1182,
+              "end_ix": 1183,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1248,
+              "end_ix": 1249,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1250,
+              "end_ix": 1269,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1269,
+              "end_ix": 1270,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1294,
+              "end_ix": 1295,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1348,
+              "end_ix": 1349,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1350,
+              "end_ix": 1369,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1371,
+              "end_ix": 1372,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1513,
+              "end_ix": 1514,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1514,
+              "end_ix": 1515,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1644,
+              "end_ix": 1644,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96cae6b55c18f95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "f089bfef-beb4-4d1c-acab-593e123e4cf9",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f089bfef-beb4-4d1c-acab-593e123e4cf9",
+      "children": [
+        "81a3bab1-642b-42cd-9639-b127a224a21d"
+      ]
+    },
+    "81a3bab1-642b-42cd-9639-b127a224a21d": {
+      "id": "81a3bab1-642b-42cd-9639-b127a224a21d",
+      "message": {
+        "id": "81a3bab1-642b-42cd-9639-b127a224a21d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780767.808,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "opensource lovable"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "selected_github_repos": [],
+          "system_hints": [
+            "search"
+          ],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "21134338-3386-4299-9b81-17ea59f0e86a",
+      "children": [
+        "24f68473-d4ee-4f58-be48-867ac8ca7cfa"
+      ]
+    },
+    "24f68473-d4ee-4f58-be48-867ac8ca7cfa": {
+      "id": "24f68473-d4ee-4f58-be48-867ac8ca7cfa",
+      "message": {
+        "id": "24f68473-d4ee-4f58-be48-867ac8ca7cfa",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780769.0112543,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_system_message": true,
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "81a3bab1-642b-42cd-9639-b127a224a21d",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "81a3bab1-642b-42cd-9639-b127a224a21d",
+      "children": [
+        "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0"
+      ]
+    },
+    "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0": {
+      "id": "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0",
+      "message": {
+        "id": "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780769.6106968,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "24f68473-d4ee-4f58-be48-867ac8ca7cfa",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "24f68473-d4ee-4f58-be48-867ac8ca7cfa",
+      "children": [
+        "2a04c727-14ca-44cc-9001-c9ffc1326ee8"
+      ]
+    },
+    "2a04c727-14ca-44cc-9001-c9ffc1326ee8": {
+      "id": "2a04c727-14ca-44cc-9001-c9ffc1326ee8",
+      "message": {
+        "id": "2a04c727-14ca-44cc-9001-c9ffc1326ee8",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754780768.9804916,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"opensource lovable\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "8595dcca-8dc3-4e67-9da0-1fe1d43d7fb0",
+      "children": [
+        "5b362b5d-df51-4f41-82d6-dd63ac23bf3e"
+      ]
+    },
+    "5b362b5d-df51-4f41-82d6-dd63ac23bf3e": {
+      "id": "5b362b5d-df51-4f41-82d6-dd63ac23bf3e",
+      "message": {
+        "id": "5b362b5d-df51-4f41-82d6-dd63ac23bf3e",
+        "author": {
+          "role": "tool",
+          "name": "web.run",
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754780770.3282418,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "pixeljets.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/",
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                  "ref_id": null,
+                  "pub_date": 1734728377.0,
+                  "attribution": "pixeljets.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "lovable.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/how-to/developer-tools/open-source-project-management",
+                  "title": "How to Build Open-source Project Management Projects",
+                  "snippet": "Learn how to create open-source project management applications using Lovable AI's no-code platform. Build professional solutions without coding.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/",
+                  "title": "Lovable.dev",
+                  "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/how-to/ai-and-machine-learning/ai-open-source-platform",
+                  "title": "How to Build AI Open Source Platform Projects",
+                  "snippet": "Learn how to create ai open source platform applications using Lovable AI's no-code platform. Build professional solutions without coding.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "github.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/freestyle-sh/Adorable",
+                  "title": "freestyle-sh/Adorable: Open Source Lovable",
+                  "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "github.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/dyad-sh/dyad",
+                  "title": "dyad-sh/dyad: Free, local, open-source AI app builder ✨ v0 ...",
+                  "snippet": "Dyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "github.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/",
+                  "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                  "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                  "ref_id": null,
+                  "pub_date": 1741107943.821,
+                  "attribution": "www.reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "docs.lovable.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://docs.lovable.dev/",
+                  "title": "Lovable Documentation: Welcome",
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "docs.lovable.dev"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "apidog.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/",
+                  "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                  "snippet": "This article dives deep into Lovable's free limits, explains how to maximize its free tier, and explores open-source alternatives for developers.",
+                  "ref_id": null,
+                  "pub_date": 1745544738.0,
+                  "attribution": "apidog.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "openalternative.co",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://openalternative.co/alternatives/lovable",
+                  "title": "4 Best Open Source Lovable Alternatives in 2025",
+                  "snippet": "A curated collection of the 4 best open source alternatives to Lovable. · Pythagora · Bolt.new · Reflex · Dropbase.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "openalternative.co"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.designmonks.co",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder",
+                  "title": "Lovable.dev's Rapid Success Story",
+                  "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.designmonks.co"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29",
+                  "title": "Löve (game framework)",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1754566606.0,
+                  "attribution": "en.wikipedia.org"
+                }
+              ]
+            }
+          ],
+          "debug_sonic_thread_id": "thread_6897d455022c8004b2e1336e6f95f05d",
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "2a04c727-14ca-44cc-9001-c9ffc1326ee8",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2a04c727-14ca-44cc-9001-c9ffc1326ee8",
+      "children": [
+        "805991dc-b5ce-4fe3-8334-6f53169ee040"
+      ]
+    },
+    "805991dc-b5ce-4fe3-8334-6f53169ee040": {
+      "id": "805991dc-b5ce-4fe3-8334-6f53169ee040",
+      "message": {
+        "id": "805991dc-b5ce-4fe3-8334-6f53169ee040",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754780771.552929,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You want the no-BS scoop on whether Lovable is open source and what alternatives give you that freedom? Buckle up—I'll hit you straight with facts.\n\n---\n\n###  Is Lovable Itself open source?\n\n**No.** Lovable.dev is a commercial SaaS platform. While its roots trace back to the open-source **GPT-Engineer** project (which inspired it) citeturn0search10turn0search7, the platform itself is proprietary and not available for public self-hosting.\n\n---\n\n###  Want Open-Source Lovable-Style Tools?\n\nYou're in luck. Here are the standout open-source alternatives worth exploring:\n\n- **Adorable**  \n  - A community-built, open-source version of “Lovable” with chat-based AI code generation for websites/apps.  \n  - Features include patch-based code editing, Git integration, and live previews.  \n  - Licensed under MIT. citeturn0search3\n\n- **Dyad**  \n  - A fast, private, self-hosted AI app builder you can run locally.  \n  - Supports your own API keys—no vendor lock-in.  \n  - Cross-platform and Apache-2.0 licensed (very actively maintained; latest release was August 2025). citeturn0search9\n\n- **GPT Engineer**  \n  - The open-source foundation that Lovable.dev was built on.  \n  - Requires local setup, no slick UI—but you get full control and zero message limits. citeturn0search7turn0search8\n\n- **Other noteworthy alternatives** (with varying features):\n  - **Pythagora** – VS Code extension for AI-assisted full-stack development.\n  - **Bolt.new** – Not fully open source, but worth a look for its UI and sandbox features.\n  - **Reflex** – Python-centric full-stack app generation (Apache 2.0).\n  - **Dropbase** – AI-driven drag-and-drop web app builder.  \n    citeturn0search6\n\n---\n\n###  Your Go-To Depending on Goals\n\n| Use Case                                   | Best Tool            | Why |\n|--------------------------------------------|----------------------|-----|\n| Chat-based AI app building (open source)   | **Adorable**         | MIT-licensed, chat interface, live previews |\n| Private, local, full control (no lock-in)  | **Dyad**             | Self-hosted, use your own keys, actively maintained |\n| Base engine + custom UX                    | **GPT Engineer**     | Full-code access, completely free to run locally |\n| Seamless environment inside VS Code        | **Pythagora**        | Integrated into developer workflow |\n| Python-driven full-stack apps              | **Reflex**           | Pure Python with automatic deployment |\n| Visual drag-and-drop workflow              | **Dropbase**         | Great for non-technical UI workflows |\n\n---\n\n### TL;DR: What to Use Now\n\n- Build quickly with AI and don’t care about being open source? Stick with **Lovable.dev**.\n- Want to self-host, customize, or avoid vendor control? Jump into **Dyad** or **Adorable**.\n- Want the cleanest foundation for DIY? Clone **GPT Enginee r**, run it your way.\n\nNo fluff—just the info you need to decide. Let me know if you want help installing any of these or comparing them more deeply."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "content_references": [
+            {
+              "matched_text": "You want the no‑BS scoop on whether Lovable is open source and what alternatives give you that freedom? Buckle up—I'll hit you straight with facts.",
+              "start_idx": 0,
+              "end_idx": 147,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "You want the no‑BS scoop on whether Lovable is open source and what alternatives give you that freedom? Buckle up—I'll hit you straight with facts.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search10turn0search7",
+              "start_idx": 333,
+              "end_idx": 366,
+              "safe_urls": [
+                "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                "https://lovable.dev/?utm_source=chatgpt.com",
+                "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Pixeljets](https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                  "pub_date": 1734728377.0,
+                  "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                      "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                      "pub_date": 1745544738.0,
+                      "snippet": "This article dives deep into Lovable's free limits, explains how to maximize its free tier, and explores open-source alternatives for developers.",
+                      "attribution": "apidog"
+                    },
+                    {
+                      "title": "Lovable.dev",
+                      "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Lovable Documentation: Welcome",
+                      "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                      "attribution": "Lovable Documentation"
+                    },
+                    {
+                      "title": "freestyle-sh/Adorable: Open Source Lovable",
+                      "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "4 Best Open Source Lovable Alternatives in 2025",
+                      "url": "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "A curated collection of the 4 best open source alternatives to Lovable. · Pythagora · Bolt.new · Reflex · Dropbase.",
+                      "attribution": "OpenAlternative"
+                    },
+                    {
+                      "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                      "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+                      "pub_date": 1741107943.821,
+                      "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                      "attribution": "Reddit"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Pixeljets"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Lovable.dev's Rapid Success Story",
+                  "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                  "pub_date": 1734728377.0,
+                  "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "the platform itself is proprietary and not available for public self‑hosting.",
+              "start_idx": 368,
+              "end_idx": 445,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "the platform itself is proprietary and not available for public self‑hosting.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "366-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "You're in luck. Here are the standout open‑source alternatives worth exploring:",
+              "start_idx": 496,
+              "end_idx": 575,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "You're in luck. Here are the standout open‑source alternatives worth exploring:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "366-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "A community‑built, open‑source version of “Lovable” with chat‑based AI code generation for websites/apps.",
+              "start_idx": 598,
+              "end_idx": 703,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A community‑built, open‑source version of “Lovable” with chat‑based AI code generation for websites/apps.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "366-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Features include patch‑based code editing, Git integration, and live previews.",
+              "start_idx": 710,
+              "end_idx": 788,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Features include patch‑based code editing, Git integration, and live previews.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "366-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Licensed under MIT.",
+              "start_idx": 795,
+              "end_idx": 814,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Licensed under MIT.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "366-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search3",
+              "start_idx": 815,
+              "end_idx": 834,
+              "safe_urls": [
+                "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                "https://lovable.dev/?utm_source=chatgpt.com",
+                "https://lovable.dev/how-to/developer-tools/open-source-project-management?utm_source=chatgpt.com",
+                "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Design Monks](https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com), [GitHub](https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Lovable.dev's Rapid Success Story",
+                  "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                  "attribution_segments": [
+                    "366-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "How to Build Open-source Project Management Projects",
+                      "url": "https://lovable.dev/how-to/developer-tools/open-source-project-management?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Learn how to create open-source project management applications using Lovable AI's no-code platform. Build professional solutions without coding.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Lovable.dev",
+                      "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Lovable Documentation: Welcome",
+                      "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                      "attribution": "Lovable Documentation"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Design Monks"
+                },
+                {
+                  "title": "freestyle-sh/Adorable: Open Source Lovable",
+                  "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                  "attribution_segments": [
+                    "366-2",
+                    "366-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                      "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                      "pub_date": 1734728377.0,
+                      "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                      "attribution": "Pixeljets"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "freestyle-sh/Adorable: Open Source Lovable",
+                  "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "A fast, private, self‑hosted AI app builder you can run locally.",
+              "start_idx": 853,
+              "end_idx": 917,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "A fast, private, self‑hosted AI app builder you can run locally.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "834-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Supports your own API keys—no vendor lock‑in.",
+              "start_idx": 924,
+              "end_idx": 969,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Supports your own API keys—no vendor lock‑in.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "834-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Cross‑platform and Apache‑2.0 licensed (very actively maintained; latest release was August 2025).",
+              "start_idx": 976,
+              "end_idx": 1074,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Cross‑platform and Apache‑2.0 licensed (very actively maintained; latest release was August 2025).",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "834-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search9",
+              "start_idx": 1075,
+              "end_idx": 1094,
+              "safe_urls": [
+                "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+                "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                "https://lovable.dev/?utm_source=chatgpt.com",
+                "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([GitHub](https://github.com/dyad-sh/dyad?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "dyad-sh/dyad: Free, local, open-source AI app builder ✨ v0 ...",
+                  "url": "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Dyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine.",
+                  "attribution_segments": [
+                    "834-0",
+                    "834-1",
+                    "834-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Lovable.dev's Rapid Success Story",
+                      "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                      "attribution": "Design Monks"
+                    },
+                    {
+                      "title": "freestyle-sh/Adorable: Open Source Lovable",
+                      "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                      "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+                      "pub_date": 1741107943.821,
+                      "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Lovable.dev",
+                      "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                      "attribution": "Lovable"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "dyad-sh/dyad: Free, local, open-source AI app builder ✨ v0 ...",
+                  "url": "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Dyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "The open‑source foundation that Lovable.dev was built on.",
+              "start_idx": 1121,
+              "end_idx": 1178,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "The open‑source foundation that Lovable.dev was built on.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1094-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Requires local setup, no slick UI—but you get full control and zero message limits.",
+              "start_idx": 1185,
+              "end_idx": 1268,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Requires local setup, no slick UI—but you get full control and zero message limits.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1094-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search7turn0search8",
+              "start_idx": 1269,
+              "end_idx": 1301,
+              "safe_urls": [
+                "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                "https://lovable.dev/?utm_source=chatgpt.com",
+                "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Pixeljets](https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com), [apidog](https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                  "pub_date": 1734728377.0,
+                  "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                  "attribution_segments": [
+                    "1094-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                      "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+                      "pub_date": 1741107943.821,
+                      "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Lovable.dev",
+                      "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                      "attribution": "Lovable"
+                    },
+                    {
+                      "title": "Lovable.dev's Rapid Success Story",
+                      "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                      "attribution": "Design Monks"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Pixeljets"
+                },
+                {
+                  "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                  "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                  "pub_date": 1745544738.0,
+                  "snippet": "This article dives deep into Lovable's free limits, explains how to maximize its free tier, and explores open-source alternatives for developers.",
+                  "attribution_segments": [
+                    "1094-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "apidog"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                  "pub_date": 1734728377.0,
+                  "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                  "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                  "pub_date": 1745544738.0,
+                  "snippet": "This article dives deep into Lovable's free limits, explains how to maximize its free tier, and explores open-source alternatives for developers.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Other noteworthy alternatives** (with varying features):",
+              "start_idx": 1305,
+              "end_idx": 1363,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Other noteworthy alternatives** (with varying features):",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1301-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Pythagora** – VS Code extension for AI‑assisted full‑stack development.",
+              "start_idx": 1368,
+              "end_idx": 1441,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Pythagora** – VS Code extension for AI‑assisted full‑stack development.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1301-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Bolt.new** – Not fully open source, but worth a look for its UI and sandbox features.",
+              "start_idx": 1446,
+              "end_idx": 1533,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Bolt.new** – Not fully open source, but worth a look for its UI and sandbox features.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1301-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Reflex** – Python‑centric full‑stack app generation (Apache 2.0).",
+              "start_idx": 1538,
+              "end_idx": 1605,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Reflex** – Python‑centric full‑stack app generation (Apache 2.0).",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1301-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Dropbase** – AI-driven drag‑and‑drop web app builder.",
+              "start_idx": 1610,
+              "end_idx": 1665,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Dropbase** – AI-driven drag‑and‑drop web app builder.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1301-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search6",
+              "start_idx": 1672,
+              "end_idx": 1691,
+              "safe_urls": [
+                "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                "https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29?utm_source=chatgpt.com",
+                "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+                "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([OpenAlternative](https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "4 Best Open Source Lovable Alternatives in 2025",
+                  "url": "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "A curated collection of the 4 best open source alternatives to Lovable. · Pythagora · Bolt.new · Reflex · Dropbase.",
+                  "attribution_segments": [
+                    "1301-0",
+                    "1301-1",
+                    "1301-2",
+                    "1301-3",
+                    "1301-4"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                      "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                      "pub_date": 1734728377.0,
+                      "snippet": "Dec 20, 2024 — Lovable.dev is a SaaS built by authors of open-source project https://github.com/gpt-engineer-org/gpt-engineer (50k+ of ...",
+                      "attribution": "Pixeljets"
+                    },
+                    {
+                      "title": "Lovable.dev's Rapid Success Story",
+                      "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "May 20, 2025 — Lovable.dev is suitable for all as it lets them build full-stack applications with just prompts and clicks. No code. No tech team. No delay.",
+                      "attribution": "Design Monks"
+                    },
+                    {
+                      "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                      "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+                      "pub_date": 1741107943.821,
+                      "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "Löve (game framework)",
+                      "url": "https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29?utm_source=chatgpt.com",
+                      "pub_date": 1754566606.0,
+                      "snippet": "Löve (stylized in all caps) is a free, open-source, cross-platform framework released under the zlib license for developing video games. The framework is written in C++ and uses Lua as its scripting l...",
+                      "attribution": "en.wikipedia.org"
+                    },
+                    {
+                      "title": "dyad-sh/dyad: Free, local, open-source AI app builder ✨ v0 ...",
+                      "url": "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Dyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine.",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                      "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                      "pub_date": 1745544738.0,
+                      "snippet": "This article dives deep into Lovable's free limits, explains how to maximize its free tier, and explores open-source alternatives for developers.",
+                      "attribution": "apidog"
+                    },
+                    {
+                      "title": "freestyle-sh/Adorable: Open Source Lovable",
+                      "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Open-source version of Lovable - an AI agent that can make websites and apps through a chat interface. Features. Chat interface for interacting with AI code ...",
+                      "attribution": "GitHub"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "OpenAlternative"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "4 Best Open Source Lovable Alternatives in 2025",
+                  "url": "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "A curated collection of the 4 best open source alternatives to Lovable. · Pythagora · Bolt.new · Reflex · Dropbase.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 3001,
+              "end_idx": 3001,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "In-depth comparison of Lovable.dev and Bolt.new",
+                  "url": "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+                  "attribution": "Pixeljets"
+                },
+                {
+                  "title": "Lovable.dev's Rapid Success Story",
+                  "url": "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+                  "attribution": "Design Monks"
+                },
+                {
+                  "title": "freestyle-sh/Adorable: Open Source Lovable",
+                  "url": "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+                  "attribution": "GitHub"
+                },
+                {
+                  "title": "Lovable 2.0 Free Limits and How to Use It for Free",
+                  "url": "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+                  "attribution": "apidog"
+                },
+                {
+                  "title": "4 Best Open Source Lovable Alternatives in 2025",
+                  "url": "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+                  "attribution": "OpenAlternative"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "safe_urls": [
+            "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+            "https://docs.lovable.dev/?utm_source=chatgpt.com",
+            "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+            "https://lovable.dev/?utm_source=chatgpt.com",
+            "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+            "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+            "https://docs.lovable.dev/?utm_source=chatgpt.com",
+            "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+            "https://lovable.dev/?utm_source=chatgpt.com",
+            "https://lovable.dev/how-to/developer-tools/open-source-project-management?utm_source=chatgpt.com",
+            "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+            "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+            "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+            "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+            "https://lovable.dev/?utm_source=chatgpt.com",
+            "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+            "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+            "https://lovable.dev/?utm_source=chatgpt.com",
+            "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+            "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+            "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29?utm_source=chatgpt.com",
+            "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+            "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+            "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+            "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+            "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "lovable.dev",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/?utm_source=chatgpt.com",
+                  "title": "Lovable.dev",
+                  "snippet": "Create apps and websites by chatting with AI. Attach. Public. GPT-5. From the Community. Popular Discover. View All · Screenshot of pulse-robot-template.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/how-to/developer-tools/open-source-project-management?utm_source=chatgpt.com",
+                  "title": "How to Build Open-source Project Management Projects",
+                  "snippet": "Learn how to create open-source project management applications using Lovable AI's no-code platform. Build professional solutions without coding.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://lovable.dev/how-to/ai-and-machine-learning/ai-open-source-platform?utm_source=chatgpt.com",
+                  "title": "How to Build AI Open Source Platform Projects",
+                  "snippet": "Learn how to create ai open source platform applications using Lovable AI's no-code platform. Build professional solutions without coding.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.lovable.dev/?utm_source=chatgpt.com",
+                  "title": "Lovable Documentation: Welcome",
+                  "snippet": "Lovable is an AI-powered platform that enables users of any skill level to create full-stack websites through natural language. Simply describe what you ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "pub_date": null,
+                  "attribution": "lovable.dev"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+                  "title": "I built a free, self-hosted alternative to Lovable.dev / Bolt. ...",
+                  "snippet": "OpenStone is a free, self-hosted version of Lovable / Bolt / V0 that quickly generates React frontends for you.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "pub_date": null,
+                  "attribution": "reddit.com"
+                }
+              ]
+            }
+          ],
+          "citations": [],
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96cae6f80a1cf95f-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "5b362b5d-df51-4f41-82d6-dd63ac23bf3e",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "5b362b5d-df51-4f41-82d6-dd63ac23bf3e",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "805991dc-b5ce-4fe3-8334-6f53169ee040",
+  "plugin_ids": null,
+  "conversation_id": "6897d455-69a8-8330-b75e-2ae98123b6f0",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://docs.lovable.dev/?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/LLMDevs/comments/1j3fnp9/i_built_a_free_selfhosted_alternative_to/?utm_source=chatgpt.com",
+    "https://pixeljets.com/blog/lovable-dev-vs-bolt-new/?utm_source=chatgpt.com",
+    "https://refine.dev/blog/lovable-ai/?utm_source=chatgpt.com",
+    "https://github.com/freestyle-sh/Adorable?utm_source=chatgpt.com",
+    "https://www.trustpilot.com/review/lovable.dev?utm_source=chatgpt.com",
+    "https://github.com/dyad-sh/dyad?utm_source=chatgpt.com",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://www.reddit.com/r/nocode/comments/1itruan/loveabledev_review/?utm_source=chatgpt.com",
+    "https://openalternative.co/alternatives/lovable?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1k899qy/tried_lovabledev_to_build_an_app_heres_the_good/?utm_source=chatgpt.com",
+    "https://apidog.com/blog/lovable-free-limits-and-open-source-alternative/?utm_source=chatgpt.com",
+    "https://www.shepbryan.com/blog/lovable-ai-engineer?utm_source=chatgpt.com",
+    "https://lovable.dev/how-to/developer-tools/open-source-project-management?utm_source=chatgpt.com",
+    "https://uibakery.io/blog/what-is-lovable-ai?utm_source=chatgpt.com",
+    "https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29?utm_source=chatgpt.com",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://lovable.dev/?utm_source=chatgpt.com",
+    "https://lovable.dev/solutions?utm_source=chatgpt.com",
+    "https://www.designmonks.co/case-study/lovable-ai-app-builder?utm_source=chatgpt.com",
+    "https://lovable.dev/blog/2025-01-30-why-non-tech-founders-no-longer-need-a-developer-to-launch-software?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

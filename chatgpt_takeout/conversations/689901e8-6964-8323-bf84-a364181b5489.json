@@ -1,0 +1,1654 @@
+{
+  "title": "Texas license confirmation process",
+  "create_time": 1754857980.073048,
+  "update_time": 1754857988.305791,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "ef3f32c6-1361-438b-9b39-33b389468f5a"
+      ]
+    },
+    "ef3f32c6-1361-438b-9b39-33b389468f5a": {
+      "id": "ef3f32c6-1361-438b-9b39-33b389468f5a",
+      "message": {
+        "id": "ef3f32c6-1361-438b-9b39-33b389468f5a",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "537281ee-0b7c-4bd0-ab51-35271207477c"
+      ]
+    },
+    "537281ee-0b7c-4bd0-ab51-35271207477c": {
+      "id": "537281ee-0b7c-4bd0-ab51-35271207477c",
+      "message": {
+        "id": "537281ee-0b7c-4bd0-ab51-35271207477c",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ef3f32c6-1361-438b-9b39-33b389468f5a",
+      "children": [
+        "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa"
+      ]
+    },
+    "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa": {
+      "id": "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa",
+      "message": {
+        "id": "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754857979.263,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "i lost my texas license and got a permit in cali but need to get the copy of the confirmation/certification from texas that i had a license "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "537281ee-0b7c-4bd0-ab51-35271207477c",
+      "children": [
+        "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec"
+      ]
+    },
+    "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec": {
+      "id": "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec",
+      "message": {
+        "id": "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754857979.5622606,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_complete": true,
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e26b7e58-14ff-41c9-bf0e-73c9f088d8aa",
+      "children": [
+        "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2"
+      ]
+    },
+    "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2": {
+      "id": "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2",
+      "message": {
+        "id": "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754857980.0146813,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3f7f20f2-cad1-4aad-bc64-5fff2b13e1ec",
+      "children": [
+        "a24f6302-e0c7-4a23-8973-7e99a377f5d0"
+      ]
+    },
+    "a24f6302-e0c7-4a23-8973-7e99a377f5d0": {
+      "id": "a24f6302-e0c7-4a23-8973-7e99a377f5d0",
+      "message": {
+        "id": "a24f6302-e0c7-4a23-8973-7e99a377f5d0",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754857979.61206,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "\"i lost my texas license and got a permit in cali but need to get the copy of the confirmation/certification from texas that i had a license \""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_complete": true,
+          "finish_details": {
+            "type": "stop"
+          },
+          "sonic_classification_result": {
+            "latency_ms": 0.03251997986808419,
+            "search_prob": 0.5196328572769533,
+            "complex_search_prob": 0.014114380300030352,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web.search",
+        "channel": null
+      },
+      "parent": "6d1dce3c-f6eb-433b-b8fb-09c9e3dd88f2",
+      "children": [
+        "c63ac7a4-d686-4eed-a6f9-ea810d1d6860"
+      ]
+    },
+    "c63ac7a4-d686-4eed-a6f9-ea810d1d6860": {
+      "id": "c63ac7a4-d686-4eed-a6f9-ea810d1d6860",
+      "message": {
+        "id": "c63ac7a4-d686-4eed-a6f9-ea810d1d6860",
+        "author": {
+          "role": "tool",
+          "name": "web.run",
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754857981.3223605,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "www.dps.texas.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record",
+                  "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                  "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.dps.texas.gov"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf",
+                  "title": "TEXAS DPS",
+                  "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                  "ref_id": null,
+                  "pub_date": 1593111417.0,
+                  "attribution": "www.dps.texas.gov"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/section/driver-license/online-services",
+                  "title": "Online Services - Texas Department of Public Safety",
+                  "snippet": "Oct 20, 2020 — Request a driver record (this website does not support Microsoft Edge Browser) · Check your driving eligibility and see if you owe fees.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.dps.texas.gov"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record",
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.dps.texas.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/National_Driver_Register",
+                  "title": "National Driver Register",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1737857716.0,
+                  "attribution": "en.wikipedia.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "txapps.texas.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager",
+                  "title": "Texas DPS: Licensee Driver Records",
+                  "snippet": "Through this service, Texas Driver License Holders may request their own Driver Record online and print the Record at the end of a successful order.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "txapps.texas.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.goodhire.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/",
+                  "title": "Texas MVR & Driving Record Checks",
+                  "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                  "ref_id": null,
+                  "pub_date": 1725037513.0,
+                  "attribution": "www.goodhire.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.co.terry.tx.us",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf",
+                  "title": "TEXAS DPS",
+                  "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                  "ref_id": null,
+                  "pub_date": 1441378382.0,
+                  "attribution": "www.co.terry.tx.us"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "virtualdriveoftexas.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/",
+                  "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                  "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "virtualdriveoftexas.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.gunbarrelcity.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79",
+                  "title": "FAQs • How do I request a certified copy of my driving recor",
+                  "snippet": "Driving Record To request a copy of your driving record by mail, you may fill out the Texas DPS form below and mail it to the Texas Department of Public Safety.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.gunbarrelcity.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.texasdrivingschool.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.texasdrivingschool.com/driving-records/",
+                  "title": "3A Certified Driving Records Online",
+                  "snippet": "Order your Texas driving record online and receive it instantly. DPS approved Type 3A Certified Driving Records online. Required to dismiss traffic tickets.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.texasdrivingschool.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "311.sanantonio.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records",
+                  "title": "Driving Records | City of San Antonio",
+                  "snippet": "The Driver's License Customer Service office can be reached at (210) 531-1000 or (512) 424-2600. You may also be interested in. Workforce Referral and Training.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "311.sanantonio.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.txdmv.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.txdmv.gov/open-records",
+                  "title": "Open Records",
+                  "snippet": "If you are requesting motor vehicle records, you must submit the request on the department's form using the delivery information listed on the form. Please be ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.txdmv.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.austintexas.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record",
+                  "title": "How do I obtain a copy of my driving record?",
+                  "snippet": "How do I obtain a copy of my driving record? Contact the Department of Public Safety at https://www.dps.texas.gov/.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.austintexas.gov"
+                }
+              ]
+            }
+          ],
+          "debug_sonic_thread_id": "thread_689901fd58f48004bd07508526ee739b",
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "a24f6302-e0c7-4a23-8973-7e99a377f5d0",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a24f6302-e0c7-4a23-8973-7e99a377f5d0",
+      "children": [
+        "504c35c6-2aac-4935-99a8-2acf9b2f281b"
+      ]
+    },
+    "504c35c6-2aac-4935-99a8-2acf9b2f281b": {
+      "id": "504c35c6-2aac-4935-99a8-2acf9b2f281b",
+      "message": {
+        "id": "504c35c6-2aac-4935-99a8-2acf9b2f281b",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754857982.412594,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Alright—let’s cut the fluff and get straight to it: You want proof of your old Texas license so California recognizes your permit legit. Here’s how you make it happen:\n\n---\n\n###  How to Get a Certified Driving Record from Texas DPS\n\n**1. Choose Your Record Type Wise:**\n- **Type 3A** – A certified version of your complete driving record: all crashes/violations, and the only type usable for defensive driving or court purposes citeturn0search1turn0search0.\n- **Type AR** – The full certified abstract with all violations and suspensions, ideal if you need the most detailed documentation citeturn0search1turn0search0.\n\n**2. Order Online (Recommended)**  \n- Hit the Texas DPS **Online Driver Record Request** via Texas.gov.\n- Must have: your **last Texas driver license number**, **audit number**, **DOB**, and **last 4 of SSN**.\n- Use Chrome, Firefox, Safari, or Internet Explorer (Edge doesn't work).\n- Pay with credit card, and you can email or print the record immediately citeturn0search1turn0search2.\n\n**3. Order By Mail (If Online Isn’t an Option)**  \n- Download and fill out the **DR-1** form.\n- Select Type 3A or Type AR and include fee ($10 or $20 respectively).\n- Send to DPS Austin PO Box; expect around **2–3 weeks** for delivery citeturn0search8turn0search1.\n\n---\n\n###  What to Do Next\n\n- **Go online first**. It’s fast, smooth, and you get the record instantly.\n- Select **Type 3A** unless California needs the all-inclusive abstract—then go for **Type AR**.\n- Once you get the PDF, forward or print it for California DMV as proof of your Texas history.\n\n---\n\n###  No Sugar-Coating: Don’t drag your feet on this. You need valid documentation for legal or administrative credibility here. And Texas doesn’t play around with flimsy records—they need certification. So follow these steps now, not later.\n\nNeed help locating your audit number or filling the DR-1? Just say the word and I’ll walk you through it."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "content_references": [
+            {
+              "matched_text": "Alright—let’s cut the fluff and get straight to it: You want proof of your old Texas license so California recognizes your permit legit. Here’s how you make it happen:",
+              "start_idx": 0,
+              "end_idx": 167,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Alright—let’s cut the fluff and get straight to it: You want proof of your old Texas license so California recognizes your permit legit. Here’s how you make it happen:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**Type 3A** – A certified version of your complete driving record: all crashes/violations, and the only type usable for defensive driving or court purposes",
+              "start_idx": 272,
+              "end_idx": 427,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Type 3A** – A certified version of your complete driving record: all crashes/violations, and the only type usable for defensive driving or court purposes",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search1turn0search0",
+              "start_idx": 428,
+              "end_idx": 460,
+              "safe_urls": [
+                "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Texas Department of Public Safety](https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Texas MVR & Driving Record Checks",
+                      "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                      "pub_date": 1725037513.0,
+                      "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                      "attribution": "GoodHire"
+                    },
+                    {
+                      "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                      "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                      "attribution": "Virtual Drive of Texas"
+                    },
+                    {
+                      "title": "TEXAS DPS",
+                      "url": "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                      "pub_date": 1441378382.0,
+                      "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                      "attribution": "Terry County"
+                    },
+                    {
+                      "title": "TEXAS DPS",
+                      "url": "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                      "pub_date": 1593111417.0,
+                      "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "3A Certified Driving Records Online",
+                      "url": "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Order your Texas driving record online and receive it instantly. DPS approved Type 3A Certified Driving Records online. Required to dismiss traffic tickets.",
+                      "attribution": "Texas Driving School"
+                    },
+                    {
+                      "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                      "attribution": "Texas Department of Public Safety"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Texas Department of Public Safety"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Texas MVR & Driving Record Checks",
+                  "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                  "pub_date": 1725037513.0,
+                  "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**Type AR** – The full certified abstract with all violations and suspensions, ideal if you need the most detailed documentation",
+              "start_idx": 464,
+              "end_idx": 592,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**Type AR** – The full certified abstract with all violations and suspensions, ideal if you need the most detailed documentation",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "460-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search1turn0search0",
+              "start_idx": 593,
+              "end_idx": 625,
+              "safe_urls": [
+                "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Texas Department of Public Safety](https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": [
+                    "460-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Texas MVR & Driving Record Checks",
+                      "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                      "pub_date": 1725037513.0,
+                      "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                      "attribution": "GoodHire"
+                    },
+                    {
+                      "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                      "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                      "attribution": "Virtual Drive of Texas"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Texas Department of Public Safety"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Texas MVR & Driving Record Checks",
+                  "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                  "pub_date": 1725037513.0,
+                  "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "Hit the Texas DPS **Online Driver Record Request** via Texas.gov.",
+              "start_idx": 666,
+              "end_idx": 731,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Hit the Texas DPS **Online Driver Record Request** via Texas.gov.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "625-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Must have: your **last Texas driver license number**, **audit number**, **DOB**, and **last 4 of SSN**.",
+              "start_idx": 734,
+              "end_idx": 837,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Must have: your **last Texas driver license number**, **audit number**, **DOB**, and **last 4 of SSN**.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "625-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Use Chrome, Firefox, Safari, or Internet Explorer (Edge doesn't work).",
+              "start_idx": 840,
+              "end_idx": 910,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Use Chrome, Firefox, Safari, or Internet Explorer (Edge doesn't work).",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "625-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Pay with credit card, and you can email or print the record immediately",
+              "start_idx": 913,
+              "end_idx": 984,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Pay with credit card, and you can email or print the record immediately",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "625-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search1turn0search2",
+              "start_idx": 985,
+              "end_idx": 1017,
+              "safe_urls": [
+                "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records?utm_source=chatgpt.com",
+                "https://en.wikipedia.org/wiki/National_Driver_Register?utm_source=chatgpt.com",
+                "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record?utm_source=chatgpt.com",
+                "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/online-services?utm_source=chatgpt.com",
+                "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79&utm_source=chatgpt.com",
+                "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                "https://www.txdmv.gov/open-records?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Texas Department of Public Safety](https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": [
+                    "625-0",
+                    "625-1",
+                    "625-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Texas DPS: Licensee Driver Records",
+                      "url": "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Through this service, Texas Driver License Holders may request their own Driver Record online and print the Record at the end of a successful order.",
+                      "attribution": "Texas.gov"
+                    },
+                    {
+                      "title": "TEXAS DPS",
+                      "url": "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                      "pub_date": 1593111417.0,
+                      "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "TEXAS DPS",
+                      "url": "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                      "pub_date": 1441378382.0,
+                      "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                      "attribution": "Terry County"
+                    },
+                    {
+                      "title": "3A Certified Driving Records Online",
+                      "url": "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Order your Texas driving record online and receive it instantly. DPS approved Type 3A Certified Driving Records online. Required to dismiss traffic tickets.",
+                      "attribution": "Texas Driving School"
+                    },
+                    {
+                      "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "FAQs • How do I request a certified copy of my driving recor",
+                      "url": "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Driving Record To request a copy of your driving record by mail, you may fill out the Texas DPS form below and mail it to the Texas Department of Public Safety.",
+                      "attribution": "Gun Barrel City"
+                    },
+                    {
+                      "title": "Driving Records | City of San Antonio",
+                      "url": "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Driver's License Customer Service office can be reached at (210) 531-1000 or (512) 424-2600. You may also be interested in. Workforce Referral and Training.",
+                      "attribution": "311 San Antonio"
+                    },
+                    {
+                      "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                      "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                      "attribution": "Virtual Drive of Texas"
+                    },
+                    {
+                      "title": "How do I obtain a copy of my driving record?",
+                      "url": "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "How do I obtain a copy of my driving record? Contact the Department of Public Safety at https://www.dps.texas.gov/.",
+                      "attribution": "Austin Texas"
+                    },
+                    {
+                      "title": "Open Records",
+                      "url": "https://www.txdmv.gov/open-records?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If you are requesting motor vehicle records, you must submit the request on the department's form using the delivery information listed on the form. Please be ...",
+                      "attribution": "Texas Department of Motor Vehicles"
+                    },
+                    {
+                      "title": "National Driver Register",
+                      "url": "https://en.wikipedia.org/wiki/National_Driver_Register?utm_source=chatgpt.com",
+                      "pub_date": 1737857716.0,
+                      "snippet": "The National Driver Register (NDR)  is a computerized database of information about United States drivers who have had their driver's licenses revoked or suspended, or who have been convicted of serio...",
+                      "attribution": "Wikipedia"
+                    },
+                    {
+                      "title": "Online Services - Texas Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/online-services?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Oct 20, 2020 — Request a driver record (this website does not support Microsoft Edge Browser) · Check your driving eligibility and see if you owe fees.",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "Texas MVR & Driving Record Checks",
+                      "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                      "pub_date": 1725037513.0,
+                      "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                      "attribution": "GoodHire"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Texas Department of Public Safety"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                },
+                {
+                  "title": "Texas DPS: Licensee Driver Records",
+                  "url": "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Through this service, Texas Driver License Holders may request their own Driver Record online and print the Record at the end of a successful order.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "Download and fill out the **DR‑1** form.",
+              "start_idx": 1073,
+              "end_idx": 1113,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Download and fill out the **DR‑1** form.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1017-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Select Type 3A or Type AR and include fee ($10 or $20 respectively).",
+              "start_idx": 1116,
+              "end_idx": 1184,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Select Type 3A or Type AR and include fee ($10 or $20 respectively).",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1017-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Send to DPS Austin PO Box; expect around **2–3 weeks** for delivery",
+              "start_idx": 1187,
+              "end_idx": 1254,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Send to DPS Austin PO Box; expect around **2–3 weeks** for delivery",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1017-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search8turn0search1",
+              "start_idx": 1255,
+              "end_idx": 1287,
+              "safe_urls": [
+                "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                "https://www.txdmv.gov/open-records?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Texas Department of Public Safety](https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com), [Texas Department of Public Safety](https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TEXAS DPS",
+                  "url": "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                  "pub_date": 1593111417.0,
+                  "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                  "attribution_segments": [
+                    "1017-0",
+                    "1017-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Texas MVR & Driving Record Checks",
+                      "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                      "pub_date": 1725037513.0,
+                      "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                      "attribution": "GoodHire"
+                    },
+                    {
+                      "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "TEXAS DPS",
+                      "url": "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                      "pub_date": 1441378382.0,
+                      "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                      "attribution": "Terry County"
+                    },
+                    {
+                      "title": "Texas DPS: Licensee Driver Records",
+                      "url": "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Through this service, Texas Driver License Holders may request their own Driver Record online and print the Record at the end of a successful order.",
+                      "attribution": "Texas.gov"
+                    },
+                    {
+                      "title": "Open Records",
+                      "url": "https://www.txdmv.gov/open-records?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If you are requesting motor vehicle records, you must submit the request on the department's form using the delivery information listed on the form. Please be ...",
+                      "attribution": "Texas Department of Motor Vehicles"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Texas Department of Public Safety"
+                },
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail.",
+                  "attribution_segments": [
+                    "1017-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                      "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                      "attribution": "Virtual Drive of Texas"
+                    },
+                    {
+                      "title": "Texas MVR & Driving Record Checks",
+                      "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                      "pub_date": 1725037513.0,
+                      "snippet": "Aug 30, 2024 — This guide covers what Texas employers need to know about conducting a Texas MVR and what federal, state, and local laws may apply.",
+                      "attribution": "GoodHire"
+                    },
+                    {
+                      "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                      "attribution": "Texas Department of Public Safety"
+                    },
+                    {
+                      "title": "3A Certified Driving Records Online",
+                      "url": "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Order your Texas driving record online and receive it instantly. DPS approved Type 3A Certified Driving Records online. Required to dismiss traffic tickets.",
+                      "attribution": "Texas Driving School"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Texas Department of Public Safety"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "TEXAS DPS",
+                  "url": "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+                  "pub_date": 1593111417.0,
+                  "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [
+                    {
+                      "title": "How to Order a Driver Record | Department of Public Safety",
+                      "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Sep 29, 2020 — You may order a driver record for a Texas driver license, commercial driver license or identification card online or by mail."
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 1938,
+              "end_idx": 1938,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "How to Order a Driver Record | Department of Public Safety",
+                  "url": "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+                  "attribution": "Texas Department of Public Safety"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "safe_urls": [
+            "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+            "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+            "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+            "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+            "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+            "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+            "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/National_Driver_Register?utm_source=chatgpt.com",
+            "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+            "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+            "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record?utm_source=chatgpt.com",
+            "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/online-services?utm_source=chatgpt.com",
+            "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+            "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79&utm_source=chatgpt.com",
+            "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+            "https://www.txdmv.gov/open-records?utm_source=chatgpt.com",
+            "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+            "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+            "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+            "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+            "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+            "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+            "https://www.txdmv.gov/open-records?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "goodhire.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+                  "title": "Texas MVR & Driving Record Checks - GoodHire",
+                  "snippet": "",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "pub_date": null,
+                  "attribution": "goodhire.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "texas.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+                  "title": "Texas DPS: Licensee Driver Records",
+                  "snippet": "Through this service, Texas Driver License Holders may request their own Driver Record online and print the Record at the end of a successful order.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "pub_date": null,
+                  "attribution": "texas.gov"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/section/driver-license/online-services?utm_source=chatgpt.com",
+                  "title": "Online Services - Texas Department of Public Safety",
+                  "snippet": "Oct 20, 2020 — Request a driver record (this website does not support Microsoft Edge Browser) · Check your driving eligibility and see if you owe fees.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "pub_date": null,
+                  "attribution": "texas.gov"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+                  "title": "Section 5: Issuing A Driver Record | Department of Public Safety",
+                  "snippet": "Nov 18, 2020 — Driver Records can only be ordered online or by mail. Please visit How to Order a Driver Record for further information and instructions.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "pub_date": null,
+                  "attribution": "texas.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "txdmv.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.txdmv.gov/open-records?utm_source=chatgpt.com",
+                  "title": "Open Records",
+                  "snippet": "If you are requesting title histories, vehicle registration information, or a list of vehicles in your name, you must submit your request via US Mail or in ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "pub_date": null,
+                  "attribution": "txdmv.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "texasdrivingschool.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+                  "title": "3A Certified Driving Records Online",
+                  "snippet": "Order your Texas driving record online and receive it instantly. DPS approved Type 3A Certified Driving Records online. Required to dismiss traffic tickets.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "pub_date": null,
+                  "attribution": "texasdrivingschool.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "sanantonio.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records?utm_source=chatgpt.com",
+                  "title": "Driving Records | City of San Antonio",
+                  "snippet": "The Driver's License Customer Service office can be reached at (210) 531-1000 or (512) 424-2600. You may also be interested in. Workforce Referral and Training.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "pub_date": null,
+                  "attribution": "sanantonio.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "gunbarrelcity.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79&utm_source=chatgpt.com",
+                  "title": "FAQs • How do I request a certified copy of my driving recor",
+                  "snippet": "Driving Record To request a copy of your driving record by mail, you may fill out the Texas DPS form below and mail it to the Texas Department of Public Safety.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "pub_date": null,
+                  "attribution": "gunbarrelcity.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "terry.tx.us",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+                  "title": "TEXAS DPS",
+                  "snippet": "Texas Department of Public Safety. Save Time – Request Your Driver Record Online www.texas.gov. Important Instructions – Read Carefully. The Texas Department ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "pub_date": null,
+                  "attribution": "terry.tx.us"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "austintexas.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record?utm_source=chatgpt.com",
+                  "title": "How do I obtain a copy of my driving record?",
+                  "snippet": "How do I obtain a copy of my driving record? Contact the Department of Public Safety at https://www.dps.texas.gov/.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "pub_date": null,
+                  "attribution": "austintexas.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "virtualdriveoftexas.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+                  "title": "Texas Driving Record: Ultimate Guide | Types, Costs & ...",
+                  "snippet": "Basic verification of license status; Contains: Driver information, license class, and current status only; Cost: $7.00 · Simple license verification needs ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "pub_date": null,
+                  "attribution": "virtualdriveoftexas.com"
+                }
+              ]
+            }
+          ],
+          "citations": [],
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96d2440308aef7b1-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "c63ac7a4-d686-4eed-a6f9-ea810d1d6860",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c63ac7a4-d686-4eed-a6f9-ea810d1d6860",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "504c35c6-2aac-4935-99a8-2acf9b2f281b",
+  "plugin_ids": null,
+  "conversation_id": "689901e8-6964-8323-bf84-a364181b5489",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.dps.texas.gov/internetforms/forms/dr-1.pdf?utm_source=chatgpt.com",
+    "https://www.dps.texas.gov/section/driver-license/how-order-driver-record?utm_source=chatgpt.com",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://en.wikipedia.org/wiki/National_Driver_Register?utm_source=chatgpt.com",
+    "https://www.dps.texas.gov/section/driver-license/online-services?utm_source=chatgpt.com",
+    "https://www.gunbarrelcity.gov/FAQ.aspx?QID=79&utm_source=chatgpt.com",
+    "https://www.dps.texas.gov/section/driver-license/faq/section-5-issuing-driver-record?utm_source=chatgpt.com",
+    "https://www.co.terry.tx.us/upload/page/4595/docs/Justice%20of%20the%20Peace/TX_DPS%20Driver%20Record%20Request%20Form.pdf?utm_source=chatgpt.com",
+    "https://311.sanantonio.gov/kb/docs/articles/elections-and-records/driving-records?utm_source=chatgpt.com",
+    "https://virtualdriveoftexas.com/news/texas-driving-records-everything-you-need-to-know/?utm_source=chatgpt.com",
+    "https://txapps.texas.gov/tolapp/txldrcdr/TXDPSLicenseeManager?utm_source=chatgpt.com",
+    "https://www.txdmv.gov/open-records?utm_source=chatgpt.com",
+    "https://www.austintexas.gov/faq/how-do-i-obtain-copy-my-driving-record?utm_source=chatgpt.com",
+    "https://github.com/huggingface/transformers",
+    "https://www.texasdrivingschool.com/driving-records/?utm_source=chatgpt.com",
+    "https://www.goodhire.com/resources/articles/texas-driving-record-checks/?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://github.com/codebasics/project-genai-cold-email-generator"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

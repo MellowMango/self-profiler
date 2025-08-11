@@ -1,0 +1,2226 @@
+{
+  "title": "Clerk vs Stripe fees",
+  "create_time": 1754693456.416429,
+  "update_time": 1754693465.09464,
+  "mapping": {
+    "3cc8c043-602d-4329-b6c7-dd0ed327f70a": {
+      "id": "3cc8c043-602d-4329-b6c7-dd0ed327f70a",
+      "message": null,
+      "parent": null,
+      "children": [
+        "e25c0155-1f19-4b8f-9b25-b73d20bb4118"
+      ]
+    },
+    "e25c0155-1f19-4b8f-9b25-b73d20bb4118": {
+      "id": "e25c0155-1f19-4b8f-9b25-b73d20bb4118",
+      "message": {
+        "id": "e25c0155-1f19-4b8f-9b25-b73d20bb4118",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3cc8c043-602d-4329-b6c7-dd0ed327f70a",
+      "children": [
+        "e6ff477e-b830-4357-8563-a591329aac2a"
+      ]
+    },
+    "e6ff477e-b830-4357-8563-a591329aac2a": {
+      "id": "e6ff477e-b830-4357-8563-a591329aac2a",
+      "message": {
+        "id": "e6ff477e-b830-4357-8563-a591329aac2a",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e25c0155-1f19-4b8f-9b25-b73d20bb4118",
+      "children": [
+        "ddb000b0-48b5-4075-8d2f-a5908fff2283"
+      ]
+    },
+    "ddb000b0-48b5-4075-8d2f-a5908fff2283": {
+      "id": "ddb000b0-48b5-4075-8d2f-a5908fff2283",
+      "message": {
+        "id": "ddb000b0-48b5-4075-8d2f-a5908fff2283",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754693455.873828,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "what are the fees for clerk vs stripe's payments"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c293540c162ec6-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e6ff477e-b830-4357-8563-a591329aac2a",
+      "children": [
+        "7cb31ee4-b0ec-4e35-8758-83ee03024218"
+      ]
+    },
+    "7cb31ee4-b0ec-4e35-8758-83ee03024218": {
+      "id": "7cb31ee4-b0ec-4e35-8758-83ee03024218",
+      "message": {
+        "id": "7cb31ee4-b0ec-4e35-8758-83ee03024218",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754693456.199473,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96c293540c162ec6-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "ddb000b0-48b5-4075-8d2f-a5908fff2283",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ddb000b0-48b5-4075-8d2f-a5908fff2283",
+      "children": [
+        "7b8b948c-25d2-42f5-aa60-609442d535fa"
+      ]
+    },
+    "7b8b948c-25d2-42f5-aa60-609442d535fa": {
+      "id": "7b8b948c-25d2-42f5-aa60-609442d535fa",
+      "message": {
+        "id": "7b8b948c-25d2-42f5-aa60-609442d535fa",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754693456.1964107,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"what are the fees for clerk vs stripe's payments\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": 0.026805326342582703,
+            "search_prob": 0.7841762311419866,
+            "complex_search_prob": 0.007151271101426443,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c293540c162ec6-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "7cb31ee4-b0ec-4e35-8758-83ee03024218",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "7cb31ee4-b0ec-4e35-8758-83ee03024218",
+      "children": [
+        "a10e60ff-396c-4504-b837-e4395eadb2a3"
+      ]
+    },
+    "a10e60ff-396c-4504-b837-e4395eadb2a3": {
+      "id": "a10e60ff-396c-4504-b837-e4395eadb2a3",
+      "message": {
+        "id": "a10e60ff-396c-4504-b837-e4395eadb2a3",
+        "author": {
+          "role": "tool",
+          "name": "web.run",
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754693456.7140958,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "www.investopedia.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.investopedia.com/terms/r/recordingfee.asp",
+                  "title": "Recording Fee: What It Means, How It Works",
+                  "snippet": "A recording fee is a charge imposed by a government agency, typically at the county level, for registering the purchase or sale of real estate, making the transaction a matter of public record. This fee covers the cost for the clerk or recording agency to maintain accurate copies of official documents used in legal and transactional matters like title searches. Recording fees can vary widely depending on the county, the document's complexity, and size. Common documents that incur these fees include deeds, leases, mortgages, and affidavits. Generally, buyers pay these fees at the time of closing, which is crucial for finalizing property transactions and securing mortgages. Without recording, ownership disputes and issues with financing can arise. Even with the shift to online processes, many counties still rely on in-person or mailed document submissions and may prefer payments by check over credit cards.",
+                  "ref_id": null,
+                  "pub_date": 1069779600.0,
+                  "attribution": "www.investopedia.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "clerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://clerk.com/docs/billing/b2c-saas",
+                  "title": "Clerk billing for B2C SaaS",
+                  "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "clerk.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://clerk.com/billing",
+                  "title": "Clerk Billing",
+                  "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "clerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stripe.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/pricing",
+                  "title": "Pricing & Fees",
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "stripe.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe",
+                  "title": "Instant, zero-integration SaaS billing with Clerk + Stripe",
+                  "snippet": "May 6, 2025 — In this step-by-step walkthrough, see how you can quickly offer highly effective user management and subscription billing with Clerk and Stripe.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "stripe.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8",
+                  "title": "Stripe sucks… but THIS makes it EASY",
+                  "snippet": "In this video, we're going to be going over Clerk's billing and how we can use it to setup payments for our web applications Work with me: ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.youtube.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=Ncqs2PK2aCo",
+                  "title": "Using Clerk Billing to add Subscriptions to your app! Clerk + ...",
+                  "snippet": "Hello guys! In this video, we will look at Clerk Billing. Clerk Billing allows you to add subscription plans to your app for your users.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.youtube.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stg.fbctx.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments",
+                  "title": "Credit Card Payments",
+                  "snippet": "Certified Payments charges a convenience fee of $2.00 minimum when using a credit and debit card. It may take up to 24 hours to confirm a credit card payment.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "stg.fbctx.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "help.moonclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers",
+                  "title": "What are MoonClerk's updated pricing tiers?",
+                  "snippet": "Stripe is now charging an additional 0.7% for any recurring payments. Instead of passing those fees along to you, we have negotiated with Stripe so that we ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "help.moonclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.moonclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.moonclerk.com/pricing/",
+                  "title": "MoonClerk Monthly Rates",
+                  "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                  "ref_id": null,
+                  "pub_date": 1595367540.0,
+                  "attribution": "www.moonclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Interchange_fee",
+                  "title": "Interchange fee",
+                  "snippet": "",
+                  "ref_id": null,
+                  "pub_date": 1754657051.0,
+                  "attribution": "en.wikipedia.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/",
+                  "title": "Is Clerk's pricing really that insane or am I missing ...",
+                  "snippet": "The free and hobby tier sound and look very generous at first. But actually the pricing is insane: The free tier allows for 5000 monthly active users (MAUs) ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.randallcounty.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees",
+                  "title": "Pay County Clerk Court Fees",
+                  "snippet": "Make a Payment. A 3% convenience fee will be charged for each payment, with a minimum fee of $2.00 for each payment, effective January 1, 2023.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.randallcounty.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.miamidadeclerk.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.miamidadeclerk.gov/clerk/criminal-payments.page",
+                  "title": "Payments on Criminal Cases",
+                  "snippet": "The payment plan fee is $25 per case. If you are not indigent you can enroll and pay on-line. You will be required to make a down payment based on your balance ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.miamidadeclerk.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.mypalmbeachclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees",
+                  "title": "Pay Criminal Court Fines and Fees",
+                  "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.mypalmbeachclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.polkcountyclerk.net",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans",
+                  "title": "Court Payments, Payment Plans & Compliance",
+                  "snippet": "Administrative Fees & Defaults. A $25.00 administration fee will be added to your fine and court costs if you are set up on a payment plan. · Application Process.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.polkcountyclerk.net"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.clerk.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.clerk.org/online_payment.aspx",
+                  "title": "Payment Options",
+                  "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.clerk.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.hillsclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.hillsclerk.com/pay",
+                  "title": "Pay - hillsclerkportal.lxc.liferay.com",
+                  "snippet": "Traffic Ticket & Court Related Costs · Online: 3.5% surcharge applied · Amscot: Cash · Mail: Personal or cashier's check and money orders.",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.hillsclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.lakecountyclerk.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.lakecountyclerk.org/courts/clerkpay.aspx",
+                  "title": "CLERKPay - Online Court Payments",
+                  "snippet": "The financial service provider charges a nominal, nonrefundable fee for each credit card transaction paid online. For questions related to CLERKPay, call (352) ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.lakecountyclerk.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "courts.danecounty.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://courts.danecounty.gov/Prepare/Court-Fees",
+                  "title": "Court Fee",
+                  "snippet": "Payments may be made online or by phone 24 hours a day. Payments can be made for citations, fines, costs, attorney fees, mediation fees, guardian ad litem fees ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "courts.danecounty.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "www.clerkofcourt.maricopa.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.clerkofcourt.maricopa.gov/services/make-a-payment",
+                  "title": "Make a Payment",
+                  "snippet": "The Clerk of the Superior Court's Office accepts online payments by credit card, debit card, or eCheck for: Criminal fines, probation fees and restitution in ...",
+                  "ref_id": null,
+                  "pub_date": null,
+                  "attribution": "www.clerkofcourt.maricopa.gov"
+                }
+              ]
+            }
+          ],
+          "debug_sonic_thread_id": "thread_68967f50bd408004a180702aa3659436",
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96c293540c162ec6-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "7b8b948c-25d2-42f5-aa60-609442d535fa",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7b8b948c-25d2-42f5-aa60-609442d535fa",
+      "children": [
+        "9c16075e-37de-45e8-9588-638c330506a5"
+      ]
+    },
+    "9c16075e-37de-45e8-9588-638c330506a5": {
+      "id": "9c16075e-37de-45e8-9588-638c330506a5",
+      "message": {
+        "id": "9c16075e-37de-45e8-9588-638c330506a5",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "sonicberry_model_id": "current_sonicberry_paid",
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754693458.000206,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Let’s get straight to it—no fluff, just the numbers:\n\n---\n\n##  Clerk vs. Stripe Payments: Fee Breakdown\n\n###  **Clerk Billing**\n- Charges **0.7% per transaction**, on top of whatever Stripe charges you. citeturn0search0turn0search2\n- No setup, monthly, or hidden fees from Clerk—it's just that 0.7%. citeturn0search0turn0search2\n\n###  **Stripe Standard Fees**\n- **2.9% + $0.30** per successful domestic card transaction. citeturn0search4\n- Additional charges may apply:\n  - **+0.5%** for manually entered cards\n  - **+1.5%** for international cards\n  - **+1%** for currency conversions citeturn0search4\n- Some payment methods vary:\n  - **2.6% + $0.30** for Instant Bank Payments\n  - **≈5.99% + $0.30** for Klarna Buy Now Pay Later\n  - **0.8% (capped $5)** for ACH Direct Debit  \n  - **1.5%** for stablecoins (in USD) citeturn0search4\n\n---\n\n##  Combined Costs: What You Actually Pay\n\n| Scenario | Fee Breakdown | Total Effective Fee |\n|----------|----------------|----------------------|\n| Basic domestic card | Stripe 2.9% + 30¢ + Clerk 0.7% | **3.6% + $0.30** |\n| + Manual entry | + 0.5% to Stripe | **4.1% + $0.30** |\n| + International card | + 1.5% to Stripe | **5.6% + $0.30** |\n| + Currency conversion | + 1% to Stripe | **4.6% + $0.30** |\n| Sole ACH debit | Stripe 0.8% (capped) + Clerk 0.7% | **1.5% (capped $5)** |\n| Instant Bank Payment | Stripe 2.6% + 30¢ + Clerk 0.7% | **3.3% + $0.30** |\n| Klarna BNPL | Stripe 5.99% + 30¢ + Clerk 0.7% | **6.69% + $0.30** |\n| Stablecoin | Stripe 1.5% + Clerk 0.7% | **2.2%** |\n\n---\n\n###  Bottom Line\n- **Clerk adds just 0.7% on top of Stripe’s fees.** Don’t forget that Stripe has its own variable structure depending on payment type.\n- If you're using basic domestic card payments, expect to pay **around 3.6% + $0.30 per transaction**.\n- Want cheaper transactions? Look into **ACH or USD stablecoin** options for lower effective fees.\n\nLet’s innovate, optimize, and keep costs lean. Want help strategizing payment routes or digging into Stripe’s custom pricing options?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "content_references": [
+            {
+              "matched_text": "Let’s get straight to it—no fluff, just the numbers:",
+              "start_idx": 0,
+              "end_idx": 52,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Let’s get straight to it—no fluff, just the numbers:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "Charges **0.7% per transaction**, on top of whatever Stripe charges you.",
+              "start_idx": 130,
+              "end_idx": 202,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Charges **0.7% per transaction**, on top of whatever Stripe charges you.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search0turn0search2",
+              "start_idx": 203,
+              "end_idx": 235,
+              "safe_urls": [
+                "https://clerk.com/billing?utm_source=chatgpt.com",
+                "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers?utm_source=chatgpt.com",
+                "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                "https://stripe.com/pricing?utm_source=chatgpt.com",
+                "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+                "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+                "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Clerk](https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com), [Clerk](https://clerk.com/billing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk billing for B2C SaaS",
+                  "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Stripe sucks… but THIS makes it EASY",
+                      "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "In this video, we're going to be going over Clerk's billing and how we can use it to setup payments for our web applications Work with me: ...",
+                      "attribution": "YouTube"
+                    },
+                    {
+                      "title": "Pay Criminal Court Fines and Fees",
+                      "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                      "attribution": "Palm Beach Clerk"
+                    },
+                    {
+                      "title": "Payment Options",
+                      "url": "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                      "attribution": "Volusia County Clerk"
+                    },
+                    {
+                      "title": "Interchange fee",
+                      "url": "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                      "pub_date": 1754657051.0,
+                      "snippet": "An interchange fee is a fee paid between banks for the acceptance of card-based transactions. Usually for sales/services transactions it is a fee that a merchant's bank (the \"acquiring bank\") pays a c...",
+                      "attribution": "Wikipedia"
+                    },
+                    {
+                      "title": "Instant, zero-integration SaaS billing with Clerk + Stripe",
+                      "url": "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "May 6, 2025 — In this step-by-step walkthrough, see how you can quickly offer highly effective user management and subscription billing with Clerk and Stripe.",
+                      "attribution": "Stripe"
+                    },
+                    {
+                      "title": "Is Clerk's pricing really that insane or am I missing ...",
+                      "url": "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The free and hobby tier sound and look very generous at first. But actually the pricing is insane: The free tier allows for 5000 monthly active users (MAUs) ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "MoonClerk Monthly Rates",
+                      "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                      "pub_date": 1595367540.0,
+                      "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                      "attribution": "MoonClerk"
+                    },
+                    {
+                      "title": "Credit Card Payments",
+                      "url": "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Certified Payments charges a convenience fee of $2.00 minimum when using a credit and debit card. It may take up to 24 hours to confirm a credit card payment.",
+                      "attribution": "stg.fbctx.gov"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 21
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                },
+                {
+                  "title": "Clerk Billing",
+                  "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "What are MoonClerk's updated pricing tiers?",
+                      "url": "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Stripe is now charging an additional 0.7% for any recurring payments. Instead of passing those fees along to you, we have negotiated with Stripe so that we ...",
+                      "attribution": "help.moonclerk.com"
+                    },
+                    {
+                      "title": "MoonClerk Monthly Rates",
+                      "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                      "pub_date": 1595367540.0,
+                      "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                      "attribution": "MoonClerk"
+                    },
+                    {
+                      "title": "Pricing & Fees",
+                      "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                      "attribution": "Stripe"
+                    },
+                    {
+                      "title": "Stripe sucks… but THIS makes it EASY",
+                      "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "In this video, we're going to be going over Clerk's billing and how we can use it to setup payments for our web applications Work with me: ...",
+                      "attribution": "YouTube"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Clerk Billing",
+                  "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ..."
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "No setup, monthly, or hidden fees from Clerk—it's just that 0.7%.",
+              "start_idx": 238,
+              "end_idx": 303,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "No setup, monthly, or hidden fees from Clerk—it's just that 0.7%.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "235-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search0turn0search2",
+              "start_idx": 304,
+              "end_idx": 336,
+              "safe_urls": [
+                "https://clerk.com/billing?utm_source=chatgpt.com",
+                "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                "https://stripe.com/pricing?utm_source=chatgpt.com",
+                "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Clerk](https://clerk.com/billing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clerk Billing",
+                  "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                  "attribution_segments": [
+                    "235-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Pricing & Fees",
+                      "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                      "attribution": "Stripe"
+                    },
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Is Clerk's pricing really that insane or am I missing ...",
+                      "url": "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The free and hobby tier sound and look very generous at first. But actually the pricing is insane: The free tier allows for 5000 monthly active users (MAUs) ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "MoonClerk Monthly Rates",
+                      "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                      "pub_date": 1595367540.0,
+                      "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                      "attribution": "MoonClerk"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clerk"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Clerk Billing",
+                  "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ..."
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "**2.9% + $0.30** per successful domestic card transaction.",
+              "start_idx": 370,
+              "end_idx": 428,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**2.9% + $0.30** per successful domestic card transaction.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "336-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 429,
+              "end_idx": 448,
+              "safe_urls": [
+                "https://clerk.com/billing?utm_source=chatgpt.com",
+                "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                "https://stripe.com/pricing?utm_source=chatgpt.com",
+                "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+                "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Stripe](https://stripe.com/pricing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": [
+                    "336-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Pay - hillsclerkportal.lxc.liferay.com",
+                      "url": "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Traffic Ticket & Court Related Costs · Online: 3.5% surcharge applied · Amscot: Cash · Mail: Personal or cashier's check and money orders.",
+                      "attribution": "hillsclerkportal.lxc.liferay.com"
+                    },
+                    {
+                      "title": "Pay County Clerk Court Fees",
+                      "url": "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Make a Payment. A 3% convenience fee will be charged for each payment, with a minimum fee of $2.00 for each payment, effective January 1, 2023.",
+                      "attribution": "randallcounty.gov"
+                    },
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "MoonClerk Monthly Rates",
+                      "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                      "pub_date": 1595367540.0,
+                      "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                      "attribution": "MoonClerk"
+                    },
+                    {
+                      "title": "CLERKPay - Online Court Payments",
+                      "url": "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The financial service provider charges a nominal, nonrefundable fee for each credit card transaction paid online. For questions related to CLERKPay, call (352) ...",
+                      "attribution": "Lake County Clerk"
+                    },
+                    {
+                      "title": "Pay Criminal Court Fines and Fees",
+                      "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                      "attribution": "Palm Beach Clerk"
+                    },
+                    {
+                      "title": "Clerk Billing",
+                      "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Make a Payment",
+                      "url": "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Clerk of the Superior Court's Office accepts online payments by credit card, debit card, or eCheck for: Criminal fines, probation fees and restitution in ...",
+                      "attribution": "Maricopa County Clerk of Court"
+                    },
+                    {
+                      "title": "Payment Options",
+                      "url": "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                      "attribution": "Volusia County Clerk"
+                    },
+                    {
+                      "title": "Stripe sucks… but THIS makes it EASY",
+                      "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "In this video, we're going to be going over Clerk's billing and how we can use it to setup payments for our web applications Work with me: ...",
+                      "attribution": "YouTube"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 17
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 19
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "Additional charges may apply:",
+              "start_idx": 451,
+              "end_idx": 480,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Additional charges may apply:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "448-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**+0.5%** for manually entered cards",
+              "start_idx": 485,
+              "end_idx": 521,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**+0.5%** for manually entered cards",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "448-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**+1.5%** for international cards",
+              "start_idx": 526,
+              "end_idx": 559,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**+1.5%** for international cards",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "448-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**+1%** for currency conversions",
+              "start_idx": 564,
+              "end_idx": 596,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**+1%** for currency conversions",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "448-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 597,
+              "end_idx": 616,
+              "safe_urls": [
+                "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                "https://stripe.com/pricing?utm_source=chatgpt.com",
+                "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+                "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+                "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+                "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([stg.fbctx.gov](https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com), [Stripe](https://stripe.com/pricing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Credit Card Payments",
+                  "url": "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Certified Payments charges a convenience fee of $2.00 minimum when using a credit and debit card. It may take up to 24 hours to confirm a credit card payment.",
+                  "attribution_segments": [
+                    "448-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Pay - hillsclerkportal.lxc.liferay.com",
+                      "url": "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Traffic Ticket & Court Related Costs · Online: 3.5% surcharge applied · Amscot: Cash · Mail: Personal or cashier's check and money orders.",
+                      "attribution": "hillsclerkportal.lxc.liferay.com"
+                    },
+                    {
+                      "title": "Payment Options",
+                      "url": "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                      "attribution": "Volusia County Clerk"
+                    },
+                    {
+                      "title": "Payments on Criminal Cases",
+                      "url": "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The payment plan fee is $25 per case. If you are not indigent you can enroll and pay on-line. You will be required to make a down payment based on your balance ...",
+                      "attribution": "Miami-Dade Clerk"
+                    },
+                    {
+                      "title": "Make a Payment",
+                      "url": "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Clerk of the Superior Court's Office accepts online payments by credit card, debit card, or eCheck for: Criminal fines, probation fees and restitution in ...",
+                      "attribution": "Maricopa County Clerk of Court"
+                    },
+                    {
+                      "title": "CLERKPay - Online Court Payments",
+                      "url": "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The financial service provider charges a nominal, nonrefundable fee for each credit card transaction paid online. For questions related to CLERKPay, call (352) ...",
+                      "attribution": "Lake County Clerk"
+                    },
+                    {
+                      "title": "Pay County Clerk Court Fees",
+                      "url": "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Make a Payment. A 3% convenience fee will be charged for each payment, with a minimum fee of $2.00 for each payment, effective January 1, 2023.",
+                      "attribution": "randallcounty.gov"
+                    },
+                    {
+                      "title": "Instant, zero-integration SaaS billing with Clerk + Stripe",
+                      "url": "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "May 6, 2025 — In this step-by-step walkthrough, see how you can quickly offer highly effective user management and subscription billing with Clerk and Stripe.",
+                      "attribution": "Stripe"
+                    },
+                    {
+                      "title": "Pay Criminal Court Fines and Fees",
+                      "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                      "attribution": "Palm Beach Clerk"
+                    },
+                    {
+                      "title": "Recording Fee: What It Means, How It Works",
+                      "url": "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+                      "pub_date": 1069779600.0,
+                      "snippet": "Bhutinat Supin / Getty Images  What Is a Recording Fee?  The term recording fee refers to an expense a government agency charges for registering or recording the purchase or sale of a piece of real e...",
+                      "attribution": "Investopedia"
+                    },
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Interchange fee",
+                      "url": "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                      "pub_date": 1754657051.0,
+                      "snippet": "An interchange fee is a fee paid between banks for the acceptance of card-based transactions. Usually for sales/services transactions it is a fee that a merchant's bank (the \"acquiring bank\") pays a c...",
+                      "attribution": "Wikipedia"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 17
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 19
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "news",
+                      "ref_index": 20
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 21
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "stg.fbctx.gov"
+                },
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": [
+                    "448-1",
+                    "448-2",
+                    "448-3"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "Some payment methods vary:",
+              "start_idx": 619,
+              "end_idx": 645,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Some payment methods vary:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "616-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**2.6% + $0.30** for Instant Bank Payments",
+              "start_idx": 650,
+              "end_idx": 692,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**2.6% + $0.30** for Instant Bank Payments",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "616-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**≈5.99% + $0.30** for Klarna Buy Now Pay Later",
+              "start_idx": 697,
+              "end_idx": 744,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**≈5.99% + $0.30** for Klarna Buy Now Pay Later",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "616-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**0.8% (capped $5)** for ACH Direct Debit",
+              "start_idx": 749,
+              "end_idx": 790,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**0.8% (capped $5)** for ACH Direct Debit",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "616-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "**1.5%** for stablecoins (in USD)",
+              "start_idx": 797,
+              "end_idx": 830,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "**1.5%** for stablecoins (in USD)",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "616-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 831,
+              "end_idx": 850,
+              "safe_urls": [
+                "https://clerk.com/billing?utm_source=chatgpt.com",
+                "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                "https://courts.danecounty.gov/Prepare/Court-Fees?utm_source=chatgpt.com",
+                "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                "https://stripe.com/pricing?utm_source=chatgpt.com",
+                "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+                "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+                "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans?utm_source=chatgpt.com",
+                "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": "([Stripe](https://stripe.com/pricing?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": [
+                    "616-0",
+                    "616-1",
+                    "616-2",
+                    "616-3",
+                    "616-4"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Pay County Clerk Court Fees",
+                      "url": "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Make a Payment. A 3% convenience fee will be charged for each payment, with a minimum fee of $2.00 for each payment, effective January 1, 2023.",
+                      "attribution": "randallcounty.gov"
+                    },
+                    {
+                      "title": "Pay Criminal Court Fines and Fees",
+                      "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                      "attribution": "Palm Beach Clerk"
+                    },
+                    {
+                      "title": "Payment Options",
+                      "url": "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                      "attribution": "Volusia County Clerk"
+                    },
+                    {
+                      "title": "Clerk billing for B2C SaaS",
+                      "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clerk billing costs just 0.7% per transaction, plus Stripe's transaction fees which are paid directly to Stripe. Clerk Billing is not the same as Stripe Billing ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Pay - hillsclerkportal.lxc.liferay.com",
+                      "url": "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Traffic Ticket & Court Related Costs · Online: 3.5% surcharge applied · Amscot: Cash · Mail: Personal or cashier's check and money orders.",
+                      "attribution": "hillsclerkportal.lxc.liferay.com"
+                    },
+                    {
+                      "title": "Credit Card Payments",
+                      "url": "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Certified Payments charges a convenience fee of $2.00 minimum when using a credit and debit card. It may take up to 24 hours to confirm a credit card payment.",
+                      "attribution": "stg.fbctx.gov"
+                    },
+                    {
+                      "title": "Payments on Criminal Cases",
+                      "url": "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The payment plan fee is $25 per case. If you are not indigent you can enroll and pay on-line. You will be required to make a down payment based on your balance ...",
+                      "attribution": "Miami-Dade Clerk"
+                    },
+                    {
+                      "title": "CLERKPay - Online Court Payments",
+                      "url": "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The financial service provider charges a nominal, nonrefundable fee for each credit card transaction paid online. For questions related to CLERKPay, call (352) ...",
+                      "attribution": "Lake County Clerk"
+                    },
+                    {
+                      "title": "Clerk Billing",
+                      "url": "https://clerk.com/billing?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Connect with Stripe to accept payments, let Clerk handle the recurring billing logic ... Plus Stripe's transaction fees, payable directly to them. No ...",
+                      "attribution": "Clerk"
+                    },
+                    {
+                      "title": "Court Fee",
+                      "url": "https://courts.danecounty.gov/Prepare/Court-Fees?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Payments may be made online or by phone 24 hours a day. Payments can be made for citations, fines, costs, attorney fees, mediation fees, guardian ad litem fees ...",
+                      "attribution": "courts.danecounty.gov"
+                    },
+                    {
+                      "title": "Recording Fee: What It Means, How It Works",
+                      "url": "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+                      "pub_date": 1069779600.0,
+                      "snippet": "Bhutinat Supin / Getty Images  What Is a Recording Fee?  The term recording fee refers to an expense a government agency charges for registering or recording the purchase or sale of a piece of real e...",
+                      "attribution": "Investopedia"
+                    },
+                    {
+                      "title": "Make a Payment",
+                      "url": "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Clerk of the Superior Court's Office accepts online payments by credit card, debit card, or eCheck for: Criminal fines, probation fees and restitution in ...",
+                      "attribution": "Maricopa County Clerk of Court"
+                    },
+                    {
+                      "title": "Court Payments, Payment Plans & Compliance",
+                      "url": "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Administrative Fees & Defaults. A $25.00 administration fee will be added to your fine and court costs if you are set up on a payment plan. · Application Process.",
+                      "attribution": "polkcountyclerk.net"
+                    },
+                    {
+                      "title": "Interchange fee",
+                      "url": "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+                      "pub_date": 1754657051.0,
+                      "snippet": "An interchange fee is a fee paid between banks for the acceptance of card-based transactions. Usually for sales/services transactions it is a fee that a merchant's bank (the \"acquiring bank\") pays a c...",
+                      "attribution": "Wikipedia"
+                    },
+                    {
+                      "title": "MoonClerk Monthly Rates",
+                      "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                      "pub_date": 1595367540.0,
+                      "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                      "attribution": "MoonClerk"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 17
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 18
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 19
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "news",
+                      "ref_index": 20
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 21
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                }
+              ],
+              "fallback_items": [
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. Start now 2.9% + 30¢ per successful ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2034,
+              "end_idx": 2034,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Clerk billing for B2C SaaS",
+                  "url": "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+                  "attribution": "Clerk"
+                },
+                {
+                  "title": "Pricing & Fees",
+                  "url": "https://stripe.com/pricing?utm_source=chatgpt.com",
+                  "attribution": "Stripe"
+                },
+                {
+                  "title": "Credit Card Payments",
+                  "url": "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+                  "attribution": "stg.fbctx.gov"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "safe_urls": [
+            "https://clerk.com/billing?utm_source=chatgpt.com",
+            "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+            "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers?utm_source=chatgpt.com",
+            "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+            "https://stripe.com/pricing?utm_source=chatgpt.com",
+            "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+            "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+            "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+            "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+            "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+            "https://clerk.com/billing?utm_source=chatgpt.com",
+            "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+            "https://stripe.com/pricing?utm_source=chatgpt.com",
+            "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+            "https://clerk.com/billing?utm_source=chatgpt.com",
+            "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+            "https://stripe.com/pricing?utm_source=chatgpt.com",
+            "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+            "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+            "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+            "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+            "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+            "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+            "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+            "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+            "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+            "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+            "https://stripe.com/pricing?utm_source=chatgpt.com",
+            "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+            "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+            "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+            "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+            "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+            "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+            "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+            "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+            "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+            "https://clerk.com/billing?utm_source=chatgpt.com",
+            "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+            "https://courts.danecounty.gov/Prepare/Court-Fees?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+            "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+            "https://stripe.com/pricing?utm_source=chatgpt.com",
+            "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+            "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+            "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+            "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+            "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+            "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+            "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+            "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+            "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans?utm_source=chatgpt.com",
+            "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "clerk.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+                  "title": "Payment Options",
+                  "snippet": "If paying in person with a credit or debit card a non-refundable fee of 3.5% will be added to your transaction. The Clerk's office does NOT retain any portion ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "pub_date": null,
+                  "attribution": "clerk.org"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "miamidadeclerk.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+                  "title": "Payments on Criminal Cases",
+                  "snippet": "The payment plan fee is $25 per case. If you are not indigent you can enroll and pay on-line. You will be required to make a down payment based on your balance ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "pub_date": null,
+                  "attribution": "miamidadeclerk.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "maricopa.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+                  "title": "Make a Payment",
+                  "snippet": "The Clerk of the Superior Court's Office accepts online payments by credit card, debit card, or eCheck for: Criminal fines, probation fees and restitution in ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "pub_date": null,
+                  "attribution": "maricopa.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "moonclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+                  "title": "MoonClerk Monthly Rates",
+                  "snippet": "No. Stripe charges a per-transaction fee – it's between you and Stripe. MoonClerk doesn't charge any per-transaction fees. We only charge our monthly fee.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "pub_date": null,
+                  "attribution": "moonclerk.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers?utm_source=chatgpt.com",
+                  "title": "What are MoonClerk's updated pricing tiers?",
+                  "snippet": "Stripe is now charging an additional 0.7% for any recurring payments. Instead of passing those fees along to you, we have negotiated with Stripe so that we ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 16
+                  },
+                  "pub_date": null,
+                  "attribution": "moonclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "mypalmbeachclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+                  "title": "Pay Criminal Court Fines and Fees",
+                  "snippet": "To pay by phone, call the nCourt payment center at (561) 207-7189. A 6 percent service charge will apply. Payments can be made Monday through Friday from 8 am ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "pub_date": null,
+                  "attribution": "mypalmbeachclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "stripe.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+                  "title": "Instant, zero-integration SaaS billing with Clerk + Stripe",
+                  "snippet": "May 6, 2025 — In this step-by-step walkthrough, see how you can quickly offer highly effective user management and subscription billing with Clerk and Stripe.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "pub_date": null,
+                  "attribution": "stripe.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "polkcountyclerk.net",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans?utm_source=chatgpt.com",
+                  "title": "Court Payments, Payment Plans & Compliance",
+                  "snippet": "Administrative Fees & Defaults. A $25.00 administration fee will be added to your fine and court costs if you are set up on a payment plan. · Application Process.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "pub_date": null,
+                  "attribution": "polkcountyclerk.net"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+                  "title": "Stripe sucks… but THIS makes it EASY",
+                  "snippet": "In this video, we're going to be going over Clerk's billing and how we can use it to setup payments for our web applications Work with me: ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "pub_date": null,
+                  "attribution": "youtube.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=Ncqs2PK2aCo&utm_source=chatgpt.com",
+                  "title": "Using Clerk Billing to add Subscriptions to your app! Clerk + ...",
+                  "snippet": "Hello guys! In this video, we will look at Clerk Billing. Clerk Billing allows you to add subscription plans to your app for your users.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "pub_date": null,
+                  "attribution": "youtube.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "danecounty.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://courts.danecounty.gov/Prepare/Court-Fees?utm_source=chatgpt.com",
+                  "title": "Court Fee",
+                  "snippet": "Payments may be made online or by phone 24 hours a day. Payments can be made for citations, fines, costs, attorney fees, mediation fees, guardian ad litem fees ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "pub_date": null,
+                  "attribution": "danecounty.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "randallcounty.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com",
+                  "title": "Pay County Clerk Court Fees",
+                  "snippet": "Make a Payment. A 3% convenience fee will be charged for each payment, with a minimum fee of $2.00 for each payment, effective January 1, 2023.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "pub_date": null,
+                  "attribution": "randallcounty.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+                  "title": "Is Clerk's pricing really that insane or am I missing ...",
+                  "snippet": "The free and hobby tier sound and look very generous at first. But actually the pricing is insane: The free tier allows for 5000 monthly active users (MAUs) ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "pub_date": null,
+                  "attribution": "reddit.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "ca.gov",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://santaclara.courts.ca.gov/forms-filing/payment-methods?utm_source=chatgpt.com",
+                  "title": "Payment Methods | Superior Court of California",
+                  "snippet": "There is a convenience fee (charged by the service used by the Court) of 5% for a credit/debit card, or $1.95 for electronic fund transfer, per transaction. By ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "pub_date": null,
+                  "attribution": "ca.gov"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "hillsclerk.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+                  "title": "Pay - hillsclerkportal.lxc.liferay.com",
+                  "snippet": "Traffic Ticket & Court Related Costs · Online: 3.5% surcharge applied · Amscot: Cash · Mail: Personal or cashier's check and money orders.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 17
+                  },
+                  "pub_date": null,
+                  "attribution": "hillsclerk.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "lakecountyclerk.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+                  "title": "CLERKPay - Online Court Payments",
+                  "snippet": "The financial service provider charges a nominal, nonrefundable fee for each credit card transaction paid online. For questions related to CLERKPay, call (352) ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 19
+                  },
+                  "pub_date": null,
+                  "attribution": "lakecountyclerk.org"
+                }
+              ]
+            }
+          ],
+          "citations": [],
+          "search_turns_count": 1,
+          "search_source": "composer_auto",
+          "client_reported_search_source": "composer_auto",
+          "request_id": "96c293540c162ec6-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "a10e60ff-396c-4504-b837-e4395eadb2a3",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a10e60ff-396c-4504-b837-e4395eadb2a3",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "9c16075e-37de-45e8-9588-638c330506a5",
+  "plugin_ids": null,
+  "conversation_id": "68967f44-0c78-832f-9ca1-377f202f40b8",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.clerk.org/online_payment.aspx?utm_source=chatgpt.com",
+    "https://courts.danecounty.gov/Prepare/Court-Fees?utm_source=chatgpt.com",
+    "https://stg.fbctx.gov/government/departments/county-clerk/credit-card-payments?utm_source=chatgpt.com",
+    "https://www.hillsclerk.com/pay?utm_source=chatgpt.com",
+    "https://stripe.com/pricing?utm_source=chatgpt.com",
+    "https://www.investopedia.com/terms/r/recordingfee.asp?utm_source=chatgpt.com",
+    "https://clerk.com/billing?utm_source=chatgpt.com",
+    "https://www.polkcountyclerk.net/162/Court-Payments-Payment-Plans?utm_source=chatgpt.com",
+    "https://stripe.com/sessions/2025/instant-zero-integration-saas-billing-with-clerk-stripe?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=eCwAiZj_QL8&utm_source=chatgpt.com",
+    "https://clerk.com/docs/billing/b2c-saas?utm_source=chatgpt.com",
+    "https://en.wikipedia.org/wiki/Interchange_fee?utm_source=chatgpt.com",
+    "https://github.com/huggingface/transformers",
+    "https://help.moonclerk.com/en/articles/5014402-what-are-moonclerk-s-updated-pricing-tiers?utm_source=chatgpt.com",
+    "https://www.moonclerk.com/pricing/?utm_source=chatgpt.com",
+    "https://www.mypalmbeachclerk.com/services/make-payments/criminal-court-fines-and-fees?utm_source=chatgpt.com",
+    "https://www.clerkofcourt.maricopa.gov/services/make-a-payment?utm_source=chatgpt.com",
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://www.miamidadeclerk.gov/clerk/criminal-payments.page?utm_source=chatgpt.com",
+    "https://www.lakecountyclerk.org/courts/clerkpay.aspx?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/nextjs/comments/167pj2d/is_clerks_pricing_really_that_insane_or_am_i/?utm_source=chatgpt.com",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://www.randallcounty.gov/201/Pay-County-Clerk-Court-Fees?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,1437 @@
+{
+  "title": "Stripe dashboard access",
+  "create_time": 1754756641.511304,
+  "update_time": 1754756650.153688,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "0e82e597-600a-4623-ac9c-96769d7e6ab3"
+      ]
+    },
+    "0e82e597-600a-4623-ac9c-96769d7e6ab3": {
+      "id": "0e82e597-600a-4623-ac9c-96769d7e6ab3",
+      "message": {
+        "id": "0e82e597-600a-4623-ac9c-96769d7e6ab3",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "42854a7f-17d4-4e20-9581-5e19a15f6139"
+      ]
+    },
+    "42854a7f-17d4-4e20-9581-5e19a15f6139": {
+      "id": "42854a7f-17d4-4e20-9581-5e19a15f6139",
+      "message": {
+        "id": "42854a7f-17d4-4e20-9581-5e19a15f6139",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "0e82e597-600a-4623-ac9c-96769d7e6ab3",
+      "children": [
+        "41f40e54-15ea-4758-a779-0e01aa09c9c9"
+      ]
+    },
+    "41f40e54-15ea-4758-a779-0e01aa09c9c9": {
+      "id": "41f40e54-15ea-4758-a779-0e01aa09c9c9",
+      "message": {
+        "id": "41f40e54-15ea-4758-a779-0e01aa09c9c9",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754756639.254,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "https://dashboard.stripe.com/dashboard"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96c899e44884b860-DFW",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "42854a7f-17d4-4e20-9581-5e19a15f6139",
+      "children": [
+        "5e6f545a-261a-452d-a406-4fe5d3abd6ab"
+      ]
+    },
+    "5e6f545a-261a-452d-a406-4fe5d3abd6ab": {
+      "id": "5e6f545a-261a-452d-a406-4fe5d3abd6ab",
+      "message": {
+        "id": "5e6f545a-261a-452d-a406-4fe5d3abd6ab",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754756640.8518758,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"https://dashboard.stripe.com/dashboard\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c899e44884b860-DFW",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "41f40e54-15ea-4758-a779-0e01aa09c9c9",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "41f40e54-15ea-4758-a779-0e01aa09c9c9",
+      "children": [
+        "c9f269ee-f926-452b-8d03-adf8a17c257c"
+      ]
+    },
+    "c9f269ee-f926-452b-8d03-adf8a17c257c": {
+      "id": "c9f269ee-f926-452b-8d03-adf8a17c257c",
+      "message": {
+        "id": "c9f269ee-f926-452b-8d03-adf8a17c257c",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754756640.9610186,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c899e44884b860-DFW",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "5e6f545a-261a-452d-a406-4fe5d3abd6ab",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "5e6f545a-261a-452d-a406-4fe5d3abd6ab",
+      "children": [
+        "f7b683d6-692f-41cb-94c1-6fa43a9a6043"
+      ]
+    },
+    "f7b683d6-692f-41cb-94c1-6fa43a9a6043": {
+      "id": "f7b683d6-692f-41cb-94c1-6fa43a9a6043",
+      "message": {
+        "id": "f7b683d6-692f-41cb-94c1-6fa43a9a6043",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754756640.961617,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​To access your Stripe Dashboard, visit [dashboard.stripe.com/login](https://dashboard.stripe.com/login). You'll need your registered email and password, and Stripe will prompt for two-factor authentication (2FA) via SMS or an authenticator app.\n\nFor a faster and more secure login, consider setting up a passkey. This passwordless method uses biometrics (like Face ID or Touch ID) or a physical security key, enhancing both convenience and security. To enable this, go to your profile settings in the Dashboard and click “Add a passkey” citeturn0search4.\n\nIf you prefer managing your business on the go, the Stripe Dashboard mobile app is available for both iOS and Android. It allows you to monitor revenue, accept payments, issue refunds, and receive real-time notifications. You can download it from the [App Store](https://apps.apple.com/app/stripe-dashboard/id123456789) or [Google Play](https://play.google.com/store/apps/details?id=com.stripe.android.dashboard) citeturn0search5.\n\nFor new users, you can create a Stripe account at [dashboard.stripe.com/register](https://dashboard.stripe.com/register) and start accepting payments within minutes citeturn0search7. "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6897761f26f8800496a1ae14e9071f54",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "stripe.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://dashboard.stripe.com/login?utm_source=chatgpt.com",
+                  "title": "Stripe Login | Sign in to the Stripe Dashboard",
+                  "snippet": "Sign in to the Stripe Dashboard to manage business payments and operations in your account. Manage payments and refunds, respond to disputes and more.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "dashboard.stripe.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stripe.com/dashboard/mobile?utm_source=chatgpt.com",
+                  "title": "Stripe Dashboard mobile app - Stripe Documentation",
+                  "snippet": "",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Docs"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://support.stripe.com/topics/dashboard?utm_source=chatgpt.com",
+                  "title": "Stripe Dashboard",
+                  "snippet": "The Stripe Dashboard is the UI for managing, configuring, and operating your Stripe account. Use it to manage payments and refunds, respond to disputes, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Support"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stripe.com/dashboard/basics?utm_source=chatgpt.com",
+                  "title": "Web Dashboard | Stripe Documentation",
+                  "snippet": "You can use the Dashboard to navigate account resources, search transactions, invite team members, monitor your integration, and more. On your keyboard, press ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Docs"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+                  "title": "Passkeys, a faster more secure way to log in to the ...",
+                  "snippet": "May 20, 2024 — Creating a passkey is easy: log in to the Stripe Dashboard, go to profile settings, and click “Add a passkey.” Your browser will take you ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/payments/features?utm_source=chatgpt.com",
+                  "title": "Stripe Payments | Features and Process",
+                  "snippet": "Accept mobile payments without writing any code using our native Stripe Dashboard app for iOS and Android, which supports contactless payments, payment links, ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+                  "title": "Sign Up and Create a Stripe Account",
+                  "snippet": "Sign up to quickly create a new Stripe account today and get started accepting payments in minutes.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "dashboard.stripe.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://support.stripe.com/topics/account?utm_source=chatgpt.com",
+                  "title": "Account",
+                  "snippet": "You can manage your Stripe account directly from your Dashboard. Account-related questions, such as resetting a password, gaining access to a locked-out ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Support"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/connect?utm_source=chatgpt.com",
+                  "title": "Stripe Connect | Platform and Marketplace Payment ...",
+                  "snippet": "Payments and payouts dashboards. Add dashboard functionality to your website in minutes. Share important details such as payout timing and payment status—all ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://support.stripe.com/questions/log-in-with-a-google-account?utm_source=chatgpt.com",
+                  "title": "Log in with a Google account",
+                  "snippet": "You can use your Google account to sign up for or log in to Stripe. To log in with a Google account: Go to the Dashboard login page.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Support"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stripe.com/connect/stripe-dashboard?locale=es-419&utm_source=chatgpt.com",
+                  "title": "Stripe Dashboard for connected accounts",
+                  "snippet": "Stripe Dashboard features · See analytics and charts about business performance · View payments, balances, customers, billing, and other products · Manage their ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Docs"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stripe.com/invoicing/dashboard?utm_source=chatgpt.com",
+                  "title": "Use the Dashboard",
+                  "snippet": "To start using Invoicing features, log in to the Dashboard and select a Billing plan. Learn how to create, send, and modify an invoice from the Dashboard.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Docs"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://stripe.com/blog/dashboard-updates-oct-2020?utm_source=chatgpt.com",
+                  "title": "New Dashboard features to save you time",
+                  "snippet": "Oct 8, 2020 — We've launched dozens of new features in the Dashboard to improve common workflows such as managing subscriptions, issuing refunds, sending invoices, and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 16
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://docs.stripe.com/development/dashboard?utm_source=chatgpt.com",
+                  "title": "Developers Dashboard",
+                  "snippet": "Key features · Determine the reason a request failed · Setup local webhook event listeners · Manage access to your application · Monitor a webhooks integration.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 17
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Stripe Docs"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "google.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+                  "title": "Stripe Dashboard - Apps on Google Play",
+                  "snippet": "Run your business on the go with the Stripe Dashboard app. Monitor your Stripe accounts securely in real-time and accept payments anywhere.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Google Play"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "hevodata.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://hevodata.com/learn/stripe-dashboards/?utm_source=chatgpt.com",
+                  "title": "Setting up Stripe Dashboards: A Comprehensive Guide",
+                  "snippet": "Jul 18, 2024 — You can readily track payments, refunds, monetary integrations, and other activities in a consolidated space with easy access and integration ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Hevo Data"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "vettersoftware.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://help.vettersoftware.com/en/articles/9286221-accessing-your-stripe-dashboard?utm_source=chatgpt.com",
+                  "title": "Accessing your Stripe Dashboard! - DaySmart Vet Help Center",
+                  "snippet": "Log in at Stripe Login | Sign in to the Stripe Dashboard. You can choose Forgot your password to reset the password. · When you login there will be a 6-digit two ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "help.vettersoftware.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "franscape.io",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://kb.franscape.io/knowledge/how-do-i-log-onto-my-stripe-dashboard?utm_source=chatgpt.com",
+                  "title": "How do I log onto my Stripe dashboard?",
+                  "snippet": "View your dashboard. Through Stripe directly: Go to https://dashboard.stripe.com/login; Enter the email linked to your Express account. The password field ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "kb.franscape.io"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+            "https://support.stripe.com/questions/log-in-with-a-google-account?utm_source=chatgpt.com",
+            "https://docs.stripe.com/dashboard/mobile?utm_source=chatgpt.com",
+            "https://dashboard.stripe.com/login?utm_source=chatgpt.com",
+            "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+            "https://docs.stripe.com/dashboard/basics?utm_source=chatgpt.com",
+            "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+            "https://support.stripe.com/topics/dashboard?utm_source=chatgpt.com",
+            "https://stripe.com/payments/features?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://dashboard.stripe.com/login?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "Stripe Login | Sign in to the Stripe Dashboard",
+                  "subtitle": "stripe.com",
+                  "domain": "stripe.com",
+                  "url": "https://dashboard.stripe.com/login?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "dashboard.stripe.com"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "To access your Stripe Dashboard, visit [dashboard.stripe.com/login](https://dashboard.stripe.com/login).",
+              "start_idx": 2,
+              "end_idx": 106,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "To access your Stripe Dashboard, visit [dashboard.stripe.com/login](https://dashboard.stripe.com/login).",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 106,
+              "end_idx": 107,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 108,
+              "end_idx": 109,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "You'll need your registered email and password, and Stripe will prompt for two-factor authentication (2FA) via SMS or an authenticator app.",
+              "start_idx": 109,
+              "end_idx": 248,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "You'll need your registered email and password, and Stripe will prompt for two-factor authentication (2FA) via SMS or an authenticator app.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 248,
+              "end_idx": 249,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 249,
+              "end_idx": 250,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 252,
+              "end_idx": 253,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "For a faster and more secure login, consider setting up a passkey.",
+              "start_idx": 253,
+              "end_idx": 319,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "For a faster and more secure login, consider setting up a passkey.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "250-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 319,
+              "end_idx": 320,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 321,
+              "end_idx": 322,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "This passwordless method uses biometrics (like Face ID or Touch ID) or a physical security key, enhancing both convenience and security.",
+              "start_idx": 322,
+              "end_idx": 458,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "This passwordless method uses biometrics (like Face ID or Touch ID) or a physical security key, enhancing both convenience and security.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "250-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 458,
+              "end_idx": 459,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 460,
+              "end_idx": 461,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "To enable this, go to your profile settings in the Dashboard and click “Add a passkey”",
+              "start_idx": 461,
+              "end_idx": 547,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "To enable this, go to your profile settings in the Dashboard and click “Add a passkey”",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "250-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search4",
+              "start_idx": 548,
+              "end_idx": 567,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([stripe.com](https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Passkeys, a faster more secure way to log in to the ...",
+                  "url": "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+                  "pub_date": 1716188400.0,
+                  "snippet": "May 20, 2024 — Creating a passkey is easy: log in to the Stripe Dashboard, go to profile settings, and click “Add a passkey.” Your browser will take you ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 568,
+              "end_idx": 569,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 569,
+              "end_idx": 570,
+              "refs": [],
+              "alt": "([Stripe](https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Passkeys, a faster more secure way to log in to the ...",
+                  "url": "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+                  "pub_date": 1716188400.0,
+                  "snippet": "May 20, 2024 — Creating a passkey is easy: log in to the Stripe Dashboard, go to profile settings, and click “Add a passkey.” Your browser will take you ...",
+                  "attribution_segments": [
+                    "250-0",
+                    "250-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Log in with a Google account",
+                      "url": "https://support.stripe.com/questions/log-in-with-a-google-account?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "You can use your Google account to sign up for or log in to Stripe. To log in with a Google account: Go to the Dashboard login page.",
+                      "attribution": "Stripe Support"
+                    },
+                    {
+                      "title": "Web Dashboard | Stripe Documentation",
+                      "url": "https://docs.stripe.com/dashboard/basics?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "You can use the Dashboard to navigate account resources, search transactions, invite team members, monitor your integration, and more. On your keyboard, press ...",
+                      "attribution": "Stripe Docs"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Stripe"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 572,
+              "end_idx": 573,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "If you prefer managing your business on the go, the Stripe Dashboard mobile app is available for both iOS and Android.",
+              "start_idx": 573,
+              "end_idx": 691,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "If you prefer managing your business on the go, the Stripe Dashboard mobile app is available for both iOS and Android.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "570-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 691,
+              "end_idx": 692,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 693,
+              "end_idx": 694,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It allows you to monitor revenue, accept payments, issue refunds, and receive real-time notifications.",
+              "start_idx": 694,
+              "end_idx": 796,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It allows you to monitor revenue, accept payments, issue refunds, and receive real-time notifications.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "570-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 796,
+              "end_idx": 797,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 798,
+              "end_idx": 799,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "You can download it from the [App Store](https://apps.apple.com/app/stripe-dashboard/id123456789) or [Google Play](https://play.google.com/store/apps/details?id=com.stripe.android.dashboard)",
+              "start_idx": 799,
+              "end_idx": 989,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "You can download it from the [App Store](https://apps.apple.com/app/stripe-dashboard/id123456789) or [Google Play](https://play.google.com/store/apps/details?id=com.stripe.android.dashboard)",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "570-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 990,
+              "end_idx": 1009,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Stripe Dashboard - Apps on Google Play",
+                  "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Run your business on the go with the Stripe Dashboard app. Monitor your Stripe accounts securely in real-time and accept payments anywhere.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1010,
+              "end_idx": 1011,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1011,
+              "end_idx": 1012,
+              "refs": [],
+              "alt": "([Google Play](https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com), [dashboard.stripe.com](https://dashboard.stripe.com/login?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Stripe Dashboard - Apps on Google Play",
+                  "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Run your business on the go with the Stripe Dashboard app. Monitor your Stripe accounts securely in real-time and accept payments anywhere.",
+                  "attribution_segments": [
+                    "570-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Stripe Dashboard mobile app - Stripe Documentation",
+                      "url": "https://docs.stripe.com/dashboard/mobile?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": null,
+                      "attribution": "Stripe Docs"
+                    },
+                    {
+                      "title": "Web Dashboard | Stripe Documentation",
+                      "url": "https://docs.stripe.com/dashboard/basics?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "You can use the Dashboard to navigate account resources, search transactions, invite team members, monitor your integration, and more. On your keyboard, press ...",
+                      "attribution": "Stripe Docs"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Google Play"
+                },
+                {
+                  "title": "Stripe Login | Sign in to the Stripe Dashboard",
+                  "url": "https://dashboard.stripe.com/login?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sign in to the Stripe Dashboard to manage business payments and operations in your account. Manage payments and refunds, respond to disputes and more.",
+                  "attribution_segments": [
+                    "570-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Stripe Dashboard",
+                      "url": "https://support.stripe.com/topics/dashboard?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Stripe Dashboard is the UI for managing, configuring, and operating your Stripe account. Use it to manage payments and refunds, respond to disputes, ...",
+                      "attribution": "Stripe Support"
+                    },
+                    {
+                      "title": "Stripe Dashboard - Apps on Google Play",
+                      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Run your business on the go with the Stripe Dashboard app. Monitor your Stripe accounts securely in real-time and accept payments anywhere.",
+                      "attribution": "Google Play"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "dashboard.stripe.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1014,
+              "end_idx": 1015,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "For new users, you can create a Stripe account at [dashboard.stripe.com/register](https://dashboard.stripe.com/register) and start accepting payments within minutes",
+              "start_idx": 1015,
+              "end_idx": 1179,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "For new users, you can create a Stripe account at [dashboard.stripe.com/register](https://dashboard.stripe.com/register) and start accepting payments within minutes",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1012-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "citeturn0search7",
+              "start_idx": 1180,
+              "end_idx": 1199,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([dashboard.stripe.com](https://dashboard.stripe.com/register?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Sign Up and Create a Stripe Account",
+                  "url": "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sign up to quickly create a new Stripe account today and get started accepting payments in minutes.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1200,
+              "end_idx": 1201,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1201,
+              "end_idx": 1202,
+              "refs": [],
+              "alt": "([dashboard.stripe.com](https://dashboard.stripe.com/register?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Sign Up and Create a Stripe Account",
+                  "url": "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Sign up to quickly create a new Stripe account today and get started accepting payments in minutes.",
+                  "attribution_segments": [
+                    "1012-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Stripe Payments | Features and Process",
+                      "url": "https://stripe.com/payments/features?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Accept mobile payments without writing any code using our native Stripe Dashboard app for iOS and Android, which supports contactless payments, payment links, ...",
+                      "attribution": "Stripe"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "dashboard.stripe.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 1202,
+              "end_idx": 1202,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Passkeys, a faster more secure way to log in to the ...",
+                  "url": "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+                  "attribution": "Stripe"
+                },
+                {
+                  "title": "Stripe Dashboard - Apps on Google Play",
+                  "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+                  "attribution": "Google Play"
+                },
+                {
+                  "title": "Sign Up and Create a Stripe Account",
+                  "url": "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+                  "attribution": "dashboard.stripe.com"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 106,
+              "end_ix": 107,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 108,
+              "end_ix": 109,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 248,
+              "end_ix": 249,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 249,
+              "end_ix": 250,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 252,
+              "end_ix": 253,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 319,
+              "end_ix": 320,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 321,
+              "end_ix": 322,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 458,
+              "end_ix": 459,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 460,
+              "end_ix": 461,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 548,
+              "end_ix": 567,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 568,
+              "end_ix": 569,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 569,
+              "end_ix": 570,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 572,
+              "end_ix": 573,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 691,
+              "end_ix": 692,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 693,
+              "end_ix": 694,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 796,
+              "end_ix": 797,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 798,
+              "end_ix": 799,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 990,
+              "end_ix": 1009,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1010,
+              "end_ix": 1011,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1011,
+              "end_ix": 1012,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1014,
+              "end_ix": 1015,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1180,
+              "end_ix": 1199,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1200,
+              "end_ix": 1201,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1201,
+              "end_ix": 1202,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1202,
+              "end_ix": 1202,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c899e44884b860-DFW",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "c9f269ee-f926-452b-8d03-adf8a17c257c",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c9f269ee-f926-452b-8d03-adf8a17c257c",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "f7b683d6-692f-41cb-94c1-6fa43a9a6043",
+  "plugin_ids": null,
+  "conversation_id": "68977620-7958-8324-a902-e29a8f2f6b86",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://docs.stripe.com/dashboard/basics?utm_source=chatgpt.com",
+    "https://support.stripe.com/questions/log-in-with-a-google-account?utm_source=chatgpt.com",
+    "https://dashboard.stripe.com/dashboard",
+    "https://dashboard.stripe.com/register?utm_source=chatgpt.com",
+    "https://dashboard.stripe.com/login?utm_source=chatgpt.com",
+    "https://support.stripe.com/topics/dashboard?utm_source=chatgpt.com",
+    "https://docs.stripe.com/dashboard/mobile?utm_source=chatgpt.com",
+    "https://stripe.com/blog/passkeys-a-faster-more-secure-way-to-log-in-to-the-stripe-dashboard?utm_source=chatgpt.com",
+    "https://play.google.com/store/apps/details?hl=en_US&id=com.stripe.android.dashboard&utm_source=chatgpt.com",
+    "https://stripe.com/payments/features?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,2189 @@
+{
+  "title": "Clay AI platform",
+  "create_time": 1754586923.148858,
+  "update_time": 1754586938.906068,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "40e85759-974f-4739-b336-8d1e9b46176b"
+      ]
+    },
+    "40e85759-974f-4739-b336-8d1e9b46176b": {
+      "id": "40e85759-974f-4739-b336-8d1e9b46176b",
+      "message": {
+        "id": "40e85759-974f-4739-b336-8d1e9b46176b",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "ea6c0591-d0dd-4eb8-8960-c63c50a905d6"
+      ]
+    },
+    "ea6c0591-d0dd-4eb8-8960-c63c50a905d6": {
+      "id": "ea6c0591-d0dd-4eb8-8960-c63c50a905d6",
+      "message": {
+        "id": "ea6c0591-d0dd-4eb8-8960-c63c50a905d6",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "40e85759-974f-4739-b336-8d1e9b46176b",
+      "children": [
+        "b37c7249-edca-429b-9ca5-5c3bc7ca2877"
+      ]
+    },
+    "b37c7249-edca-429b-9ca5-5c3bc7ca2877": {
+      "id": "b37c7249-edca-429b-9ca5-5c3bc7ca2877",
+      "message": {
+        "id": "b37c7249-edca-429b-9ca5-5c3bc7ca2877",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586922.869739,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96b86a688f8fd9df-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ea6c0591-d0dd-4eb8-8960-c63c50a905d6",
+      "children": [
+        "adad03d1-9514-4945-905e-f9ffe9a9253d"
+      ]
+    },
+    "adad03d1-9514-4945-905e-f9ffe9a9253d": {
+      "id": "adad03d1-9514-4945-905e-f9ffe9a9253d",
+      "message": {
+        "id": "adad03d1-9514-4945-905e-f9ffe9a9253d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586922.075,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "clay ai"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96b86a688f8fd9df-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b37c7249-edca-429b-9ca5-5c3bc7ca2877",
+      "children": [
+        "cf621fe1-6022-427b-abc0-2ec5fc0c506c"
+      ]
+    },
+    "cf621fe1-6022-427b-abc0-2ec5fc0c506c": {
+      "id": "cf621fe1-6022-427b-abc0-2ec5fc0c506c",
+      "message": {
+        "id": "cf621fe1-6022-427b-abc0-2ec5fc0c506c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754586922.9443235,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"clay ai\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_paid_v1_merge_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96b86a688f8fd9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "adad03d1-9514-4945-905e-f9ffe9a9253d",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "adad03d1-9514-4945-905e-f9ffe9a9253d",
+      "children": [
+        "e3106762-f426-4d3e-bc2c-4b757a4da98e"
+      ]
+    },
+    "e3106762-f426-4d3e-bc2c-4b757a4da98e": {
+      "id": "e3106762-f426-4d3e-bc2c-4b757a4da98e",
+      "message": {
+        "id": "e3106762-f426-4d3e-bc2c-4b757a4da98e",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754586923.0632384,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96b86a688f8fd9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "cf621fe1-6022-427b-abc0-2ec5fc0c506c",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "cf621fe1-6022-427b-abc0-2ec5fc0c506c",
+      "children": [
+        "6c719804-1576-44ef-9626-1f009fdfb923"
+      ]
+    },
+    "6c719804-1576-44ef-9626-1f009fdfb923": {
+      "id": "6c719804-1576-44ef-9626-1f009fdfb923",
+      "message": {
+        "id": "6c719804-1576-44ef-9626-1f009fdfb923",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754586923.063858,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​Clay is an AI-powered go-to-market (GTM) platform designed to streamline and scale personalized outreach for sales and marketing teams. With a recent valuation of $3.1 billion following a $100 million funding round led by CapitalG, Clay is rapidly becoming a key player in the AI-driven sales automation space citeturn0news16.\n\n### What Clay Does\n\nClay integrates over 130 premium data sources and leverages AI to automate various aspects of the sales process:\n\n- **Data Enrichment**: Automatically gather and update contact and company information from multiple sources, ensuring your CRM data is accurate and comprehensive.\n- **Lead Scoring and Segmentation**: Use AI to prioritize leads based on custom criteria, helping teams focus on high-potential prospects.\n- **Personalized Outreach**: Generate tailored email messages at scale using AI, incorporating specific details about each lead to increase engagement rates.\n- **Workflow Automation**: Automate repetitive tasks such as data entry, follow-ups, and lead nurturing sequences, freeing up time for strategic activities.\n\n### Key Features\n\n- **AI Message Writer**: Crafts personalized emails using data points like job titles, company missions, and recent news, integrating seamlessly with tools like Smartlead and Salesloft for campaign execution citeturn0search0.\n- **Claygent**: An AI web scraper that extracts unstructured data from websites, such as identifying if a company offers free trials or has SOC-II compliance citeturn0search5.\n- **Use AI Integration**: Allows users to automate tasks like content creation, data enrichment, and web research using AI models like GPT, Claude, or Gemini citeturn0search7.\n\n### Use Cases\n\n- **CRM Enrichment**: Automatically update and maintain CRM records with the latest information.\n- **Target Account List Building**: Identify and compile lists of potential leads based on specific criteria.\n- **Inbound Lead Scoring**: Evaluate and prioritize incoming leads to focus on those most likely to convert.\n- **Signal-Based Outreach**: Trigger outreach campaigns based on specific signals like job changes or company news citeturn0search1.\n\n### Getting Started\n\nClay offers a 14-day free trial with access to its core features, allowing teams to explore its capabilities without immediate commitment citeturn0search0.\n\nIf you're interested in exploring Clay further or need assistance with specific features, feel free to ask! "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_6894df29d870800480be12fbb92f44b6",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "clay.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                  "title": "Clay AI message writer: personalize outbound to each lead ...",
+                  "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                  "title": "What common use cases can I accomplish in Clay? - FAQ",
+                  "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/?utm_source=chatgpt.com",
+                  "title": "Clay | Go to market with unique data—and the ability to act on it",
+                  "snippet": "Access 100+ premium data sources and AI research agents in one platform, then automate growth workflows to turn insights into revenue.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com",
+                  "title": "How To Use AI for Sales—Everything You Need To Know",
+                  "snippet": "Nov 6, 2024 — AI Use Cases for Sales · Advancing data enrichment and analysis · Sales forecasting · Generating and scoring leads · Automating sales pitches and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+                  "title": "What can Clay do with AI? - FAQ | Clay.com",
+                  "snippet": "What can Clay do with AI? · Research unstructured data on the web: Claygent, our AI web scraper, can take a list of domains and ask it any question you want.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com",
+                  "title": "Use AI | Documentation | Clay University",
+                  "snippet": "The Use AI feature in Clay allows users to automate tasks like content creation, data enrichment, and web research using GPT, Claude, or Gemini AI models.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/university/lesson/11-ai-prompts-to-automate-prospect-research-with-claygent-automated-outbound?utm_source=chatgpt.com",
+                  "title": "11 AI Prompts to Automate Prospect Research with Claygent",
+                  "snippet": "This guide is your step-by-step roadmap to automate your prospecting research on both an account and personal level using the Use AI (ChatGPT) integration.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.clay.com/blog-category/case-studies?utm_source=chatgpt.com",
+                  "title": "Case Studies - The GTM with Clay Blog",
+                  "snippet": "How Verkada's growth team uses Clay to launch targeted ABM campaigns across LinkedIn, email, and direct mail. Verkada is a cloud-based enterprise security ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "clay.earth",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://clay.earth/?utm_source=chatgpt.com",
+                  "title": "Clay - Be more thoughtful with the people in your network.",
+                  "snippet": "Clay is a beautiful rolodex and CRM for iPhone, Mac, Windows, and web, built automatically to help you manage your personal and professional relationships.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "thedigitalbloom.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://thedigitalbloom.com/learn/clay-ai-templates/?utm_source=chatgpt.com",
+                  "title": "Clay AI Templates: 5 Practices for Personalized Outreach",
+                  "snippet": "Jul 25, 2024 — Clay's AI messaging tool can help you craft 1-1 personalized messages to any prospect – and it can do this for your entire contact list, not ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Predictable Growth Agency"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "youtube.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/watch?v=11QnVNu5h1g&utm_source=chatgpt.com",
+                  "title": "INSANE Personalized AI Lead Generation? Get Started With ...",
+                  "snippet": "Clay pulls from over 50 plus data sources combined with web scraping and AI to make really hyper-personalized targeted campaigns.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.youtube.com/playlist?list=PLOk1iliTgMrWO3f2PnGxFY9ed-3ld1jBd&utm_source=chatgpt.com",
+                  "title": "Coolest Clay Use Cases",
+                  "snippet": "Coolest Clay Use Cases. Home. Shorts ... How to use AI to Hyper-Personalize Sales Outreach at Scale | Clay x OpenAI.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "YouTube"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "gocustomer.ai",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+                  "title": "Clay Review: AI Tool That's Changing How You Win More ...",
+                  "snippet": "Oct 10, 2024 — The AI email builder allows your sales and marketing teams to send personalized emails at scale without spending hours drafting each message.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "gocustomer.ai"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "smartlead.ai",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+                  "title": "AI Messaging with Clay-Smartlead: Outreach 5X Faster in ...",
+                  "snippet": "Dec 8, 2023 — Learn all about AI Email Messaging with Clay and how you can send your AI-generated cold emails at Smartlead and scale your outreach 5X ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "SmartLead"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "bardeen.ai",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+                  "title": "How to Use Clay App: A Beginner's Step-by-Step Guide",
+                  "snippet": "Aug 6, 2024 — You'll learn how to set up sequences, create templates, and use AI to generate personalized messages at scale. Building Workflows and ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 13
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Bardeen"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/Emailmarketing/comments/1b8cuy6/how_does_claycom_works_what_are_the_alternatives/?utm_source=chatgpt.com",
+                  "title": "How does clay.com works? What are the alternatives?",
+                  "snippet": "I'm building a Clay alternative (cheaper, more automated): prospect enrichment, AI message personalization, pipeline builder. We've recently ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 15
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://thedigitalbloom.com/learn/clay-ai-templates/?utm_source=chatgpt.com",
+            "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+            "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+            "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+            "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+            "https://www.clay.com/?utm_source=chatgpt.com",
+            "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+            "https://clay.earth/?utm_source=chatgpt.com",
+            "https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com",
+            "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+            "https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com",
+            "https://www.clay.com/blog-category/case-studies?utm_source=chatgpt.com",
+            "https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://clay.app?utm_source=chatgpt.com",
+                "https://clay.earth?utm_source=chatgpt.com",
+                "https://www.clay.com?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "Clay - Uplevel your data enrichment. Scale personalized ...",
+                  "subtitle": "clay.com",
+                  "domain": "clay.com",
+                  "url": "https://www.clay.com?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "Clay: reshape your mental health",
+                  "subtitle": "clay.app",
+                  "domain": "clay.app",
+                  "url": "https://clay.app?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "clay.app"
+                },
+                {
+                  "title": "Clay - Be more thoughtful with the people in your network.",
+                  "subtitle": "clay.earth",
+                  "domain": "clay.earth",
+                  "url": "https://clay.earth?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "Clay"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Clay is an AI-powered go-to-market (GTM) platform designed to streamline and scale personalized outreach for sales and marketing teams.",
+              "start_idx": 2,
+              "end_idx": 137,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Clay is an AI-powered go-to-market (GTM) platform designed to streamline and scale personalized outreach for sales and marketing teams.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 137,
+              "end_idx": 138,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 139,
+              "end_idx": 140,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "With a recent valuation of $3.1 billion following a $100 million funding round led by CapitalG, Clay is rapidly becoming a key player in the AI-driven sales automation space",
+              "start_idx": 140,
+              "end_idx": 313,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "With a recent valuation of $3.1 billion following a $100 million funding round led by CapitalG, Clay is rapidly becoming a key player in the AI-driven sales automation space",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 313,
+              "end_idx": 314,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0news16",
+              "start_idx": 315,
+              "end_idx": 333,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([reuters.com](https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Clay valued at $3.1 billion in latest fundraise as AI continues to run hot",
+                  "url": "https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com",
+                  "pub_date": 1754402360.0,
+                  "snippet": "AI startup Clay has seen its valuation more than double to $3.1 billion following a $100 million funding round led by CapitalG, Alphabet's independent growth fund. Just three months earlier, Clay was valued at $1.5 billion during an employee tender offer. The company's rapid rise illustrates the continued investor enthusiasm for artificial intelligence, which is seen as a key driver for productivity and cost reduction across industries. This surge in interest has bolstered overall dealmaking activity, reaching its highest levels since the pandemic-era peak in 2021. Clay, founded in 2017, offers an AI-powered go-to-market (GTM) platform designed to enable personalized outreach at scale. The new funding will be used to accelerate product development. Other returning investors include Sequoia, Meritech Capital, and First Round Capital. The recent trend also saw fintech AI startup Ramp experience a 41% valuation jump last week.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "news",
+                      "ref_index": 16
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 334,
+              "end_idx": 335,
+              "refs": [],
+              "alt": "([Reuters](https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clay valued at $3.1 billion in latest fundraise as AI continues to run hot",
+                  "url": "https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com",
+                  "pub_date": 1754402360.0,
+                  "snippet": "AI startup Clay's valuation more than doubled to $3.1 billion in the latest funding round, as investors continue to pour money into artificial intelligence companies. The company raised $100 million...",
+                  "attribution_segments": [
+                    "0-0",
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clay Review: AI Tool That's Changing How You Win More ...",
+                      "url": "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+                      "pub_date": 1728586800.0,
+                      "snippet": "Oct 10, 2024 — The AI email builder allows your sales and marketing teams to send personalized emails at scale without spending hours drafting each message.",
+                      "attribution": "gocustomer.ai"
+                    },
+                    {
+                      "title": "Clay | Go to market with unique data—and the ability to act on it",
+                      "url": "https://www.clay.com/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Access 100+ premium data sources and AI research agents in one platform, then automate growth workflows to turn insights into revenue.",
+                      "attribution": "Clay"
+                    },
+                    {
+                      "title": "Clay AI message writer: personalize outbound to each lead ...",
+                      "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                      "attribution": "Clay"
+                    },
+                    {
+                      "title": "Clay AI Templates: 5 Practices for Personalized Outreach",
+                      "url": "https://thedigitalbloom.com/learn/clay-ai-templates/?utm_source=chatgpt.com",
+                      "pub_date": 1721911155.0,
+                      "snippet": "Jul 25, 2024 — Clay's AI messaging tool can help you craft 1-1 personalized messages to any prospect – and it can do this for your entire contact list, not ...",
+                      "attribution": "Predictable Growth Agency"
+                    },
+                    {
+                      "title": "Case Studies - The GTM with Clay Blog",
+                      "url": "https://www.clay.com/blog-category/case-studies?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "How Verkada's growth team uses Clay to launch targeted ABM campaigns across LinkedIn, email, and direct mail. Verkada is a cloud-based enterprise security ...",
+                      "attribution": "Clay"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "news",
+                      "ref_index": 16
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 14
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Reuters"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 357,
+              "end_idx": 358,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Clay integrates over 130 premium data sources and leverages AI to automate various aspects of the sales process:",
+              "start_idx": 358,
+              "end_idx": 470,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Clay integrates over 130 premium data sources and leverages AI to automate various aspects of the sales process:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "335-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 470,
+              "end_idx": 471,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 471,
+              "end_idx": 472,
+              "refs": [],
+              "alt": "([Clay](https://www.clay.com/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clay | Go to market with unique data—and the ability to act on it",
+                  "url": "https://www.clay.com/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Access 100+ premium data sources and AI research agents in one platform, then automate growth workflows to turn insights into revenue.",
+                  "attribution_segments": [
+                    "335-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 497,
+              "end_idx": 498,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Automatically gather and update contact and company information from multiple sources, ensuring your CRM data is accurate and comprehensive.",
+              "start_idx": 498,
+              "end_idx": 638,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Automatically gather and update contact and company information from multiple sources, ensuring your CRM data is accurate and comprehensive.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "472-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 638,
+              "end_idx": 639,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 677,
+              "end_idx": 678,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Use AI to prioritize leads based on custom criteria, helping teams focus on high-potential prospects.",
+              "start_idx": 678,
+              "end_idx": 779,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Use AI to prioritize leads based on custom criteria, helping teams focus on high-potential prospects.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "472-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 779,
+              "end_idx": 780,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 810,
+              "end_idx": 811,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Generate tailored email messages at scale using AI, incorporating specific details about each lead to increase engagement rates.",
+              "start_idx": 811,
+              "end_idx": 939,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Generate tailored email messages at scale using AI, incorporating specific details about each lead to increase engagement rates.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "472-5",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 939,
+              "end_idx": 940,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 968,
+              "end_idx": 969,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Automate repetitive tasks such as data entry, follow-ups, and lead nurturing sequences, freeing up time for strategic activities.",
+              "start_idx": 969,
+              "end_idx": 1098,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Automate repetitive tasks such as data entry, follow-ups, and lead nurturing sequences, freeing up time for strategic activities.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "472-7",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1098,
+              "end_idx": 1099,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1099,
+              "end_idx": 1100,
+              "refs": [],
+              "alt": "([Bardeen](https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com), [Clay](https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com), [gocustomer.ai](https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "How to Use Clay App: A Beginner's Step-by-Step Guide",
+                  "url": "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+                  "pub_date": 1722902400.0,
+                  "snippet": "Aug 6, 2024 — You'll learn how to set up sequences, create templates, and use AI to generate personalized messages at scale. Building Workflows and ...",
+                  "attribution_segments": [
+                    "472-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Bardeen"
+                },
+                {
+                  "title": "What common use cases can I accomplish in Clay? - FAQ",
+                  "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                  "attribution_segments": [
+                    "472-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "How To Use AI for Sales—Everything You Need To Know",
+                      "url": "https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Nov 6, 2024 — AI Use Cases for Sales · Advancing data enrichment and analysis · Sales forecasting · Generating and scoring leads · Automating sales pitches and ...",
+                      "attribution": "Clay"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "Clay Review: AI Tool That's Changing How You Win More ...",
+                  "url": "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+                  "pub_date": 1728586800.0,
+                  "snippet": "Oct 10, 2024 — The AI email builder allows your sales and marketing teams to send personalized emails at scale without spending hours drafting each message.",
+                  "attribution_segments": [
+                    "472-5"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clay AI message writer: personalize outbound to each lead ...",
+                      "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                      "attribution": "Clay"
+                    },
+                    {
+                      "title": "AI Messaging with Clay-Smartlead: Outreach 5X Faster in ...",
+                      "url": "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+                      "pub_date": 1714986024.0,
+                      "snippet": "Dec 8, 2023 — Learn all about AI Email Messaging with Clay and how you can send your AI-generated cold emails at Smartlead and scale your outreach 5X ...",
+                      "attribution": "SmartLead"
+                    },
+                    {
+                      "title": "What can Clay do with AI? - FAQ | Clay.com",
+                      "url": "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "What can Clay do with AI? · Research unstructured data on the web: Claygent, our AI web scraper, can take a list of domains and ask it any question you want.",
+                      "attribution": "Clay"
+                    },
+                    {
+                      "title": "How to Use Clay App: A Beginner's Step-by-Step Guide",
+                      "url": "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+                      "pub_date": 1722902400.0,
+                      "snippet": "Aug 6, 2024 — You'll learn how to set up sequences, create templates, and use AI to generate personalized messages at scale. Building Workflows and ...",
+                      "attribution": "Bardeen"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 13
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "gocustomer.ai"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1145,
+              "end_idx": 1146,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Crafts personalized emails using data points like job titles, company missions, and recent news, integrating seamlessly with tools like Smartlead and Salesloft for campaign execution",
+              "start_idx": 1146,
+              "end_idx": 1328,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Crafts personalized emails using data points like job titles, company missions, and recent news, integrating seamlessly with tools like Smartlead and Salesloft for campaign execution",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1100-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1328,
+              "end_idx": 1329,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search0",
+              "start_idx": 1330,
+              "end_idx": 1349,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([clay.com](https://www.clay.com/ai-messaging?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Clay AI message writer: personalize outbound to each lead ...",
+                  "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1367,
+              "end_idx": 1368,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "An AI web scraper that extracts unstructured data from websites, such as identifying if a company offers free trials or has SOC-II compliance",
+              "start_idx": 1368,
+              "end_idx": 1509,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "An AI web scraper that extracts unstructured data from websites, such as identifying if a company offers free trials or has SOC-II compliance",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1100-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1509,
+              "end_idx": 1510,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search5",
+              "start_idx": 1511,
+              "end_idx": 1530,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([clay.com](https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "What can Clay do with AI? - FAQ | Clay.com",
+                  "url": "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "What can Clay do with AI? · Research unstructured data on the web: Claygent, our AI web scraper, can take a list of domains and ask it any question you want.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1558,
+              "end_idx": 1559,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Allows users to automate tasks like content creation, data enrichment, and web research using AI models like GPT, Claude, or Gemini",
+              "start_idx": 1559,
+              "end_idx": 1690,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Allows users to automate tasks like content creation, data enrichment, and web research using AI models like GPT, Claude, or Gemini",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1100-6",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1690,
+              "end_idx": 1691,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search7",
+              "start_idx": 1692,
+              "end_idx": 1711,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([clay.com](https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Use AI | Documentation | Clay University",
+                  "url": "https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Use AI feature in Clay allows users to automate tasks like content creation, data enrichment, and web research using GPT, Claude, or Gemini AI models.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1712,
+              "end_idx": 1713,
+              "refs": [],
+              "alt": "([Clay](https://www.clay.com/ai-messaging?utm_source=chatgpt.com), [Clay](https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com), [Clay](https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clay AI message writer: personalize outbound to each lead ...",
+                  "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                  "attribution_segments": [
+                    "1100-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clay Review: AI Tool That's Changing How You Win More ...",
+                      "url": "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+                      "pub_date": 1728586800.0,
+                      "snippet": "Oct 10, 2024 — The AI email builder allows your sales and marketing teams to send personalized emails at scale without spending hours drafting each message.",
+                      "attribution": "gocustomer.ai"
+                    },
+                    {
+                      "title": "AI Messaging with Clay-Smartlead: Outreach 5X Faster in ...",
+                      "url": "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+                      "pub_date": 1714986024.0,
+                      "snippet": "Dec 8, 2023 — Learn all about AI Email Messaging with Clay and how you can send your AI-generated cold emails at Smartlead and scale your outreach 5X ...",
+                      "attribution": "SmartLead"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "What can Clay do with AI? - FAQ | Clay.com",
+                  "url": "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "What can Clay do with AI? · Research unstructured data on the web: Claygent, our AI web scraper, can take a list of domains and ask it any question you want.",
+                  "attribution_segments": [
+                    "1100-4"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "Use AI | Documentation | Clay University",
+                  "url": "https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Use AI feature in Clay allows users to automate tasks like content creation, data enrichment, and web research using GPT, Claude, or Gemini AI models.",
+                  "attribution_segments": [
+                    "1100-6"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1752,
+              "end_idx": 1753,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Automatically update and maintain CRM records with the latest information.",
+              "start_idx": 1753,
+              "end_idx": 1827,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Automatically update and maintain CRM records with the latest information.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1713-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1827,
+              "end_idx": 1828,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1865,
+              "end_idx": 1866,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Identify and compile lists of potential leads based on specific criteria.",
+              "start_idx": 1866,
+              "end_idx": 1939,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Identify and compile lists of potential leads based on specific criteria.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1713-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1939,
+              "end_idx": 1940,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1969,
+              "end_idx": 1970,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Evaluate and prioritize incoming leads to focus on those most likely to convert.",
+              "start_idx": 1970,
+              "end_idx": 2050,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Evaluate and prioritize incoming leads to focus on those most likely to convert.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1713-6",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2050,
+              "end_idx": 2051,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2081,
+              "end_idx": 2082,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Trigger outreach campaigns based on specific signals like job changes or company news",
+              "start_idx": 2082,
+              "end_idx": 2167,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Trigger outreach campaigns based on specific signals like job changes or company news",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1713-8",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2167,
+              "end_idx": 2168,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search1",
+              "start_idx": 2169,
+              "end_idx": 2188,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([clay.com](https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "What common use cases can I accomplish in Clay? - FAQ",
+                  "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2189,
+              "end_idx": 2190,
+              "refs": [],
+              "alt": "([Clay](https://clay.earth/?utm_source=chatgpt.com), [Clay](https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com), [Clay](https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com), [SmartLead](https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Clay - Be more thoughtful with the people in your network.",
+                  "url": "https://clay.earth/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clay is a beautiful rolodex and CRM for iPhone, Mac, Windows, and web, built automatically to help you manage your personal and professional relationships.",
+                  "attribution_segments": [
+                    "1713-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "What common use cases can I accomplish in Clay? - FAQ",
+                      "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                      "attribution": "Clay"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "What common use cases can I accomplish in Clay? - FAQ",
+                  "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                  "attribution_segments": [
+                    "1713-4"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "How To Use AI for Sales—Everything You Need To Know",
+                  "url": "https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Nov 6, 2024 — AI Use Cases for Sales · Advancing data enrichment and analysis · Sales forecasting · Generating and scoring leads · Automating sales pitches and ...",
+                  "attribution_segments": [
+                    "1713-6"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "AI Messaging with Clay-Smartlead: Outreach 5X Faster in ...",
+                  "url": "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+                  "pub_date": 1714986024.0,
+                  "snippet": "Dec 8, 2023 — Learn all about AI Email Messaging with Clay and how you can send your AI-generated cold emails at Smartlead and scale your outreach 5X ...",
+                  "attribution_segments": [
+                    "1713-8"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Clay AI Templates: 5 Practices for Personalized Outreach",
+                      "url": "https://thedigitalbloom.com/learn/clay-ai-templates/?utm_source=chatgpt.com",
+                      "pub_date": 1721911155.0,
+                      "snippet": "Jul 25, 2024 — Clay's AI messaging tool can help you craft 1-1 personalized messages to any prospect – and it can do this for your entire contact list, not ...",
+                      "attribution": "Predictable Growth Agency"
+                    },
+                    {
+                      "title": "What common use cases can I accomplish in Clay? - FAQ",
+                      "url": "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Clay can build lists, enrich data, use AI for research, and automate lead generation, CRM enrichment, and inbound lead scoring.",
+                      "attribution": "Clay"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "SmartLead"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2213,
+              "end_idx": 2214,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Clay offers a 14-day free trial with access to its core features, allowing teams to explore its capabilities without immediate commitment",
+              "start_idx": 2214,
+              "end_idx": 2351,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Clay offers a 14-day free trial with access to its core features, allowing teams to explore its capabilities without immediate commitment",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "2190-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2351,
+              "end_idx": 2352,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search0",
+              "start_idx": 2353,
+              "end_idx": 2372,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([clay.com](https://www.clay.com/ai-messaging?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Clay AI message writer: personalize outbound to each lead ...",
+                  "url": "https://www.clay.com/ai-messaging?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Use Clay's AI message drafter to write personalized emails that resonate with your prospects & book more meetings.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2373,
+              "end_idx": 2374,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2483,
+              "end_idx": 2483,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Clay valued at $3.1 billion in latest fundraise as AI continues to run hot",
+                  "url": "https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com",
+                  "attribution": "Reuters"
+                },
+                {
+                  "title": "Clay | Go to market with unique data—and the ability to act on it",
+                  "url": "https://www.clay.com/?utm_source=chatgpt.com",
+                  "attribution": "Clay"
+                },
+                {
+                  "title": "How to Use Clay App: A Beginner's Step-by-Step Guide",
+                  "url": "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+                  "attribution": "Bardeen"
+                },
+                {
+                  "title": "Clay Review: AI Tool That's Changing How You Win More ...",
+                  "url": "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+                  "attribution": "gocustomer.ai"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 137,
+              "end_ix": 138,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 139,
+              "end_ix": 140,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 313,
+              "end_ix": 314,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 315,
+              "end_ix": 333,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 334,
+              "end_ix": 335,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 357,
+              "end_ix": 358,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 470,
+              "end_ix": 471,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 471,
+              "end_ix": 472,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 497,
+              "end_ix": 498,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 638,
+              "end_ix": 639,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 677,
+              "end_ix": 678,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 779,
+              "end_ix": 780,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 810,
+              "end_ix": 811,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 939,
+              "end_ix": 940,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 968,
+              "end_ix": 969,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1098,
+              "end_ix": 1099,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1099,
+              "end_ix": 1100,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1145,
+              "end_ix": 1146,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1328,
+              "end_ix": 1329,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1330,
+              "end_ix": 1349,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1367,
+              "end_ix": 1368,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1509,
+              "end_ix": 1510,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1511,
+              "end_ix": 1530,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1558,
+              "end_ix": 1559,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1690,
+              "end_ix": 1691,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1692,
+              "end_ix": 1711,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1712,
+              "end_ix": 1713,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1752,
+              "end_ix": 1753,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1827,
+              "end_ix": 1828,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1865,
+              "end_ix": 1866,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1939,
+              "end_ix": 1940,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1969,
+              "end_ix": 1970,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2050,
+              "end_ix": 2051,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2081,
+              "end_ix": 2082,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2167,
+              "end_ix": 2168,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2169,
+              "end_ix": 2188,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2189,
+              "end_ix": 2190,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2213,
+              "end_ix": 2214,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2351,
+              "end_ix": 2352,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2353,
+              "end_ix": 2372,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2373,
+              "end_ix": 2374,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2483,
+              "end_ix": 2483,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96b86a688f8fd9df-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "e3106762-f426-4d3e-bc2c-4b757a4da98e",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e3106762-f426-4d3e-bc2c-4b757a4da98e",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "6c719804-1576-44ef-9626-1f009fdfb923",
+  "plugin_ids": null,
+  "conversation_id": "6894df2a-67f8-8326-8140-d8b87250192a",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.smartlead.ai/blog/ai-messaging-with-clay-smartlead?utm_source=chatgpt.com",
+    "https://www.reuters.com/technology/clay-valued-31-billion-latest-fundraise-ai-continues-run-hot-2025-08-05/?utm_source=chatgpt.com",
+    "https://clay.earth/?utm_source=chatgpt.com",
+    "https://www.clay.com/blog/how-to-use-ai-in-sales?utm_source=chatgpt.com",
+    "https://www.clay.com/faq/what-common-use-cases-can-i-accomplish-in-clay?utm_source=chatgpt.com",
+    "https://www.clay.com/?utm_source=chatgpt.com",
+    "https://www.clay.com/university/guide/use-ai-integration-overview?utm_source=chatgpt.com",
+    "https://www.clay.com/faq/what-can-clay-do-with-ai?utm_source=chatgpt.com",
+    "https://thedigitalbloom.com/learn/clay-ai-templates/?utm_source=chatgpt.com",
+    "https://www.gocustomer.ai/blog/clay-review?utm_source=chatgpt.com",
+    "https://www.bardeen.ai/answers/how-to-use-clay-app?utm_source=chatgpt.com",
+    "https://www.clay.com/blog-category/case-studies?utm_source=chatgpt.com",
+    "https://www.clay.com/ai-messaging?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-4o",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [
+    "gcontacts",
+    "gmail",
+    "gcal"
+  ],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,2447 @@
+{
+  "title": "TanStack Query Overview",
+  "create_time": 1754766230.529792,
+  "update_time": 1754766248.62134,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "58f9818c-4cf7-421c-bbcb-0b3bbee3f2e3"
+      ]
+    },
+    "58f9818c-4cf7-421c-bbcb-0b3bbee3f2e3": {
+      "id": "58f9818c-4cf7-421c-bbcb-0b3bbee3f2e3",
+      "message": {
+        "id": "58f9818c-4cf7-421c-bbcb-0b3bbee3f2e3",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "92fa668a-6541-4570-a7fe-981bebdb598d"
+      ]
+    },
+    "92fa668a-6541-4570-a7fe-981bebdb598d": {
+      "id": "92fa668a-6541-4570-a7fe-981bebdb598d",
+      "message": {
+        "id": "92fa668a-6541-4570-a7fe-981bebdb598d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "58f9818c-4cf7-421c-bbcb-0b3bbee3f2e3",
+      "children": [
+        "e4d6bc53-035e-4a54-b6e1-e77c2a82c283"
+      ]
+    },
+    "e4d6bc53-035e-4a54-b6e1-e77c2a82c283": {
+      "id": "e4d6bc53-035e-4a54-b6e1-e77c2a82c283",
+      "message": {
+        "id": "e4d6bc53-035e-4a54-b6e1-e77c2a82c283",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754766229.695,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "tanstack query"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96c9840849c39e70-SJC",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "92fa668a-6541-4570-a7fe-981bebdb598d",
+      "children": [
+        "fdd5b327-d8b0-4e0f-b84a-456256092b94"
+      ]
+    },
+    "fdd5b327-d8b0-4e0f-b84a-456256092b94": {
+      "id": "fdd5b327-d8b0-4e0f-b84a-456256092b94",
+      "message": {
+        "id": "fdd5b327-d8b0-4e0f-b84a-456256092b94",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754766230.3020322,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"tanstack query\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c9840849c39e70-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "e4d6bc53-035e-4a54-b6e1-e77c2a82c283",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "e4d6bc53-035e-4a54-b6e1-e77c2a82c283",
+      "children": [
+        "22562791-6a8b-4df0-a3fb-38e183f3592d"
+      ]
+    },
+    "22562791-6a8b-4df0-a3fb-38e183f3592d": {
+      "id": "22562791-6a8b-4df0-a3fb-38e183f3592d",
+      "message": {
+        "id": "22562791-6a8b-4df0-a3fb-38e183f3592d",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754766230.3719368,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c9840849c39e70-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "fdd5b327-d8b0-4e0f-b84a-456256092b94",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "fdd5b327-d8b0-4e0f-b84a-456256092b94",
+      "children": [
+        "39b1229b-3940-47e7-b862-3adf409aa533"
+      ]
+    },
+    "39b1229b-3940-47e7-b862-3adf409aa533": {
+      "id": "39b1229b-3940-47e7-b862-3adf409aa533",
+      "message": {
+        "id": "39b1229b-3940-47e7-b862-3adf409aa533",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754766230.372627,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​TanStack Query (formerly React Query) is a powerful data-fetching and server-state management library for JavaScript and TypeScript applications. It simplifies the complexities of asynchronous data handling, providing developers with tools to efficiently manage server state in their applications.\n\n---\n\n### 🚀 Why TanStack Query Stands Out\n\n**1. Declarative & Automatic Data Management**  \nTanStack Query allows you to define where to fetch data and how fresh it should be, handling caching, background updates, and stale data management automatically. citeturn0search2\n\n**2. Framework Agnostic**  \nWhile it originated as React Query, TanStack Query now supports multiple frameworks, including Vue, Svelte, Solid, and Angular, making it versatile for various projects. citeturn0search2\n\n**3. Efficient Caching Mechanism**  \nIt employs intelligent caching strategies to minimize redundant network requests, ensuring data is fetched only when necessary. citeturn0search1\n\n**4. Seamless Integration with DevTools**  \nTanStack Query offers dedicated DevTools for monitoring and debugging queries, enhancing the developer experience. citeturn0search2\n\n**5. Optimized for Performance**  \nFeatures like pagination, infinite scrolling, and background synchronization are built-in, allowing for performant and responsive applications. citeturn0search2\n\n---\n\n### 🛠️ Getting Started with TanStack Query\n\n**Installation:**\n\nFor React applications, you can install TanStack Query using npm:\n\n\n```bash\nnpm install @tanstack/react-query\n```\n\n\n**Basic Usage:**\n\nHere's a simple example of fetching data using the `useQuery` hook in a React component:\n\n\n```tsx\nimport { useQuery } from '@tanstack/react-query';\n\nfunction App() {\n  const { data, error, isLoading } = useQuery({\n    queryKey: ['todos'],\n    queryFn: () => fetch('/api/todos').then(res => res.json()),\n  });\n\n  if (isLoading) return 'Loading...';\n  if (error) return 'An error occurred';\n\n  return (\n    <ul>\n      {data.map(todo => (\n        <li key={todo.id}>{todo.title}</li>\n      ))}\n    </ul>\n  );\n}\n```\n\n\nThis example demonstrates how TanStack Query manages the loading state, error handling, and data rendering with minimal boilerplate.\n\n---\n\n### 📚 Learn More\n\nTo dive deeper into TanStack Query and explore its full capabilities, visit the official documentation:\n\n👉 [TanStack Query Documentation](https://tanstack.com/query/latest)\n\nThis resource provides comprehensive guides, API references, and examples to help you effectively integrate TanStack Query into your projects.\n\nIf you have specific questions or need assistance with advanced features like mutations, query invalidation, or server-side rendering, feel free to ask! "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_68979b95ade88004b88f98c0d81a7b46",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "tanstack.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                  "title": "Overview | TanStack Query React Docs",
+                  "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "title": "TanStack Query",
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+                  "title": "Overview | TanStack Query Angular Docs",
+                  "snippet": "TanStack Query allows you to defeat and overcome the tricky challenges and hurdles of server state and control your app data before it starts to control you.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+                  "title": "useQuery | TanStack Query React Docs",
+                  "snippet": "Speakeasy · Want to Skip the Docs? “If you're serious about *really* understanding React Query, there's no better way than with query.gg” —Tanner Linsley.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+                  "title": "TanStack Query React Docs",
+                  "snippet": "A query is a declarative dependency on an asynchronous source of data that is tied to a unique key. A query can be used with any Promise based method (including ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                  "title": "Quick Start | TanStack Query React Docs",
+                  "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+                  "title": "Overview | TanStack Query Vue Docs",
+                  "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://tanstack.com/query/latest/docs/framework/react?utm_source=chatgpt.com",
+                  "title": "TanStack Query React Docs",
+                  "snippet": "TanStack React Query Documentation. Use the menu to select a documentation ... Query, there's no better way than with query.gg” —Tanner Linsley. Learn ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "medium.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Medium"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "github.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                  "title": "TanStack/query",
+                  "snippet": "Visit tanstack.com/query for docs, guides, API and more! Still on React Query v2? No problem! Check out the v2 docs here: https://github.com/TanStack ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "dev.to",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                  "title": "TanStack React Query: Crash Course",
+                  "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "DEV Community"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "npmjs.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+                  "title": "tanstack/react-query",
+                  "snippet": "Hooks for managing, caching and syncing asynchronous and remote data in React. Latest version: 5.84.2, last published: an hour ago.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "npm"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com",
+                  "title": "Do you use Tanstack Query? : r/nextjs",
+                  "snippet": "Tanstack Query helps a lot in client side data fetching. I have used it on the Client side it helps in caching and clean code, as it gives all the state( ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/reactjs/comments/1ktmfpm/finally_wrapped_my_head_around_tanstack_query/?utm_source=chatgpt.com",
+                  "title": "Finally wrapped my head around TanStack Query",
+                  "snippet": "I put together a quick tutorial that walks through the basics with real examples. Would love feedback from folks who are more experienced or also learning it!",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 14
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Reddit"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+            "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+            "https://tanstack.com/query?utm_source=chatgpt.com",
+            "https://github.com/TanStack/query?utm_source=chatgpt.com",
+            "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+            "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+            "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+            "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+            "https://tanstack.com/query/latest/docs/framework/react?utm_source=chatgpt.com",
+            "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+            "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+            "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+            "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                "https://tanstack.com/query/latest?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "TanStack Query",
+                  "subtitle": "tanstack.com",
+                  "domain": "tanstack.com",
+                  "url": "https://tanstack.com/query/latest?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "TanStack"
+                },
+                {
+                  "title": "TanStack/query",
+                  "subtitle": "github.com",
+                  "domain": "github.com",
+                  "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "GitHub"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "TanStack Query (formerly React Query) is a powerful data-fetching and server-state management library for JavaScript and TypeScript applications.",
+              "start_idx": 2,
+              "end_idx": 147,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "TanStack Query (formerly React Query) is a powerful data-fetching and server-state management library for JavaScript and TypeScript applications.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 147,
+              "end_idx": 148,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 149,
+              "end_idx": 150,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It simplifies the complexities of asynchronous data handling, providing developers with tools to efficiently manage server state in their applications.",
+              "start_idx": 150,
+              "end_idx": 301,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It simplifies the complexities of asynchronous data handling, providing developers with tools to efficiently manage server state in their applications.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 301,
+              "end_idx": 302,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 302,
+              "end_idx": 303,
+              "refs": [],
+              "alt": "([GitHub](https://github.com/TanStack/query?utm_source=chatgpt.com), [Medium](https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack/query",
+                  "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Visit tanstack.com/query for docs, guides, API and more! Still on React Query v2? No problem! Check out the v2 docs here: https://github.com/TanStack ...",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Overview | TanStack Query Angular Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query allows you to defeat and overcome the tricky challenges and hurdles of server state and control your app data before it starts to control you.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack React Query: Crash Course",
+                      "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                      "pub_date": 1737219022.0,
+                      "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                      "attribution": "DEV Community"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Vue Docs",
+                      "url": "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                      "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                      "pub_date": 1738314623.54,
+                      "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                      "attribution": "Medium"
+                    },
+                    {
+                      "title": "Do you use Tanstack Query? : r/nextjs",
+                      "url": "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Tanstack Query helps a lot in client side data fetching. I have used it on the Client side it helps in caching and clean code, as it gives all the state( ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "tanstack/react-query",
+                      "url": "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hooks for managing, caching and syncing asynchronous and remote data in React. Latest version: 5.84.2, last published: an hour ago.",
+                      "attribution": "npm"
+                    },
+                    {
+                      "title": "Quick Start | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack Query",
+                      "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/latest/docs/framework/react?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack React Query Documentation. Use the menu to select a documentation ... Query, there's no better way than with query.gg” —Tanner Linsley. Learn ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "A query is a declarative dependency on an asynchronous source of data that is tied to a unique key. A query can be used with any Promise based method (including ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "useQuery | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Speakeasy · Want to Skip the Docs? “If you're serious about *really* understanding React Query, there's no better way than with query.gg” —Tanner Linsley.",
+                      "attribution": "TanStack"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "GitHub"
+                },
+                {
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "pub_date": 1738314623.54,
+                  "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Overview | TanStack Query Angular Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query allows you to defeat and overcome the tricky challenges and hurdles of server state and control your app data before it starts to control you.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack React Query: Crash Course",
+                      "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                      "pub_date": 1737219022.0,
+                      "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                      "attribution": "DEV Community"
+                    },
+                    {
+                      "title": "Overview | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Vue Docs",
+                      "url": "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Medium"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 396,
+              "end_idx": 397,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "TanStack Query allows you to define where to fetch data and how fresh it should be, handling caching, background updates, and stale data management automatically.",
+              "start_idx": 397,
+              "end_idx": 559,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "TanStack Query allows you to define where to fetch data and how fresh it should be, handling caching, background updates, and stale data management automatically.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "303-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 559,
+              "end_idx": 560,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 561,
+              "end_idx": 580,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([tanstack.com](https://tanstack.com/query?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 580,
+              "end_idx": 581,
+              "refs": [],
+              "alt": "([TanStack](https://tanstack.com/query?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "attribution_segments": [
+                    "303-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack React Query: Crash Course",
+                      "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                      "pub_date": 1737219022.0,
+                      "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                      "attribution": "DEV Community"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 611,
+              "end_idx": 612,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "While it originated as React Query, TanStack Query now supports multiple frameworks, including Vue, Svelte, Solid, and Angular, making it versatile for various projects.",
+              "start_idx": 612,
+              "end_idx": 781,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "While it originated as React Query, TanStack Query now supports multiple frameworks, including Vue, Svelte, Solid, and Angular, making it versatile for various projects.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "581-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 781,
+              "end_idx": 782,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 783,
+              "end_idx": 802,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([tanstack.com](https://tanstack.com/query?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 802,
+              "end_idx": 803,
+              "refs": [],
+              "alt": "([Medium](https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "pub_date": 1738314623.54,
+                  "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                  "attribution_segments": [
+                    "581-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack Query",
+                      "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Vue Docs",
+                      "url": "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Angular Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query allows you to defeat and overcome the tricky challenges and hurdles of server state and control your app data before it starts to control you.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack/query",
+                      "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Visit tanstack.com/query for docs, guides, API and more! Still on React Query v2? No problem! Check out the v2 docs here: https://github.com/TanStack ...",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "Quick Start | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "useQuery | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Speakeasy · Want to Skip the Docs? “If you're serious about *really* understanding React Query, there's no better way than with query.gg” —Tanner Linsley.",
+                      "attribution": "TanStack"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Medium"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 842,
+              "end_idx": 843,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "It employs intelligent caching strategies to minimize redundant network requests, ensuring data is fetched only when necessary.",
+              "start_idx": 843,
+              "end_idx": 970,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "It employs intelligent caching strategies to minimize redundant network requests, ensuring data is fetched only when necessary.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "803-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 970,
+              "end_idx": 971,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search1",
+              "start_idx": 972,
+              "end_idx": 991,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([medium.com](https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "pub_date": 1738314623.54,
+                  "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 991,
+              "end_idx": 992,
+              "refs": [],
+              "alt": "([Medium](https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "pub_date": 1738314623.54,
+                  "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                  "attribution_segments": [
+                    "803-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack React Query: Crash Course",
+                      "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                      "pub_date": 1737219022.0,
+                      "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                      "attribution": "DEV Community"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Medium"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1038,
+              "end_idx": 1039,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "TanStack Query offers dedicated DevTools for monitoring and debugging queries, enhancing the developer experience.",
+              "start_idx": 1039,
+              "end_idx": 1153,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "TanStack Query offers dedicated DevTools for monitoring and debugging queries, enhancing the developer experience.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "992-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1153,
+              "end_idx": 1154,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 1155,
+              "end_idx": 1174,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([tanstack.com](https://tanstack.com/query?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1174,
+              "end_idx": 1175,
+              "refs": [],
+              "alt": "([DEV Community](https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack React Query: Crash Course",
+                  "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                  "pub_date": 1737219022.0,
+                  "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                  "attribution_segments": [
+                    "992-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack Query",
+                      "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Do you use Tanstack Query? : r/nextjs",
+                      "url": "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Tanstack Query helps a lot in client side data fetching. I have used it on the Client side it helps in caching and clean code, as it gives all the state( ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/latest/docs/framework/react?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack React Query Documentation. Use the menu to select a documentation ... Query, there's no better way than with query.gg” —Tanner Linsley. Learn ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Quick Start | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack/query",
+                      "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Visit tanstack.com/query for docs, guides, API and more! Still on React Query v2? No problem! Check out the v2 docs here: https://github.com/TanStack ...",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "A query is a declarative dependency on an asynchronous source of data that is tied to a unique key. A query can be used with any Promise based method (including ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "useQuery | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Speakeasy · Want to Skip the Docs? “If you're serious about *really* understanding React Query, there's no better way than with query.gg” —Tanner Linsley.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "tanstack/react-query",
+                      "url": "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hooks for managing, caching and syncing asynchronous and remote data in React. Latest version: 5.84.2, last published: an hour ago.",
+                      "attribution": "npm"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "DEV Community"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1212,
+              "end_idx": 1213,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Features like pagination, infinite scrolling, and background synchronization are built-in, allowing for performant and responsive applications.",
+              "start_idx": 1213,
+              "end_idx": 1356,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Features like pagination, infinite scrolling, and background synchronization are built-in, allowing for performant and responsive applications.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1175-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1356,
+              "end_idx": 1357,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search2",
+              "start_idx": 1358,
+              "end_idx": 1377,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([tanstack.com](https://tanstack.com/query?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1377,
+              "end_idx": 1378,
+              "refs": [],
+              "alt": "([DEV Community](https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack React Query: Crash Course",
+                  "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                  "pub_date": 1737219022.0,
+                  "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                  "attribution_segments": [
+                    "1175-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                      "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                      "pub_date": 1738314623.54,
+                      "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                      "attribution": "Medium"
+                    },
+                    {
+                      "title": "TanStack Query",
+                      "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query gives you declarative, always-up-to-date auto-managed queries and mutations that directly improve both your developer and user experiences.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Do you use Tanstack Query? : r/nextjs",
+                      "url": "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Tanstack Query helps a lot in client side data fetching. I have used it on the Client side it helps in caching and clean code, as it gives all the state( ...",
+                      "attribution": "Reddit"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "A query is a declarative dependency on an asynchronous source of data that is tied to a unique key. A query can be used with any Promise based method (including ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Vue Docs",
+                      "url": "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack/query",
+                      "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Visit tanstack.com/query for docs, guides, API and more! Still on React Query v2? No problem! Check out the v2 docs here: https://github.com/TanStack ...",
+                      "attribution": "GitHub"
+                    },
+                    {
+                      "title": "Quick Start | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                      "attribution": "TanStack"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "DEV Community"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1448,
+              "end_idx": 1449,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "For React applications, you can install TanStack Query using npm:",
+              "start_idx": 1449,
+              "end_idx": 1514,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "For React applications, you can install TanStack Query using npm:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1378-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1514,
+              "end_idx": 1515,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1515,
+              "end_idx": 1516,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1518,
+              "end_idx": 1519,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1566,
+              "end_idx": 1567,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1567,
+              "end_idx": 1568,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1588,
+              "end_idx": 1589,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Here's a simple example of fetching data using the `useQuery` hook in a React component:",
+              "start_idx": 1589,
+              "end_idx": 1677,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Here's a simple example of fetching data using the `useQuery` hook in a React component:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1568-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1677,
+              "end_idx": 1678,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1678,
+              "end_idx": 1679,
+              "refs": [],
+              "alt": "([DEV Community](https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "TanStack React Query: Crash Course",
+                  "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                  "pub_date": 1737219022.0,
+                  "snippet": "Jan 18, 2025 — React Query, now known as TanStack React Query, is a powerful data-fetching and state management library for React applications.",
+                  "attribution_segments": [
+                    "1568-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                      "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                      "pub_date": 1738314623.54,
+                      "snippet": "TanStack Query is a library for managing server state in React applications, enabling efficient handling of asynchronous data like API requests.",
+                      "attribution": "Medium"
+                    },
+                    {
+                      "title": "Quick Start | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "This code snippet very briefly illustrates the 3 core concepts of React Query. If you're looking for a fully functioning example, please have a look at our ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "A query is a declarative dependency on an asynchronous source of data that is tied to a unique key. A query can be used with any Promise based method (including ...",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "Overview | TanStack Query Angular Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "TanStack Query allows you to defeat and overcome the tricky challenges and hurdles of server state and control your app data before it starts to control you.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "useQuery | TanStack Query React Docs",
+                      "url": "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Speakeasy · Want to Skip the Docs? “If you're serious about *really* understanding React Query, there's no better way than with query.gg” —Tanner Linsley.",
+                      "attribution": "TanStack"
+                    },
+                    {
+                      "title": "tanstack/react-query",
+                      "url": "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hooks for managing, caching and syncing asynchronous and remote data in React. Latest version: 5.84.2, last published: an hour ago.",
+                      "attribution": "npm"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 5
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 3
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 4
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "DEV Community"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1681,
+              "end_idx": 1682,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2103,
+              "end_idx": 2104,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2104,
+              "end_idx": 2105,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2107,
+              "end_idx": 2108,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "This example demonstrates how TanStack Query manages the loading state, error handling, and data rendering with minimal boilerplate.",
+              "start_idx": 2108,
+              "end_idx": 2240,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "This example demonstrates how TanStack Query manages the loading state, error handling, and data rendering with minimal boilerplate.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "2105-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2240,
+              "end_idx": 2241,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2241,
+              "end_idx": 2242,
+              "refs": [],
+              "alt": "([TanStack](https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Overview | TanStack Query React Docs",
+                  "url": "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "TanStack Query is hands down one of the best libraries for managing server state. It works amazingly well out-of-the-box, with zero-config, and can be ...",
+                  "attribution_segments": [
+                    "2105-0"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "TanStack"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2267,
+              "end_idx": 2268,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "To dive deeper into TanStack Query and explore its full capabilities, visit the official documentation:",
+              "start_idx": 2268,
+              "end_idx": 2371,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "To dive deeper into TanStack Query and explore its full capabilities, visit the official documentation:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "2242-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2371,
+              "end_idx": 2372,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2372,
+              "end_idx": 2373,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2444,
+              "end_idx": 2445,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "This resource provides comprehensive guides, API references, and examples to help you effectively integrate TanStack Query into your projects.",
+              "start_idx": 2445,
+              "end_idx": 2587,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "This resource provides comprehensive guides, API references, and examples to help you effectively integrate TanStack Query into your projects.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "2373-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2587,
+              "end_idx": 2588,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 2588,
+              "end_idx": 2589,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 2743,
+              "end_idx": 2743,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "TanStack/query",
+                  "url": "https://github.com/TanStack/query?utm_source=chatgpt.com",
+                  "attribution": "GitHub"
+                },
+                {
+                  "title": "TanStack Query: A Powerful Tool for Data Management in ...",
+                  "url": "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+                  "attribution": "Medium"
+                },
+                {
+                  "title": "TanStack Query",
+                  "url": "https://tanstack.com/query?utm_source=chatgpt.com",
+                  "attribution": "TanStack"
+                },
+                {
+                  "title": "TanStack React Query: Crash Course",
+                  "url": "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+                  "attribution": "DEV Community"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 147,
+              "end_ix": 148,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 149,
+              "end_ix": 150,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 301,
+              "end_ix": 302,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 302,
+              "end_ix": 303,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 396,
+              "end_ix": 397,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 559,
+              "end_ix": 560,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 561,
+              "end_ix": 580,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 580,
+              "end_ix": 581,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 611,
+              "end_ix": 612,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 781,
+              "end_ix": 782,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 783,
+              "end_ix": 802,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 802,
+              "end_ix": 803,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 842,
+              "end_ix": 843,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 970,
+              "end_ix": 971,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 972,
+              "end_ix": 991,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 991,
+              "end_ix": 992,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1038,
+              "end_ix": 1039,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1153,
+              "end_ix": 1154,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1155,
+              "end_ix": 1174,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1174,
+              "end_ix": 1175,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1212,
+              "end_ix": 1213,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1356,
+              "end_ix": 1357,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1358,
+              "end_ix": 1377,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1377,
+              "end_ix": 1378,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1448,
+              "end_ix": 1449,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1514,
+              "end_ix": 1515,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1515,
+              "end_ix": 1516,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1518,
+              "end_ix": 1519,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1566,
+              "end_ix": 1567,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1567,
+              "end_ix": 1568,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1588,
+              "end_ix": 1589,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1677,
+              "end_ix": 1678,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1678,
+              "end_ix": 1679,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1681,
+              "end_ix": 1682,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2103,
+              "end_ix": 2104,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2104,
+              "end_ix": 2105,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2107,
+              "end_ix": 2108,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2240,
+              "end_ix": 2241,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2241,
+              "end_ix": 2242,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2267,
+              "end_ix": 2268,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2371,
+              "end_ix": 2372,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2372,
+              "end_ix": 2373,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2444,
+              "end_ix": 2445,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2587,
+              "end_ix": 2588,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2588,
+              "end_ix": 2589,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 2743,
+              "end_ix": 2743,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96c9840849c39e70-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "22562791-6a8b-4df0-a3fb-38e183f3592d",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "22562791-6a8b-4df0-a3fb-38e183f3592d",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "39b1229b-3940-47e7-b862-3adf409aa533",
+  "plugin_ids": null,
+  "conversation_id": "68979b95-e64c-8332-b615-8d58649f91d5",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://tanstack.com/query/v5/docs/vue/overview?utm_source=chatgpt.com",
+    "https://www.npmjs.com/package/%40tanstack/react-query?utm_source=chatgpt.com",
+    "https://tanstack.com/query/v4/docs/framework/react/quick-start?utm_source=chatgpt.com",
+    "https://www.reddit.com/r/nextjs/comments/1gstaey/do_you_use_tanstack_query/?utm_source=chatgpt.com",
+    "https://medium.com/%40ignatovich.dm/tanstack-query-a-powerful-tool-for-data-management-in-react-0c5ae6ef037c?utm_source=chatgpt.com",
+    "https://tanstack.com/query/v5/docs/react/overview?utm_source=chatgpt.com",
+    "https://tanstack.com/query/v5/docs/framework/react/reference/useQuery?utm_source=chatgpt.com",
+    "https://github.com/TanStack/query?utm_source=chatgpt.com",
+    "https://tanstack.com/query?utm_source=chatgpt.com",
+    "https://tanstack.com/query/latest/docs/framework/react?utm_source=chatgpt.com",
+    "https://tanstack.com/query/v5/docs/framework/angular/overview?utm_source=chatgpt.com",
+    "https://dev.to/pedrotech/tanstack-react-query-crash-course-4ggp?utm_source=chatgpt.com",
+    "https://tanstack.com/query/v4/docs/react/guides/queries?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

@@ -1,0 +1,2236 @@
+{
+  "title": "Gotts roadside job info",
+  "create_time": 1754864284.7559,
+  "update_time": 1754864298.25861,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "aba1824f-7bd7-4f2b-9197-953153840903"
+      ]
+    },
+    "aba1824f-7bd7-4f2b-9197-953153840903": {
+      "id": "aba1824f-7bd7-4f2b-9197-953153840903",
+      "message": {
+        "id": "aba1824f-7bd7-4f2b-9197-953153840903",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "e3c02dca-a365-4672-bc1e-2cd0682bc801"
+      ]
+    },
+    "e3c02dca-a365-4672-bc1e-2cd0682bc801": {
+      "id": "e3c02dca-a365-4672-bc1e-2cd0682bc801",
+      "message": {
+        "id": "e3c02dca-a365-4672-bc1e-2cd0682bc801",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "aba1824f-7bd7-4f2b-9197-953153840903",
+      "children": [
+        "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0"
+      ]
+    },
+    "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0": {
+      "id": "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0",
+      "message": {
+        "id": "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754864284.072,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Can you pull up the Gotts roadside front of house, career page for the location by Chase Center"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "system_hints": [
+            "search"
+          ],
+          "request_id": "96d2ddf08b027ccb-IAD",
+          "message_source": "instant-query",
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e3c02dca-a365-4672-bc1e-2cd0682bc801",
+      "children": [
+        "c64151e8-f40d-48a4-a188-0c0d928ed326"
+      ]
+    },
+    "c64151e8-f40d-48a4-a188-0c0d928ed326": {
+      "id": "c64151e8-f40d-48a4-a188-0c0d928ed326",
+      "message": {
+        "id": "c64151e8-f40d-48a4-a188-0c0d928ed326",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754864284.6277819,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": "search(\"Can you pull up the Gotts roadside front of house, career page for the location by Chase Center\")"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "sonic_classification_result": {
+            "latency_ms": null,
+            "search_prob": null,
+            "complex_search_prob": null,
+            "force_search_threshold": 0.0,
+            "classifier_config_name": "sonic_classifier_3cls_ev3",
+            "search_complexity": "simple"
+          },
+          "citations": [],
+          "content_references": [],
+          "request_id": "96d2ddf08b027ccb-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "web",
+        "channel": null
+      },
+      "parent": "9a0cfa4a-deb5-4191-9bcd-5ea006cc85f0",
+      "children": [
+        "68302314-cd85-4167-8617-cf500bcd5acc"
+      ]
+    },
+    "68302314-cd85-4167-8617-cf500bcd5acc": {
+      "id": "68302314-cd85-4167-8617-cf500bcd5acc",
+      "message": {
+        "id": "68302314-cd85-4167-8617-cf500bcd5acc",
+        "author": {
+          "role": "tool",
+          "name": "web",
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754864284.7122374,
+        "update_time": null,
+        "content": {
+          "content_type": "code",
+          "language": "unknown",
+          "response_format_name": null,
+          "text": ""
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "command": "search",
+          "status": "finished",
+          "is_complete": true,
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96d2ddf08b027ccb-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "c64151e8-f40d-48a4-a188-0c0d928ed326",
+          "timestamp_": "absolute"
+        },
+        "recipient": "assistant",
+        "channel": null
+      },
+      "parent": "c64151e8-f40d-48a4-a188-0c0d928ed326",
+      "children": [
+        "e19430e8-674f-4700-8672-55d79504c9e5"
+      ]
+    },
+    "e19430e8-674f-4700-8672-55d79504c9e5": {
+      "id": "e19430e8-674f-4700-8672-55d79504c9e5",
+      "message": {
+        "id": "e19430e8-674f-4700-8672-55d79504c9e5",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {
+            "real_author": "tool:web",
+            "source": "sonic_tool"
+          }
+        },
+        "create_time": 1754864284.712835,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "​Gott’s Roadside at Chase Center (Mission Bay) is actively hiring for Front of House (FOH) positions, including cashier roles. These positions offer competitive hourly pay ranging from $18.67 to $24.27, depending on experience and shift availability. citeturn0search1\n\n### 🔍 Job Overview\n\nAs a FOH Associate, your responsibilities will include:\n\n- Warmly welcoming guests and taking orders\n- Handling payments and managing receipts\n- Delivering food and beverages with enthusiasm\n- Maintaining cleanliness and organization of the service area\n- Assisting with lobby cleaning and restocking as needed\n- Ensuring compliance with safety and sanitation standards\n\nPrior restaurant or customer service experience is preferred, but not required. Gott’s provides training for candidates who are eager to learn and contribute to a fun, fast-paced environment. citeturn0search0\n\n### 🎯 Qualifications\n\n- High school diploma or GED\n- Minimum of 6 months customer service experience\n- Valid California Food Handler Certification (or willingness to obtain within 30 days of hire)\n- Ability to work weekends and holidays\n- Strong communication skills and a friendly demeanor\n\n### 💼 Benefits\n\n- Flexible scheduling options (full-time and part-time)\n- Medical, dental, and vision insurance\n- Paid sick leave\n- Free shift meals and beverages\n- Opportunities for training and career advancement\n\n### 📍 Location\n\nGott’s Roadside is located at 151 Warriors Way, San Francisco, CA 94158, within the Thrive City plaza adjacent to Chase Center. citeturn0search12\n\n### ✅ How to Apply\n\nTo apply for a Front of House position at Gott’s Roadside Mission Bay, visit their [Careers Page](https://www.gotts.com/careers/) and submit your application online.\n\nIf you need assistance with your application or have further questions about the role, feel free to ask! "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "debug_sonic_thread_id": "thread_68991a9c076c8004b71cf5dad62fa0db",
+          "search_result_groups": [
+            {
+              "type": "search_result_group",
+              "domain": "gotts.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+                  "title": "Careers",
+                  "snippet": "We're always looking for dedicated people to join our team! We offer while prior restaurant/customer service experience is desired, we'll train candidates.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 0
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "gotts.com"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.gotts.com/?utm_source=chatgpt.com",
+                  "title": "Gott's Roadside",
+                  "snippet": "Gott's is a James Beard award-winning restaurant known for its modern take on American roadside classics. We serve crave-worthy dishes paired with wine country ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 3
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "gotts.com"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "indeed.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 1
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Indeed"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "ziprecruiter.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                  "title": "6 Gotts Partners Jobs Hiring in San Francisco, CA",
+                  "snippet": "Job Details Job Location Gotts Roadside Mission Bay - San Francisco, CA Salary Range $18.67 - $24.27 Hourly Description Job Summary: The Front of House ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 2
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "ZipRecruiter"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://www.ziprecruiter.com/Jobs/Gotts/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                  "title": "$17-$23/hr Gotts Jobs in San Francisco, CA (NOW HIRING)",
+                  "snippet": "Front of House - Cashier ... Job Details Job Location Gotts Roadside Mission Bay - San Francisco, CA Salary Range $18.67 - $24.27 Hourly Description Job Summary: ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 9
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "ZipRecruiter"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "chasecenter.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.chasecenter.com/jobs/?utm_source=chatgpt.com",
+                  "title": "Chase Center Jobs",
+                  "snippet": "We're looking for talented and passionate team members to join us in creating unforgettable experiences by connecting people and igniting their passions.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 4
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Chase Center"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "glassdoor.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.glassdoor.com/Jobs/Gott%E2%80%99s-Roadside-Jobs-E1622434.htm?utm_source=chatgpt.com",
+                  "title": "Gott's Roadside Jobs & Careers - 20 Open Positions",
+                  "snippet": "Front of House - Cashier. United States. $16.50 - $21.45 Per Hour (Employer provided). Easy Apply. 24h. Front of House - Cashier. Palo Alto, CA. Easy Apply. 21d.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 5
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Glassdoor"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "craigslist.org",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://sfbay.craigslist.org/search/sfc/all-restaurant-jobs?utm_source=chatgpt.com",
+                  "title": "san francisco restaurant jobs",
+                  "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission district. Hourly Manager - Gott's Roadside Mission Bay (Chase Center). 7/25$24.65 ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 6
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://sfbay.craigslist.org/search/jjj?query=mission+san+francisco&utm_source=chatgpt.com",
+                  "title": "SF bay area \"mission san francisco\" jobs",
+                  "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 7
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                  "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                  "snippet": "Jul 25, 2025 — Gott's Roadside ; compensation: $24.65 - $33.35/hour ; employment type: full-time ; job title: Hourly Manager - Gott's Roadside (Mission Bay).",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 8
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                },
+                {
+                  "type": "search_result",
+                  "url": "https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com",
+                  "title": "san francisco \"mission\" jobs",
+                  "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 11
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "sfgate.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.sfgate.com/food/article/Gotts-Roadside-open-new-San-Francisco-Chase-Center-16433835.php?utm_source=chatgpt.com",
+                  "title": "Gott's Roadside to open new San Francisco location by ...",
+                  "snippet": "Sep 3, 2021 — Popular local burger chain Gott's Roadside is opening its second San Francisco location this month, right next door to Chase Center.",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 10
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "SFGATE"
+                }
+              ]
+            },
+            {
+              "type": "search_result_group",
+              "domain": "yelp.com",
+              "entries": [
+                {
+                  "type": "search_result",
+                  "url": "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+                  "title": "Gott's Roadside menu photos - Burgers",
+                  "snippet": "Gott's Roadside in Mission Bay, San Francisco, is conveniently located adjacent to the Chase Center, making it an ideal spot for a pre- or post-event meal. I ...",
+                  "ref_id": {
+                    "turn_index": 0,
+                    "ref_type": "search",
+                    "ref_index": 12
+                  },
+                  "content_type": null,
+                  "pub_date": null,
+                  "attributions": null,
+                  "attribution": "Yelp"
+                }
+              ]
+            }
+          ],
+          "safe_urls": [
+            "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+            "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+            "https://www.sfgate.com/food/article/Gotts-Roadside-open-new-San-Francisco-Chase-Center-16433835.php?utm_source=chatgpt.com",
+            "https://sfbay.craigslist.org/search/jjj?query=mission+san+francisco&utm_source=chatgpt.com",
+            "https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+            "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+            "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+            "https://sfbay.craigslist.org/search/sfc/all-restaurant-jobs?utm_source=chatgpt.com",
+            "https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com",
+            "https://www.ziprecruiter.com/Jobs/Gotts/-in-San-Francisco%2CCA?utm_source=chatgpt.com"
+          ],
+          "content_references": [
+            {
+              "matched_text": "",
+              "start_idx": 0,
+              "end_idx": 1,
+              "safe_urls": [
+                "https://www.chasecenter.com/thrivecity/vendor/gotts-roadside?utm_source=chatgpt.com"
+              ],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "navigation",
+              "domains": [
+                {
+                  "title": "Gott's Roadside",
+                  "subtitle": "chasecenter.com",
+                  "domain": "chasecenter.com",
+                  "url": "https://www.chasecenter.com/thrivecity/vendor/gotts-roadside?utm_source=chatgpt.com",
+                  "sub_domains": [],
+                  "snippet": null,
+                  "attribution": "Chase Center"
+                }
+              ]
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1,
+              "end_idx": 2,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Gott’s Roadside at Chase Center (Mission Bay) is actively hiring for Front of House (FOH) positions, including cashier roles.",
+              "start_idx": 2,
+              "end_idx": 127,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Gott’s Roadside at Chase Center (Mission Bay) is actively hiring for Front of House (FOH) positions, including cashier roles.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 127,
+              "end_idx": 128,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 129,
+              "end_idx": 130,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "These positions offer competitive hourly pay ranging from $18.67 to $24.27, depending on experience and shift availability.",
+              "start_idx": 130,
+              "end_idx": 253,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "These positions offer competitive hourly pay ranging from $18.67 to $24.27, depending on experience and shift availability.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "0-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 253,
+              "end_idx": 254,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search1",
+              "start_idx": 255,
+              "end_idx": 274,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([indeed.com](https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 274,
+              "end_idx": 275,
+              "refs": [],
+              "alt": "([craigslist](https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com), [ZipRecruiter](https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                  "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Jul 25, 2025 — Gott's Roadside ; compensation: $24.65 - $33.35/hour ; employment type: full-time ; job title: Hourly Manager - Gott's Roadside (Mission Bay).",
+                  "attribution_segments": [
+                    "0-0"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                },
+                {
+                  "title": "6 Gotts Partners Jobs Hiring in San Francisco, CA",
+                  "url": "https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Job Details Job Location Gotts Roadside Mission Bay - San Francisco, CA Salary Range $18.67 - $24.27 Hourly Description Job Summary: The Front of House ...",
+                  "attribution_segments": [
+                    "0-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "$17-$23/hr Gotts Jobs in San Francisco, CA (NOW HIRING)",
+                      "url": "https://www.ziprecruiter.com/Jobs/Gotts/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Front of House - Cashier ... Job Details Job Location Gotts Roadside Mission Bay - San Francisco, CA Salary Range $18.67 - $24.27 Hourly Description Job Summary: ...",
+                      "attribution": "ZipRecruiter"
+                    },
+                    {
+                      "title": "Front of House - Cashier - San Francisco, CA 94158",
+                      "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                      "attribution": "Indeed"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 2
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "ZipRecruiter"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 297,
+              "end_idx": 298,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "As a FOH Associate, your responsibilities will include:",
+              "start_idx": 298,
+              "end_idx": 353,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "As a FOH Associate, your responsibilities will include:",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "275-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 353,
+              "end_idx": 354,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 354,
+              "end_idx": 355,
+              "refs": [],
+              "alt": "()",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 359,
+              "end_idx": 360,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Warmly welcoming guests and taking orders",
+              "start_idx": 360,
+              "end_idx": 401,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Warmly welcoming guests and taking orders",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 401,
+              "end_idx": 402,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 405,
+              "end_idx": 406,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Handling payments and managing receipts",
+              "start_idx": 406,
+              "end_idx": 445,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Handling payments and managing receipts",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 445,
+              "end_idx": 446,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 449,
+              "end_idx": 450,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Delivering food and beverages with enthusiasm",
+              "start_idx": 450,
+              "end_idx": 495,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Delivering food and beverages with enthusiasm",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 495,
+              "end_idx": 496,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 499,
+              "end_idx": 500,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Maintaining cleanliness and organization of the service area",
+              "start_idx": 500,
+              "end_idx": 560,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Maintaining cleanliness and organization of the service area",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 560,
+              "end_idx": 561,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 564,
+              "end_idx": 565,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Assisting with lobby cleaning and restocking as needed",
+              "start_idx": 565,
+              "end_idx": 619,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Assisting with lobby cleaning and restocking as needed",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 619,
+              "end_idx": 620,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 623,
+              "end_idx": 624,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Ensuring compliance with safety and sanitation standards",
+              "start_idx": 624,
+              "end_idx": 680,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Ensuring compliance with safety and sanitation standards",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "355-5",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 680,
+              "end_idx": 681,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 681,
+              "end_idx": 682,
+              "refs": [],
+              "alt": "([Indeed](https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                  "attribution_segments": [
+                    "355-0",
+                    "355-1",
+                    "355-2",
+                    "355-3"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "SF bay area \"mission san francisco\" jobs",
+                      "url": "https://sfbay.craigslist.org/search/jjj?query=mission+san+francisco&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                      "attribution": "craigslist"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Indeed"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 684,
+              "end_idx": 685,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Prior restaurant or customer service experience is preferred, but not required.",
+              "start_idx": 685,
+              "end_idx": 764,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Prior restaurant or customer service experience is preferred, but not required.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "682-0",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 764,
+              "end_idx": 765,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 766,
+              "end_idx": 767,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Gott’s provides training for candidates who are eager to learn and contribute to a fun, fast-paced environment.",
+              "start_idx": 767,
+              "end_idx": 878,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Gott’s provides training for candidates who are eager to learn and contribute to a fun, fast-paced environment.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "682-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 878,
+              "end_idx": 879,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search0",
+              "start_idx": 880,
+              "end_idx": 899,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([gotts.com](https://www.gotts.com/careers/?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Careers",
+                  "url": "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "We're always looking for dedicated people to join our team! We offer while prior restaurant/customer service experience is desired, we'll train candidates.",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 899,
+              "end_idx": 900,
+              "refs": [],
+              "alt": "([gotts.com](https://www.gotts.com/careers/?utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Careers",
+                  "url": "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "We're always looking for dedicated people to join our team! We offer while prior restaurant/customer service experience is desired, we'll train candidates.",
+                  "attribution_segments": [
+                    "682-0",
+                    "682-1"
+                  ],
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "gotts.com"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 926,
+              "end_idx": 927,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "High school diploma or GED",
+              "start_idx": 927,
+              "end_idx": 953,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "High school diploma or GED",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "900-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 953,
+              "end_idx": 954,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 957,
+              "end_idx": 958,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Minimum of 6 months customer service experience",
+              "start_idx": 958,
+              "end_idx": 1005,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Minimum of 6 months customer service experience",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "900-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1005,
+              "end_idx": 1006,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1009,
+              "end_idx": 1010,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Valid California Food Handler Certification (or willingness to obtain within 30 days of hire)",
+              "start_idx": 1010,
+              "end_idx": 1103,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Valid California Food Handler Certification (or willingness to obtain within 30 days of hire)",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "900-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1103,
+              "end_idx": 1104,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1107,
+              "end_idx": 1108,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Ability to work weekends and holidays",
+              "start_idx": 1108,
+              "end_idx": 1145,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Ability to work weekends and holidays",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "900-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1145,
+              "end_idx": 1146,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1149,
+              "end_idx": 1150,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Strong communication skills and a friendly demeanor",
+              "start_idx": 1150,
+              "end_idx": 1201,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Strong communication skills and a friendly demeanor",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "900-5",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1201,
+              "end_idx": 1202,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1202,
+              "end_idx": 1203,
+              "refs": [],
+              "alt": "([Indeed](https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                  "attribution_segments": [
+                    "900-1",
+                    "900-2",
+                    "900-3",
+                    "900-4"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                      "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jul 25, 2025 — Gott's Roadside ; compensation: $24.65 - $33.35/hour ; employment type: full-time ; job title: Hourly Manager - Gott's Roadside (Mission Bay).",
+                      "attribution": "craigslist"
+                    },
+                    {
+                      "title": "$17-$23/hr Gotts Jobs in San Francisco, CA (NOW HIRING)",
+                      "url": "https://www.ziprecruiter.com/Jobs/Gotts/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Front of House - Cashier ... Job Details Job Location Gotts Roadside Mission Bay - San Francisco, CA Salary Range $18.67 - $24.27 Hourly Description Job Summary: ...",
+                      "attribution": "ZipRecruiter"
+                    },
+                    {
+                      "title": "Gott's Roadside menu photos - Burgers",
+                      "url": "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Gott's Roadside in Mission Bay, San Francisco, is conveniently located adjacent to the Chase Center, making it an ideal spot for a pre- or post-event meal. I ...",
+                      "attribution": "Yelp"
+                    },
+                    {
+                      "title": "san francisco restaurant jobs",
+                      "url": "https://sfbay.craigslist.org/search/sfc/all-restaurant-jobs?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission district. Hourly Manager - Gott's Roadside Mission Bay (Chase Center). 7/25$24.65 ...",
+                      "attribution": "craigslist"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 9
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Indeed"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1223,
+              "end_idx": 1224,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Flexible scheduling options (full-time and part-time)",
+              "start_idx": 1224,
+              "end_idx": 1277,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Flexible scheduling options (full-time and part-time)",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1203-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1277,
+              "end_idx": 1278,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1281,
+              "end_idx": 1282,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Medical, dental, and vision insurance",
+              "start_idx": 1282,
+              "end_idx": 1319,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Medical, dental, and vision insurance",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1203-2",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1319,
+              "end_idx": 1320,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1323,
+              "end_idx": 1324,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Paid sick leave",
+              "start_idx": 1324,
+              "end_idx": 1339,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Paid sick leave",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1203-3",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1339,
+              "end_idx": 1340,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1343,
+              "end_idx": 1344,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Free shift meals and beverages",
+              "start_idx": 1344,
+              "end_idx": 1374,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Free shift meals and beverages",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1203-4",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1374,
+              "end_idx": 1375,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1378,
+              "end_idx": 1379,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Opportunities for training and career advancement",
+              "start_idx": 1379,
+              "end_idx": 1428,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Opportunities for training and career advancement",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1203-5",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1428,
+              "end_idx": 1429,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1429,
+              "end_idx": 1430,
+              "refs": [],
+              "alt": "([gotts.com](https://www.gotts.com/careers/?utm_source=chatgpt.com), [craigslist](https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Careers",
+                  "url": "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "We're always looking for dedicated people to join our team! We offer while prior restaurant/customer service experience is desired, we'll train candidates.",
+                  "attribution_segments": [
+                    "1203-1",
+                    "1203-3",
+                    "1203-4"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "san francisco \"mission\" jobs",
+                      "url": "https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                      "attribution": "craigslist"
+                    },
+                    {
+                      "title": "san francisco restaurant jobs",
+                      "url": "https://sfbay.craigslist.org/search/sfc/all-restaurant-jobs?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission district. Hourly Manager - Gott's Roadside Mission Bay (Chase Center). 7/25$24.65 ...",
+                      "attribution": "craigslist"
+                    },
+                    {
+                      "title": "SF bay area \"mission san francisco\" jobs",
+                      "url": "https://sfbay.craigslist.org/search/jjj?query=mission+san+francisco&utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                      "attribution": "craigslist"
+                    },
+                    {
+                      "title": "Gott's Roadside to open new San Francisco location by ...",
+                      "url": "https://www.sfgate.com/food/article/Gotts-Roadside-open-new-San-Francisco-Chase-Center-16433835.php?utm_source=chatgpt.com",
+                      "pub_date": 1630700959.0,
+                      "snippet": "Sep 3, 2021 — Popular local burger chain Gott's Roadside is opening its second San Francisco location this month, right next door to Chase Center.",
+                      "attribution": "SFGATE"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 0
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 6
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 7
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "gotts.com"
+                },
+                {
+                  "title": "san francisco \"mission\" jobs",
+                  "url": "https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Hourly Manager - Gott's Roadside Mission Bay (Chase Center) 1. mission ... Friendly Bakery Hiring Front of House People 1. mission district. Friendly ...",
+                  "attribution_segments": [
+                    "1203-2"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                      "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jul 25, 2025 — Gott's Roadside ; compensation: $24.65 - $33.35/hour ; employment type: full-time ; job title: Hourly Manager - Gott's Roadside (Mission Bay).",
+                      "attribution": "craigslist"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 11
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "craigslist"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1448,
+              "end_idx": 1449,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "Gott’s Roadside is located at 151 Warriors Way, San Francisco, CA 94158, within the Thrive City plaza adjacent to Chase Center.",
+              "start_idx": 1449,
+              "end_idx": 1576,
+              "safe_urls": [],
+              "refs": [],
+              "alt": "Gott’s Roadside is located at 151 Warriors Way, San Francisco, CA 94158, within the Thrive City plaza adjacent to Chase Center.",
+              "prompt_text": null,
+              "type": "attribution",
+              "attributable_index": "1430-1",
+              "attributions": null,
+              "attributions_debug": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1576,
+              "end_idx": 1577,
+              "refs": [
+                "hidden"
+              ],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": false
+            },
+            {
+              "matched_text": "citeturn0search12",
+              "start_idx": 1578,
+              "end_idx": 1598,
+              "refs": [],
+              "alt": "",
+              "prompt_text": "([yelp.com](https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com))",
+              "type": "grouped_webpages_model_predicted_fallback",
+              "items": [
+                {
+                  "title": "Gott's Roadside menu photos - Burgers",
+                  "url": "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "Gott's Roadside in Mission Bay, San Francisco, is conveniently located adjacent to the Chase Center, making it an ideal spot for a pre- or post-event meal. I ...",
+                  "attribution_segments": null,
+                  "supporting_websites": [],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 12
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": null
+            },
+            {
+              "matched_text": "",
+              "start_idx": 1598,
+              "end_idx": 1599,
+              "refs": [],
+              "alt": "([Indeed](https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com))",
+              "prompt_text": null,
+              "type": "grouped_webpages",
+              "items": [
+                {
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "pub_date": null,
+                  "snippet": "The Front of House Associate is responsible for providing exceptional customer service to our guests, warmly welcome them to the restaurant, take orders.",
+                  "attribution_segments": [
+                    "1430-1"
+                  ],
+                  "supporting_websites": [
+                    {
+                      "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                      "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                      "pub_date": null,
+                      "snippet": "Jul 25, 2025 — Gott's Roadside ; compensation: $24.65 - $33.35/hour ; employment type: full-time ; job title: Hourly Manager - Gott's Roadside (Mission Bay).",
+                      "attribution": "craigslist"
+                    },
+                    {
+                      "title": "Gott's Roadside to open new San Francisco location by ...",
+                      "url": "https://www.sfgate.com/food/article/Gotts-Roadside-open-new-San-Francisco-Chase-Center-16433835.php?utm_source=chatgpt.com",
+                      "pub_date": 1630700959.0,
+                      "snippet": "Sep 3, 2021 — Popular local burger chain Gott's Roadside is opening its second San Francisco location this month, right next door to Chase Center.",
+                      "attribution": "SFGATE"
+                    }
+                  ],
+                  "refs": [
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 1
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 8
+                    },
+                    {
+                      "turn_index": 0,
+                      "ref_type": "search",
+                      "ref_index": 10
+                    }
+                  ],
+                  "hue": null,
+                  "attributions": null,
+                  "attribution": "Indeed"
+                }
+              ],
+              "fallback_items": null,
+              "status": "done",
+              "error": null,
+              "style": "v2"
+            },
+            {
+              "matched_text": " ",
+              "start_idx": 1892,
+              "end_idx": 1892,
+              "refs": [],
+              "alt": "",
+              "prompt_text": null,
+              "type": "sources_footnote",
+              "sources": [
+                {
+                  "title": "Front of House - Cashier - San Francisco, CA 94158",
+                  "url": "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+                  "attribution": "Indeed"
+                },
+                {
+                  "title": "Hourly Manager - Gott's Roadside Mission Bay (Chase ...",
+                  "url": "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+                  "attribution": "craigslist"
+                },
+                {
+                  "title": "6 Gotts Partners Jobs Hiring in San Francisco, CA",
+                  "url": "https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+                  "attribution": "ZipRecruiter"
+                },
+                {
+                  "title": "Careers",
+                  "url": "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+                  "attribution": "gotts.com"
+                },
+                {
+                  "title": "Gott's Roadside menu photos - Burgers",
+                  "url": "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+                  "attribution": "Yelp"
+                }
+              ],
+              "has_images": false
+            }
+          ],
+          "citations": [
+            {
+              "start_ix": 1,
+              "end_ix": 2,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 127,
+              "end_ix": 128,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 129,
+              "end_ix": 130,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 253,
+              "end_ix": 254,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 255,
+              "end_ix": 274,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 274,
+              "end_ix": 275,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 297,
+              "end_ix": 298,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 353,
+              "end_ix": 354,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 354,
+              "end_ix": 355,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 359,
+              "end_ix": 360,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 401,
+              "end_ix": 402,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 405,
+              "end_ix": 406,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 445,
+              "end_ix": 446,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 449,
+              "end_ix": 450,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 495,
+              "end_ix": 496,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 499,
+              "end_ix": 500,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 560,
+              "end_ix": 561,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 564,
+              "end_ix": 565,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 619,
+              "end_ix": 620,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 623,
+              "end_ix": 624,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 680,
+              "end_ix": 681,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 681,
+              "end_ix": 682,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 684,
+              "end_ix": 685,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 764,
+              "end_ix": 765,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 766,
+              "end_ix": 767,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 878,
+              "end_ix": 879,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 880,
+              "end_ix": 899,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 899,
+              "end_ix": 900,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 926,
+              "end_ix": 927,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 953,
+              "end_ix": 954,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 957,
+              "end_ix": 958,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1005,
+              "end_ix": 1006,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1009,
+              "end_ix": 1010,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1103,
+              "end_ix": 1104,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1107,
+              "end_ix": 1108,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1145,
+              "end_ix": 1146,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1149,
+              "end_ix": 1150,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1201,
+              "end_ix": 1202,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1202,
+              "end_ix": 1203,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1223,
+              "end_ix": 1224,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1277,
+              "end_ix": 1278,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1281,
+              "end_ix": 1282,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1319,
+              "end_ix": 1320,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1323,
+              "end_ix": 1324,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1339,
+              "end_ix": 1340,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1343,
+              "end_ix": 1344,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1374,
+              "end_ix": 1375,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1378,
+              "end_ix": 1379,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1428,
+              "end_ix": 1429,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1429,
+              "end_ix": 1430,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1448,
+              "end_ix": 1449,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1576,
+              "end_ix": 1577,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1578,
+              "end_ix": 1598,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1598,
+              "end_ix": 1599,
+              "invalid_reason": "Unsupported, please upgrade"
+            },
+            {
+              "start_ix": 1892,
+              "end_ix": 1892,
+              "invalid_reason": "Unsupported, please upgrade"
+            }
+          ],
+          "message_locale": "en-US",
+          "image_results": [],
+          "search_source": "instant_query",
+          "client_reported_search_source": "url_search_hint",
+          "request_id": "96d2ddf08b027ccb-IAD",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "68302314-cd85-4167-8617-cf500bcd5acc",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "68302314-cd85-4167-8617-cf500bcd5acc",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "e19430e8-674f-4700-8672-55d79504c9e5",
+  "plugin_ids": null,
+  "conversation_id": "68991a9c-5540-8333-ab4b-2c88ee061fca",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://sfbay.craigslist.org/search/sfc/all-restaurant-jobs?utm_source=chatgpt.com",
+    "https://www.ziprecruiter.com/Jobs/Gotts/-in-San-Francisco%2CCA?utm_source=chatgpt.com",
+    "https://sfbay.craigslist.org/sfc/fbh/d/san-francisco-hourly-manager-gotts/7868602651.html?utm_source=chatgpt.com",
+    "https://www.sfgate.com/food/article/Gotts-Roadside-open-new-San-Francisco-Chase-Center-16433835.php?utm_source=chatgpt.com",
+    "https://www.yelp.com/biz/gotts-roadside-san-francisco-9?utm_source=chatgpt.com",
+    "https://www.indeed.com/viewjob?jk=d1c57276c02a9204&utm_source=chatgpt.com",
+    "https://sfbay.craigslist.org/search/sfc/jjj?query=mission&utm_source=chatgpt.com",
+    "https://www.gotts.com/careers/?utm_source=chatgpt.com",
+    "https://sfbay.craigslist.org/search/jjj?query=mission+san+francisco&utm_source=chatgpt.com",
+    "https://www.ziprecruiter.com/co/Gotts-Partners/Jobs/-in-San-Francisco%2CCA?utm_source=chatgpt.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

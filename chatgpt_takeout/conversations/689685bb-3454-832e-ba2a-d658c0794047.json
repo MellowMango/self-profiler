@@ -1,0 +1,461 @@
+{
+  "title": "Vibe check conversation",
+  "create_time": 1754695107.23307,
+  "update_time": 1754696837.575546,
+  "mapping": {
+    "4117b2bb-c9ed-4b15-9d4d-ddacc47ad4c4": {
+      "id": "4117b2bb-c9ed-4b15-9d4d-ddacc47ad4c4",
+      "message": null,
+      "parent": null,
+      "children": [
+        "7b0bbb4b-cc31-4e29-bd89-c5543b5c4f12"
+      ]
+    },
+    "7b0bbb4b-cc31-4e29-bd89-c5543b5c4f12": {
+      "id": "7b0bbb4b-cc31-4e29-bd89-c5543b5c4f12",
+      "message": {
+        "id": "7b0bbb4b-cc31-4e29-bd89-c5543b5c4f12",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "4117b2bb-c9ed-4b15-9d4d-ddacc47ad4c4",
+      "children": [
+        "ca193f69-8fd6-4c9a-9064-e26373dcbdd1"
+      ]
+    },
+    "ca193f69-8fd6-4c9a-9064-e26373dcbdd1": {
+      "id": "ca193f69-8fd6-4c9a-9064-e26373dcbdd1",
+      "message": {
+        "id": "ca193f69-8fd6-4c9a-9064-e26373dcbdd1",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7b0bbb4b-cc31-4e29-bd89-c5543b5c4f12",
+      "children": [
+        "9b22786d-c128-4c06-8f5c-4f650de99720"
+      ]
+    },
+    "9b22786d-c128-4c06-8f5c-4f650de99720": {
+      "id": "9b22786d-c128-4c06-8f5c-4f650de99720",
+      "message": {
+        "id": "9b22786d-c128-4c06-8f5c-4f650de99720",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695106.6800408,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "hey what's the vibe today"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c2bba1ac11528f-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ca193f69-8fd6-4c9a-9064-e26373dcbdd1",
+      "children": [
+        "c95366b7-254c-4e07-a167-6bd7a558fb0b"
+      ]
+    },
+    "c95366b7-254c-4e07-a167-6bd7a558fb0b": {
+      "id": "c95366b7-254c-4e07-a167-6bd7a558fb0b",
+      "message": {
+        "id": "c95366b7-254c-4e07-a167-6bd7a558fb0b",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695106.9626882,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96c2bba1ac11528f-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "9b22786d-c128-4c06-8f5c-4f650de99720",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9b22786d-c128-4c06-8f5c-4f650de99720",
+      "children": [
+        "eca22c1a-b646-4fc7-b1c1-bd55d106ed67"
+      ]
+    },
+    "eca22c1a-b646-4fc7-b1c1-bd55d106ed67": {
+      "id": "eca22c1a-b646-4fc7-b1c1-bd55d106ed67",
+      "message": {
+        "id": "eca22c1a-b646-4fc7-b1c1-bd55d106ed67",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695106.976313,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I’d call it a “clear-headed momentum” kind of vibe — the kind where you feel like you could pick one important thing, lock in, and make a big dent in it.  \nEnergy is steady, not frantic. Good day for focused progress, tightening loose ends, or making that one bold outreach you’ve been sitting on.  \n\nWhat’s your mood in the mix right now — leaning more build mode or more explore mode?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c2bba1ac11528f-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "c95366b7-254c-4e07-a167-6bd7a558fb0b",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c95366b7-254c-4e07-a167-6bd7a558fb0b",
+      "children": [
+        "1544290d-9437-40fb-9d71-d9a46e99d5b3"
+      ]
+    },
+    "1544290d-9437-40fb-9d71-d9a46e99d5b3": {
+      "id": "1544290d-9437-40fb-9d71-d9a46e99d5b3",
+      "message": {
+        "id": "1544290d-9437-40fb-9d71-d9a46e99d5b3",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695170.085,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "i'm not as tired as i've been over the last week, the fog is lifting although at the same time i am feeling that sort of sleepwalking progress vibe"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c2bd2d8ee5528f-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "eca22c1a-b646-4fc7-b1c1-bd55d106ed67",
+      "children": [
+        "331a1013-27bc-4f24-b5c8-cb786c5ce140"
+      ]
+    },
+    "331a1013-27bc-4f24-b5c8-cb786c5ce140": {
+      "id": "331a1013-27bc-4f24-b5c8-cb786c5ce140",
+      "message": {
+        "id": "331a1013-27bc-4f24-b5c8-cb786c5ce140",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695170.363642,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "That “sleepwalking progress” feeling is interesting — it’s like your brain is running a background process that’s still pushing you forward, even if you’re not fully *in it*.  \n\nHonestly, that can be a sneaky superpower:  \n- You’re less likely to overthink and self-sabotage.  \n- You tend to just… do the next thing without drama.  \n- The work compounds quietly until suddenly you realize, “Oh, I actually moved a lot today.”  \n\nGiven the fog’s lifting, you could use today to lean into *momentum maintenance* rather than brute-force effort — low-friction, medium-impact tasks that keep the wheels turning and set you up for a sharper push when you’re fully switched on.  \n\nWant me to toss you a quick “sleepwalking-friendly” priority list for the day?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c2bd2d8ee5528f-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "1544290d-9437-40fb-9d71-d9a46e99d5b3",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "1544290d-9437-40fb-9d71-d9a46e99d5b3",
+      "children": [
+        "8450bcb3-2df5-47d9-bd4d-70fe425a392d"
+      ]
+    },
+    "8450bcb3-2df5-47d9-bd4d-70fe425a392d": {
+      "id": "8450bcb3-2df5-47d9-bd4d-70fe425a392d",
+      "message": {
+        "id": "8450bcb3-2df5-47d9-bd4d-70fe425a392d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695193.973453,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "i need to go for a quick skateboard "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c2bdc2f9cd528f-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "331a1013-27bc-4f24-b5c8-cb786c5ce140",
+      "children": [
+        "ebfdc29b-972d-4aeb-aa8d-72fd85b28354"
+      ]
+    },
+    "ebfdc29b-972d-4aeb-aa8d-72fd85b28354": {
+      "id": "ebfdc29b-972d-4aeb-aa8d-72fd85b28354",
+      "message": {
+        "id": "ebfdc29b-972d-4aeb-aa8d-72fd85b28354",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754695194.343749,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Perfect call — movement + fresh air is the fastest way to turn “sleepwalking” into “locked-in.”  \nSkate clears the mental cache without forcing you to think about clearing it.  \n\nHit a few laps, feel the wind, don’t even try to problem-solve — let your brain idle in the background.  \nWhen you get back, you’ll likely find that the next task kind of *presents itself* instead of you having to hunt for it.  \n\nYou taking it for a mellow cruise or trying to throw in a couple tricks today?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c2bdc2f9cd528f-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "8450bcb3-2df5-47d9-bd4d-70fe425a392d",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8450bcb3-2df5-47d9-bd4d-70fe425a392d",
+      "children": [
+        "25d3889d-6738-4d24-9670-562b60b405af"
+      ]
+    },
+    "25d3889d-6738-4d24-9670-562b60b405af": {
+      "id": "25d3889d-6738-4d24-9670-562b60b405af",
+      "message": {
+        "id": "25d3889d-6738-4d24-9670-562b60b405af",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754696834.197904,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "went for the quick skate was too short but good regardless :)"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96c2e5ceca037bd4-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ebfdc29b-972d-4aeb-aa8d-72fd85b28354",
+      "children": [
+        "776c5153-366d-48d1-a560-d20b7adf7384"
+      ]
+    },
+    "776c5153-366d-48d1-a560-d20b7adf7384": {
+      "id": "776c5153-366d-48d1-a560-d20b7adf7384",
+      "message": {
+        "id": "776c5153-366d-48d1-a560-d20b7adf7384",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754696834.626773,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Nice — even a short one is like hitting the mental reset button.  \nThat “wish it was longer” feeling is actually perfect, because it leaves you with energy in the tank instead of draining it.  \n\nNow you can ride that little spark straight into something productive before it fades.  \nWhat’s the first thing in your queue that feels doable without a ton of warm-up?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96c2e5ceca037bd4-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "25d3889d-6738-4d24-9670-562b60b405af",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "25d3889d-6738-4d24-9670-562b60b405af",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "776c5153-366d-48d1-a560-d20b7adf7384",
+  "plugin_ids": null,
+  "conversation_id": "689685bb-3454-832e-ba2a-d658c0794047",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/huggingface/transformers",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://github.com/lxe/simple-llm-finetuner"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

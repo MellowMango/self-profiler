@@ -1,0 +1,222 @@
+{
+  "title": "Clean prompt revision",
+  "create_time": 1754531845.262705,
+  "update_time": 1754531850.013822,
+  "mapping": {
+    "4f53f3fe-2219-46a3-92f3-0f67f0d9079a": {
+      "id": "4f53f3fe-2219-46a3-92f3-0f67f0d9079a",
+      "message": null,
+      "parent": null,
+      "children": [
+        "db434b27-3bdb-485c-aab7-290e7509c624"
+      ]
+    },
+    "db434b27-3bdb-485c-aab7-290e7509c624": {
+      "id": "db434b27-3bdb-485c-aab7-290e7509c624",
+      "message": {
+        "id": "db434b27-3bdb-485c-aab7-290e7509c624",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "4f53f3fe-2219-46a3-92f3-0f67f0d9079a",
+      "children": [
+        "39e80c23-f312-4972-8e1d-59cefbe41856"
+      ]
+    },
+    "39e80c23-f312-4972-8e1d-59cefbe41856": {
+      "id": "39e80c23-f312-4972-8e1d-59cefbe41856",
+      "message": {
+        "id": "39e80c23-f312-4972-8e1d-59cefbe41856",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "db434b27-3bdb-485c-aab7-290e7509c624",
+      "children": [
+        "9a048fec-e871-4408-9b2a-a6662af7e133"
+      ]
+    },
+    "9a048fec-e871-4408-9b2a-a6662af7e133": {
+      "id": "9a048fec-e871-4408-9b2a-a6662af7e133",
+      "message": {
+        "id": "9a048fec-e871-4408-9b2a-a6662af7e133",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754531844.6825,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "can you help clean this prompt: if labs show up as duplicates because    │\n│   two faculty members are associated with  │\n│   the lab, i want to keep the              │\n│   association for both while ensuring      │\n│   that the lab info is merged if it's      │\n│   100% the same lab. let's please make     │\n│   sure that everything we've built here    │\n│   is possible to kick off from the api     │\n│   still as we'll want to test for a bunch  │\n│   of different universities and            │\n│   departments later. let's be careful      │\n│   during the deduplication phase that the  │\n│   scraper piece is unaffected as it's      │\n│   working nicely for the deduplication     │\n│   fixes.    "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96b329be4eb4dbe5-LAX",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "39e80c23-f312-4972-8e1d-59cefbe41856",
+      "children": [
+        "15341a5b-9b2e-4e0e-b644-15a1dccac6db"
+      ]
+    },
+    "15341a5b-9b2e-4e0e-b644-15a1dccac6db": {
+      "id": "15341a5b-9b2e-4e0e-b644-15a1dccac6db",
+      "message": {
+        "id": "15341a5b-9b2e-4e0e-b644-15a1dccac6db",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754531844.972236,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96b329be4eb4dbe5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "9a048fec-e871-4408-9b2a-a6662af7e133",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9a048fec-e871-4408-9b2a-a6662af7e133",
+      "children": [
+        "39fef8ff-6c73-4f97-b699-87267cd07755"
+      ]
+    },
+    "39fef8ff-6c73-4f97-b699-87267cd07755": {
+      "id": "39fef8ff-6c73-4f97-b699-87267cd07755",
+      "message": {
+        "id": "39fef8ff-6c73-4f97-b699-87267cd07755",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754531844.985245,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Absolutely — here’s a cleaned-up, clearer version of your prompt:\n\n---\n\nIf a lab appears multiple times because multiple faculty members are associated with it, we should **retain the association for each faculty member** while ensuring that **duplicate labs are merged** when they’re **100% identical**.\n\nAlso, please ensure that everything we've built so far can **still be triggered via the API**, as we’ll be testing this across **various universities and departments**.\n\nDuring the **deduplication phase**, let’s be careful not to disrupt the **scraper logic**, which is currently functioning well and is critical to supporting the deduplication improvements.\n\n---\n\nLet me know if you want a more technical or more casual version."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96b329be4eb4dbe5-LAX",
+          "message_type": "next",
+          "model_slug": "gpt-4o",
+          "default_model_slug": "gpt-4o",
+          "parent_id": "15341a5b-9b2e-4e0e-b644-15a1dccac6db",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "15341a5b-9b2e-4e0e-b644-15a1dccac6db",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "39fef8ff-6c73-4f97-b699-87267cd07755",
+  "plugin_ids": null,
+  "conversation_id": "689407f6-c3c0-8330-beba-007a610bb18e",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/lxe/simple-llm-finetuner",
+    "https://github.com/mendableai/firecrawl.git",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://github.com/huggingface/transformers"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-4o",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}

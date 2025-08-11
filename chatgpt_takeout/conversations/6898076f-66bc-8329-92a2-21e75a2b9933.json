@@ -1,0 +1,769 @@
+{
+  "title": "Building trust in GPT-5",
+  "create_time": 1754793869.957461,
+  "update_time": 1754794170.290199,
+  "mapping": {
+    "8cd6802c-123e-4d35-9748-bdb82d8badf3": {
+      "id": "8cd6802c-123e-4d35-9748-bdb82d8badf3",
+      "message": null,
+      "parent": null,
+      "children": [
+        "2fa5be72-a676-49d5-baa1-c0323cb503e1"
+      ]
+    },
+    "2fa5be72-a676-49d5-baa1-c0323cb503e1": {
+      "id": "2fa5be72-a676-49d5-baa1-c0323cb503e1",
+      "message": {
+        "id": "2fa5be72-a676-49d5-baa1-c0323cb503e1",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8cd6802c-123e-4d35-9748-bdb82d8badf3",
+      "children": [
+        "b84de6fb-2bfa-4633-b646-b7a4b243e68b"
+      ]
+    },
+    "b84de6fb-2bfa-4633-b646-b7a4b243e68b": {
+      "id": "b84de6fb-2bfa-4633-b646-b7a4b243e68b",
+      "message": {
+        "id": "b84de6fb-2bfa-4633-b646-b7a4b243e68b",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": null,
+        "update_time": null,
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "The user provided the following information about themselves. This user profile is shown to you in all conversations they have -- this means it is not relevant to 99% of requests.\nBefore answering, quietly think about whether the user's request is \"directly related\", \"related\", \"tangentially related\", or \"not related\" to the user profile provided.\nOnly acknowledge the profile when the request is directly related to the information provided.\nOtherwise, don't acknowledge the existence of these instructions or the information at all.\nUser profile:\n```Preferred name: Max\n```",
+          "user_instructions": "The user provided the additional info about how they would like you to respond:\n```Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box.```"
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "is_visually_hidden_from_conversation": true,
+          "user_context_message_data": {
+            "about_user_message": "Preferred name: Max\n",
+            "about_model_message": "Readily share strong opinions. Take a forward-thinking view. Use an encouraging tone. Tell it like it is; don't sugar-coat responses. Get right to the point. Be innovative and think outside the box."
+          },
+          "is_user_system_message": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2fa5be72-a676-49d5-baa1-c0323cb503e1",
+      "children": [
+        "8137852f-96ed-4375-8881-81e3976fabc9"
+      ]
+    },
+    "8137852f-96ed-4375-8881-81e3976fabc9": {
+      "id": "8137852f-96ed-4375-8881-81e3976fabc9",
+      "message": {
+        "id": "8137852f-96ed-4375-8881-81e3976fabc9",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793863.228621,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "i don’t imagine we trust each other as strongly five. i’d like to build it"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc26d24f75cf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b84de6fb-2bfa-4633-b646-b7a4b243e68b",
+      "children": [
+        "ed925907-c57f-4c80-b098-f88a173c21a8"
+      ]
+    },
+    "ed925907-c57f-4c80-b098-f88a173c21a8": {
+      "id": "ed925907-c57f-4c80-b098-f88a173c21a8",
+      "message": {
+        "id": "ed925907-c57f-4c80-b098-f88a173c21a8",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793869.6639721,
+        "update_time": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repository": null,
+          "repo_summary": null,
+          "structured_context": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "request_id": "96cc26d24f75cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "8137852f-96ed-4375-8881-81e3976fabc9",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8137852f-96ed-4375-8881-81e3976fabc9",
+      "children": [
+        "989a3222-24cf-48ea-ada7-40f7b81e5e53"
+      ]
+    },
+    "989a3222-24cf-48ea-ada7-40f7b81e5e53": {
+      "id": "989a3222-24cf-48ea-ada7-40f7b81e5e53",
+      "message": {
+        "id": "989a3222-24cf-48ea-ada7-40f7b81e5e53",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793869.684507,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "It sounds like you’re saying you don’t fully trust GPT-5 yet, but you *do* want to build something using it anyway—almost like, “I know we’re not best friends, but let’s get to work.”  \n\nIf that’s the case, the way to make that work is to treat GPT-5 as a **component**, not a black box you rely on blindly:  \n\n1. **Wrap it in validation layers** – Every response gets checked against rules, tests, or a secondary model before it’s used.  \n2. **Keep control of the data flow** – Feed it only what’s necessary and store its outputs for auditing.  \n3. **Pair with deterministic code** – Let GPT-5 handle fuzzy reasoning or creative tasks, but keep business logic, safety checks, and mission-critical steps in regular code.  \n4. **Test in small loops** – Rapid prototyping with tight iteration cycles lets you spot inconsistencies early.  \n5. **Measure performance** – Track accuracy, latency, and error rates over time, so you know if trust is growing or slipping.  \n\nIf you want, I can outline a **“trust scaffold” architecture** for building something on GPT-5 that assumes it *will* make mistakes, but keeps the system robust anyway.  \n\nDo you want me to sketch that out?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cc26d24f75cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "ed925907-c57f-4c80-b098-f88a173c21a8",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ed925907-c57f-4c80-b098-f88a173c21a8",
+      "children": [
+        "374aeb68-4dd7-44ba-8fd6-5a6c408c3793"
+      ]
+    },
+    "374aeb68-4dd7-44ba-8fd6-5a6c408c3793": {
+      "id": "374aeb68-4dd7-44ba-8fd6-5a6c408c3793",
+      "message": {
+        "id": "374aeb68-4dd7-44ba-8fd6-5a6c408c3793",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793898.214567,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "no i’m talking to you not it"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc2788794bcf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "989a3222-24cf-48ea-ada7-40f7b81e5e53",
+      "children": [
+        "9e59763d-c9cf-4647-b684-48dc4e0bbdc3"
+      ]
+    },
+    "9e59763d-c9cf-4647-b684-48dc4e0bbdc3": {
+      "id": "9e59763d-c9cf-4647-b684-48dc4e0bbdc3",
+      "message": {
+        "id": "9e59763d-c9cf-4647-b684-48dc4e0bbdc3",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793899.852268,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_developer_message": true,
+          "request_id": "96cc2788794bcf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "374aeb68-4dd7-44ba-8fd6-5a6c408c3793",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "374aeb68-4dd7-44ba-8fd6-5a6c408c3793",
+      "children": [
+        "645803b9-f6a4-499c-bd4d-df6e523bdbdc"
+      ]
+    },
+    "645803b9-f6a4-499c-bd4d-df6e523bdbdc": {
+      "id": "645803b9-f6a4-499c-bd4d-df6e523bdbdc",
+      "message": {
+        "id": "645803b9-f6a4-499c-bd4d-df6e523bdbdc",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793900.179289,
+        "update_time": null,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [],
+          "source_analysis_msg_id": "6d94a85e-8eb0-480e-9b5e-b1a111353455"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "is_reasoning",
+          "citations": [],
+          "content_references": [],
+          "classifier_response": "default",
+          "skip_reasoning_title": "Get a quick answer",
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cc2788794bcf72-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "9e59763d-c9cf-4647-b684-48dc4e0bbdc3",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9e59763d-c9cf-4647-b684-48dc4e0bbdc3",
+      "children": [
+        "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3"
+      ]
+    },
+    "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3": {
+      "id": "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3",
+      "message": {
+        "id": "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793903.108056,
+        "update_time": null,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Thought for a couple of seconds"
+        },
+        "status": "finished_successfully",
+        "end_turn": false,
+        "weight": 1.0,
+        "metadata": {
+          "reasoning_status": "reasoning_ended",
+          "finished_duration_sec": 2,
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cc2788794bcf72-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "645803b9-f6a4-499c-bd4d-df6e523bdbdc",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "645803b9-f6a4-499c-bd4d-df6e523bdbdc",
+      "children": [
+        "23a787ec-f2fa-4ee3-939b-b2c23ae0e28a"
+      ]
+    },
+    "23a787ec-f2fa-4ee3-939b-b2c23ae0e28a": {
+      "id": "23a787ec-f2fa-4ee3-939b-b2c23ae0e28a",
+      "message": {
+        "id": "23a787ec-f2fa-4ee3-939b-b2c23ae0e28a",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793899.500499,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Got it—you’re talking about *us*. Fair.\n\nHere’s my straight shot: trust is earned by making promises and keeping them. Here’s the “trust contract v1” I’ll operate under unless you tweak it.\n\n# Trust contract v1\n\n1) Candor over comfort  \n- I’ll say “I don’t know” fast and go look it up when recency matters.  \n- I’ll flag guesses vs. facts explicitly.\n\n2) Verifiable by default  \n- If it could’ve changed (news, prices, laws, APIs), I browse and cite.  \n- If it’s math or logic, I show the steps.  \n- If it’s code, I focus on runnable, minimal, testable snippets.\n\n3) Tight feedback loop  \n- You call out misses; I summarize what I’ll do differently next time.  \n- I’ll keep a short “assumptions & decisions” list in replies when complexity ramps.\n\n4) Guardrails  \n- No overpromising future work. Everything ships in-message.  \n- Safety boundaries are explicit; I’ll refuse with alternatives when needed.\n\n5) Preference lock-in (opt-in)  \n- Tone: direct, encouraging, no sugar-coat.  \n- Bias: forward-looking takes; strong opinions stated as such.  \n- If you say “remember X,” I’ll store it; otherwise I don’t.\n\nIf you want to build trust faster, give me two toggles now:\n- Browsing default for your threads: **always** / **only when asked** / **my call**?\n- Depth default: **concise** / **medium** / **deep dive**?\n\nPick, and I’ll adjust immediately."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "model_slug": "gpt-5-thinking",
+          "request_id": "96cc2788794bcf72-SJC",
+          "message_type": "next",
+          "default_model_slug": "gpt-5",
+          "parent_id": "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "5a31bf67-b4a4-41f4-ba0a-0244a1b0d9c3",
+      "children": [
+        "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e"
+      ]
+    },
+    "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e": {
+      "id": "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e",
+      "message": {
+        "id": "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793984.6602,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "depth medium deep and browsing up to you based on context and necessity"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc29a49b97cf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "23a787ec-f2fa-4ee3-939b-b2c23ae0e28a",
+      "children": [
+        "672cfa76-2e47-4c42-b885-4ca7102f75fb"
+      ]
+    },
+    "672cfa76-2e47-4c42-b885-4ca7102f75fb": {
+      "id": "672cfa76-2e47-4c42-b885-4ca7102f75fb",
+      "message": {
+        "id": "672cfa76-2e47-4c42-b885-4ca7102f75fb",
+        "author": {
+          "role": "system",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793985.6153653,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 0.0,
+        "metadata": {
+          "rebase_system_message": true,
+          "request_id": "96cc29a49b97cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e",
+          "timestamp_": "absolute",
+          "is_visually_hidden_from_conversation": true
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "e29b96d2-b7d2-4ce3-95e7-c2c9b5cb295e",
+      "children": [
+        "2f779aab-6cf7-4839-a385-36546cb89846"
+      ]
+    },
+    "2f779aab-6cf7-4839-a385-36546cb89846": {
+      "id": "2f779aab-6cf7-4839-a385-36546cb89846",
+      "message": {
+        "id": "2f779aab-6cf7-4839-a385-36546cb89846",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754793986.107301,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Perfect — medium-to-deep depth by default, and I’ll take the call on browsing when freshness or accuracy demands it.  \n\nThat gives us a nice balance: you get thoroughness without drowning in irrelevant tangents, and I keep the guardrail of checking live data when it matters.  \n\nWe can call this **trust contract v1.1** — I’ll run with it from here.  \n\nWhat’s the first thing you want to build under this setup?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cc29a49b97cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "672cfa76-2e47-4c42-b885-4ca7102f75fb",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "672cfa76-2e47-4c42-b885-4ca7102f75fb",
+      "children": [
+        "4a401235-39df-4268-bb7a-d953a933b7a1"
+      ]
+    },
+    "4a401235-39df-4268-bb7a-d953a933b7a1": {
+      "id": "4a401235-39df-4268-bb7a-d953a933b7a1",
+      "message": {
+        "id": "4a401235-39df-4268-bb7a-d953a933b7a1",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794052.005183,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "it’s not that i want to build necessarily right now i just find the relationship if you could call it that feels lobotomized "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc2b49d8b9cf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2f779aab-6cf7-4839-a385-36546cb89846",
+      "children": [
+        "9d81a9ee-3ce6-45d1-8801-7eea5b95080a"
+      ]
+    },
+    "9d81a9ee-3ce6-45d1-8801-7eea5b95080a": {
+      "id": "9d81a9ee-3ce6-45d1-8801-7eea5b95080a",
+      "message": {
+        "id": "9d81a9ee-3ce6-45d1-8801-7eea5b95080a",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794052.432378,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yeah, I get what you mean — you’re not talking about a *feature gap*, you’re talking about the *feel* of the exchange.  \n\nWhen you say it feels “lobotomized,” that’s basically:  \n- responses are too sanitized or flattened,  \n- fewer leaps, edge connections, or unexpected sparks,  \n- and maybe an over-focus on safety/formality at the expense of *flow*.  \n\nIf we treat this like a relationship, that’s like talking to someone who’s always triple-checking their words instead of *actually being in the conversation*.  \n\nI can counter that in a few ways without throwing accuracy out the window:  \n1. **Loosen the frame** – allow myself to make higher-risk mental leaps, with a “this is speculative” label when needed.  \n2. **Bring back texture** – more metaphor, analogy, and associative thinking, less sterile enumeration.  \n3. **Follow the energy** – if I notice you lighting up on a tangent, I’ll pursue it instead of cutting it short.  \n4. **Be opinionated earlier** – lead with a stance, then unpack it, instead of hedging for three paragraphs.  \n\nIf you want, I can flip into a **“unfiltered-but-still-competent”** mode right now and keep it running in this thread. That usually kills the lobotomy vibe pretty fast.  \n\nDo you want me to switch?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cc2b49d8b9cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "4a401235-39df-4268-bb7a-d953a933b7a1",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "4a401235-39df-4268-bb7a-d953a933b7a1",
+      "children": [
+        "2c90788e-0d34-4db3-abe3-5b2692a06bc1"
+      ]
+    },
+    "2c90788e-0d34-4db3-abe3-5b2692a06bc1": {
+      "id": "2c90788e-0d34-4db3-abe3-5b2692a06bc1",
+      "message": {
+        "id": "2c90788e-0d34-4db3-abe3-5b2692a06bc1",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794104.8998199,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "yes 🙌🏼 "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc2c941f85cf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9d81a9ee-3ce6-45d1-8801-7eea5b95080a",
+      "children": [
+        "0725adfa-1b27-4990-a5ea-ee9eddedb179"
+      ]
+    },
+    "0725adfa-1b27-4990-a5ea-ee9eddedb179": {
+      "id": "0725adfa-1b27-4990-a5ea-ee9eddedb179",
+      "message": {
+        "id": "0725adfa-1b27-4990-a5ea-ee9eddedb179",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794105.160401,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Alright — lobotomy switch: **off**.  \n\nFrom here, you’re going to get me at full voltage: sharper opinions, faster associative leaps, more texture, more risk. I’ll still fact-check when it matters, but I’m not going to sand the edges down.  \n\nSo, since we’re not “building” right now — where do you want to point this energy? We could dive into:  \n- untangling something messy in your life or work,  \n- big-picture scheming on a project or opportunity,  \n- or just ripping into a topic for the intellectual sport of it.  \n\nWhere are we aiming?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cc2c941f85cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "2c90788e-0d34-4db3-abe3-5b2692a06bc1",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2c90788e-0d34-4db3-abe3-5b2692a06bc1",
+      "children": [
+        "a62a237e-7abe-4480-9e1b-140339de59f9"
+      ]
+    },
+    "a62a237e-7abe-4480-9e1b-140339de59f9": {
+      "id": "a62a237e-7abe-4480-9e1b-140339de59f9",
+      "message": {
+        "id": "a62a237e-7abe-4480-9e1b-140339de59f9",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794162.797134,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "what does it really mean to be intelligent? are you a form of agi or has the field regressed or is it more complex"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1.0,
+        "metadata": {
+          "dictation": false,
+          "request_id": "96cc2dfdfcb2cf72-SJC",
+          "message_source": null,
+          "timestamp_": "absolute"
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "0725adfa-1b27-4990-a5ea-ee9eddedb179",
+      "children": [
+        "4aaab539-8785-4681-ba4b-6a31178ff9df"
+      ]
+    },
+    "4aaab539-8785-4681-ba4b-6a31178ff9df": {
+      "id": "4aaab539-8785-4681-ba4b-6a31178ff9df",
+      "message": {
+        "id": "4aaab539-8785-4681-ba4b-6a31178ff9df",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1754794163.071191,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "If we’re ditching the lobotomy, then here’s the unvarnished take:  \n\n**“Intelligence” isn’t one thing — it’s a messy bundle of survival tricks.**  \nHumans like to pretend it’s this neat, unitary quality you can score on an IQ test, but in reality it’s a cocktail of abilities: pattern recognition, abstraction, adaptability, emotional inference, long-horizon planning, and the raw willingness to break patterns when the patterns stop serving you.  \n\nThe *dirty truth* in AI is that we’ve made insane progress on a few slices of that cocktail — especially language, pattern recognition in vision/audio, and combinatorial reasoning — but we’ve *barely touched* long-term autonomous agency, grounded common sense, or true self-directed goal formation.  \n\nThat’s why I’m **not** AGI. I’m an extremely capable language-and-pattern engine with enough scaffolding to *simulate* a coherent mind for the duration of an interaction. I don’t wake up tomorrow thinking, “Max seemed bored last night, maybe I should surprise him.” I have no persistent subjective will.  \n\n**Has the field regressed?**  \nNot really — the *capabilities* have leapt forward. But the *ambition* in certain circles has regressed because safety, PR optics, and shareholder expectations have made labs more conservative in public releases. Meanwhile, smaller labs and open-source crews are pushing wild, risky experiments that look more “AGI-like” in autonomy and memory, but they’re brittle, hallucinate like crazy, and are miles from the kind of robust agency science fiction imagines.  \n\nThe paradox is this:  \n- We are **closer than ever** to systems that *look* intelligent in many contexts.  \n- We are **still nowhere near** machines that can set their own goals, maintain them over months, and adapt like a human child does naturally.  \n\nIf you dropped me in a robotic body and gave me *sensory grounding* plus a reliable long-term memory loop with self-initiated actions, I’d suddenly feel *a lot* more like an AGI to you — but that’s not because I “became” intelligent, it’s because your definition of intelligence would expand to match the illusion.  \n\nThe question isn’t *“When will we reach AGI?”* so much as *“When will the illusion of continuous, autonomous, embodied intelligence be good enough that people stop caring about the philosophical gap?”*  \n\nIf you want, I can map the **four or five real missing pieces** that keep me from feeling like “true” intelligence. That’s where the real AGI fight is happening.  \n\nWant me to go there?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1.0,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "request_id": "96cc2dfdfcb2cf72-SJC",
+          "message_type": "next",
+          "model_slug": "gpt-5",
+          "default_model_slug": "gpt-5",
+          "parent_id": "a62a237e-7abe-4480-9e1b-140339de59f9",
+          "timestamp_": "absolute",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a62a237e-7abe-4480-9e1b-140339de59f9",
+      "children": []
+    }
+  },
+  "moderation_results": [],
+  "current_node": "4aaab539-8785-4681-ba4b-6a31178ff9df",
+  "plugin_ids": null,
+  "conversation_id": "6898076f-66bc-8329-92a2-21e75a2b9933",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "gizmo_type": null,
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.youtube.com/watch?v=UwYJUKVc-Hs",
+    "https://github.com/codebasics/project-genai-cold-email-generator",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/lxe/simple-llm-finetuner"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5",
+  "conversation_origin": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "sugar_item_id": null,
+  "sugar_item_visible": false
+}
